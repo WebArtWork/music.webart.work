@@ -236,7 +236,9 @@ export class WorldComponent {
 		}
 		this._practice.record(problem, verdict, false);
 		if (verdict.correct) {
-			const next = withSolved(this.progress(), station.id);
+			// with the tables solved in another tab
+			const now = { solved: { ...this.progress().solved, ...loadProgress().solved } };
+			const next = withSolved(now, station.id);
 			this.progress.set(next);
 			saveProgress(next);
 		}

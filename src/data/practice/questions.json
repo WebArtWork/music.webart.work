@@ -510,7 +510,7 @@
 		},
 		"solution": {
 			"en": "Two octaves hold 7 and 7 white keys, and the last C adds one more: 15.",
-			"ua": "У двох октавах 7 і 7 білих клавіш, і ще одна останнє до: разом 15."
+			"ua": "У двох октавах 7 і 7 білих клавіш, і ще одне до в кінці: разом 15."
 		},
 		"answer": 15
 	},
@@ -2842,8 +2842,8 @@
 		"level": 1,
 		"kind": "choice",
 		"text": {
-			"en": "What do the numbers of an interval and its inversion add up to?",
-			"ua": "Чому дорівнює сума чисел інтервалу та його обернення?"
+			"en": "What do the numbers of an interval within an octave and its inversion add up to?",
+			"ua": "Чому дорівнює сума чисел інтервалу в межах октави та його обернення?"
 		},
 		"solution": {
 			"en": "A third and a sixth, or a fourth and a fifth, give 9. The number 12 is the sum of their semitones.",
@@ -3761,11 +3761,11 @@
 				"ua": "Основний вид"
 			},
 			{
-				"en": "Five-six chord",
+				"en": "Six-five chord",
 				"ua": "Квінтсекстакорд"
 			},
 			{
-				"en": "Three-four chord",
+				"en": "Four-three chord",
 				"ua": "Терцквартакорд"
 			},
 			{
@@ -4295,8 +4295,8 @@
 				"ua": "Співак виконує пісню під акорди гітари"
 			},
 			{
-				"en": "Groups sing one melody, each entering while the others still sing",
-				"ua": "Групи співають одну мелодію, і кожна вступає, поки інші ще співають"
+				"en": "Each group starts the same melody from its beginning, a little after the previous one",
+				"ua": "Кожна група починає ту саму мелодію з початку, трохи пізніше за попередню"
 			}
 		],
 		"targets": [
@@ -4364,8 +4364,8 @@
 			"ua": "Розташуйте етапи історії фактури від найдавнішого."
 		},
 		"solution": {
-			"en": "Polyphony grew out of one-voiced chant, and homophony became leading in the time of Classicism.",
-			"ua": "Поліфонія виросла з одноголосного наспіву, а гомофонія стала провідною в добу класицизму."
+			"en": "In Western European music polyphony grew out of one-voiced church chant, and homophony became leading in the time of Classicism.",
+			"ua": "У західноєвропейській музиці поліфонія виросла з одноголосного церковного наспіву, а гомофонія стала провідною в добу класицизму."
 		},
 		"options": [
 			{
@@ -5594,8 +5594,8 @@
 		"level": 1,
 		"kind": "gap",
 		"text": {
-			"en": "The strings of the ___ are struck with small hammers.",
-			"ua": "По струнах ___ б’ють невеликими паличками-молоточками."
+			"en": "The strings of this Ukrainian folk instrument, the ___, are struck with small hammers held in the hands.",
+			"ua": "По струнах ___ б’ють невеликими паличками-молоточками, які тримають у руках."
 		},
 		"solution": {
 			"en": "The tsymbaly are a box with strings that are struck.",
@@ -5854,8 +5854,8 @@
 			"ua": "У балеті історію розповідають танець і музика."
 		},
 		"solution": {
-			"en": "Ballet dancers do not sing or speak their parts: they express them by movement.",
-			"ua": "Танцівники балету не співають і не говорять: вони виражають усе рухами."
+			"en": "Ballet dancers usually do not sing or speak their parts: they express them by movement.",
+			"ua": "Танцівники балету зазвичай не співають і не говорять: вони виражають усе рухами."
 		},
 		"options": [
 			{

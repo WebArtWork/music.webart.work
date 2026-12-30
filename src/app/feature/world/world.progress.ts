@@ -13,7 +13,10 @@ export interface WorldProgress {
 export function loadProgress(): WorldProgress {
 	try {
 		const saved = JSON.parse(localStorage.getItem(KEY) ?? 'null') as WorldProgress | null;
-		if (saved && saved.solved && typeof saved.solved === 'object') return saved;
+		if (saved?.solved && typeof saved.solved === 'object' && !Array.isArray(saved.solved)) {
+			const counts = Object.entries(saved.solved).filter(([, count]) => Number.isSafeInteger(count) && count > 0);
+			return { solved: Object.fromEntries(counts) };
+		}
 	} catch {
 		// a damaged entry starts over
 	}

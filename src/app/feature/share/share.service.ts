@@ -2,6 +2,7 @@ import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { inject, PLATFORM_ID, Service, signal } from '@angular/core';
 import { Router } from '@angular/router';
 import { companyProfile } from '../company/company.data';
+import { I18nService } from '../i18n/i18n.service';
 
 /**
  * Shares the current page by its public website URL.
@@ -10,6 +11,7 @@ import { companyProfile } from '../company/company.data';
 export class ShareService {
 	private readonly _router = inject(Router);
 	private readonly _document = inject(DOCUMENT);
+	private readonly _i18n = inject(I18nService);
 	private readonly _isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 	private _copiedTimer?: ReturnType<typeof setTimeout>;
 
@@ -40,7 +42,11 @@ export class ShareService {
 			clearTimeout(this._copiedTimer);
 			this._copiedTimer = setTimeout(() => this.copied.set(false), 2000);
 		};
-		const legacy = () => _legacyCopy(this._document, url) && done();
+		const legacy = () => {
+			if (_legacyCopy(this._document, url)) done();
+			// nothing can copy here, so the link is shown to be copied by hand
+			else window.prompt(this._i18n.t('Copy this link:'), url);
+		};
 		// an address without https has no Clipboard API at all
 		if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, legacy);
 		else legacy();

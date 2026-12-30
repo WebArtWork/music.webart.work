@@ -1,4 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { afterNextRender, Component, computed, ElementRef, inject, Injector, signal, viewChild } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 import { PreferencesComponent } from '../../components/preferences/preferences.component';
 import { AuthService } from '../../feature/auth/auth.service';
@@ -15,6 +15,9 @@ export class ProfileComponent {
 	private readonly _auth = inject(AuthService);
 	private readonly _router = inject(Router);
 	private readonly _i18n = inject(I18nService);
+	private readonly _injector = inject(Injector);
+	private readonly _cancelButton = viewChild<ElementRef<HTMLElement>>('cancelButton');
+	private readonly _deleteButton = viewChild<ElementRef<HTMLElement>>('deleteButton');
 
 	protected readonly user = this._auth.user;
 	private readonly _progress = inject(TheoryProgressService);
@@ -39,6 +42,14 @@ export class ProfileComponent {
 		} finally {
 			this.signingOut.set(false);
 		}
+	}
+
+	/** Opens or closes the question; the button that was pressed disappears, so the focus moves to the next one. */
+	protected confirmDelete(open: boolean) {
+		this.confirmingDelete.set(open);
+		afterNextRender(() => (open ? this._cancelButton() : this._deleteButton())?.nativeElement.focus(), {
+			injector: this._injector,
+		});
 	}
 
 	protected async deleteAccount() {

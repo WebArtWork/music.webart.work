@@ -22,7 +22,11 @@ export class FirebaseService {
 		this._auth ??= (async () => {
 			const { getAuth } = await import('firebase/auth');
 			return getAuth(await this._getApp());
-		})();
+		})().catch((error) => {
+			// a failed download is tried again on the next call
+			this._auth = null;
+			throw error;
+		});
 		return this._auth;
 	}
 
@@ -32,14 +36,20 @@ export class FirebaseService {
 		this._firestore ??= (async () => {
 			const { getFirestore } = await import('firebase/firestore');
 			return getFirestore(await this._getApp());
-		})();
+		})().catch((error) => {
+			this._firestore = null;
+			throw error;
+		});
 		return this._firestore;
 	}
 
 	private _getApp() {
-		this._app ??= import('firebase/app').then(({ initializeApp }) =>
-			initializeApp(environment.firebase),
-		);
+		this._app ??= import('firebase/app')
+			.then(({ initializeApp }) => initializeApp(environment.firebase))
+			.catch((error) => {
+				this._app = null;
+				throw error;
+			});
 		return this._app;
 	}
 }

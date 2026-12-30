@@ -88,7 +88,14 @@ export class PracticeRunComponent {
 	}
 
 	private _start() {
-		if (this.scope === 'review') this.roundSize.set(Math.min(ROUND_SIZE, this._practice.dueCount()));
+		if (this.scope === 'review') {
+			this.roundSize.set(Math.min(ROUND_SIZE, this._practice.dueCount()));
+			if (!this.roundSize()) {
+				this.problem.set(null);
+				this.finished.set(true);
+				return;
+			}
+		}
 		this._load();
 	}
 

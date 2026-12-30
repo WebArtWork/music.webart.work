@@ -67,7 +67,8 @@ for (const [route, { image }] of Object.entries(pages)) {
 for (const theory of theories) {
 	const route = `/theory/${theory.slug}`;
 	const html = await readPage(route);
-	assert.ok(html.includes(escapeHtml(theory.title.ua)), `${route}: Ukrainian title not rendered`);
+	const heading = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1] ?? '';
+	assert.ok(heading.includes(escapeHtml(theory.title.ua)), `${route}: Ukrainian heading not rendered`);
 	assert.ok(html.includes(escapeHtml(theory.short.ua)), `${route}: Ukrainian summary not rendered`);
 	checkMetadata(html, route, theory);
 	checkImage(html, route, theoryImage);

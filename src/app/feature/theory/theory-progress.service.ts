@@ -1,5 +1,5 @@
 import { isPlatformBrowser } from '@angular/common';
-import { afterNextRender, inject, PLATFORM_ID, Service, signal } from '@angular/core';
+import { afterNextRender, DestroyRef, inject, PLATFORM_ID, Service, signal } from '@angular/core';
 
 const STORAGE_KEY = 'music_theory';
 
@@ -11,7 +11,16 @@ export class TheoryProgressService {
 	readonly studied = signal<Record<string, boolean>>({});
 
 	constructor() {
-		afterNextRender(() => this.studied.set(this._load()));
+		const destroyRef = inject(DestroyRef);
+		afterNextRender(() => {
+			this.studied.set(this._load() ?? {});
+			// a mark made in another tab
+			const onStorage = (event: StorageEvent) => {
+				if (event.key === STORAGE_KEY || event.key === null) this.studied.set(this._load() ?? {});
+			};
+			window.addEventListener('storage', onStorage);
+			destroyRef.onDestroy(() => window.removeEventListener('storage', onStorage));
+		});
 	}
 
 	isStudied(slug: string): boolean {
@@ -19,9 +28,11 @@ export class TheoryProgressService {
 	}
 
 	toggle(slug: string) {
-		const next = { ...this.studied() };
-		if (next[slug]) delete next[slug];
-		else next[slug] = true;
+		const mark = !this.studied()[slug];
+		// from what is saved now, so that marks of another tab stay
+		const next = { ...(this._load() ?? this.studied()) };
+		if (mark) next[slug] = true;
+		else delete next[slug];
 		this.studied.set(next);
 		if (!this._isBrowser) return;
 		try {
@@ -31,14 +42,15 @@ export class TheoryProgressService {
 		}
 	}
 
-	private _load(): Record<string, boolean> {
+	/** `null` when nothing can be read. */
+	private _load(): Record<string, boolean> | null {
 		try {
 			const raw = localStorage.getItem(STORAGE_KEY);
 			const saved: unknown = raw ? JSON.parse(raw) : null;
-			if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return {};
+			if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return null;
 			return Object.fromEntries(Object.entries(saved).filter(([, value]) => value === true));
 		} catch {
-			return {};
+			return null;
 		}
 	}
 }

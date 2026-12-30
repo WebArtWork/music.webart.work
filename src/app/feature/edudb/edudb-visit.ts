@@ -6,6 +6,12 @@ const API_KEY = 'AIzaSyB2c85PUyTpz8Y92xGJDki2LAteOhQ-hY4'; // public: it only na
 const DOCUMENTS = `projects/${PROJECT}/databases/(default)/documents`;
 
 export async function reportVisit(): Promise<void> {
+	// one tab at a time: two tabs opened together would make two visitors of one browser
+	if (navigator.locks) await navigator.locks.request('edudb.visit', report);
+	else await report();
+}
+
+async function report(): Promise<void> {
 	try {
 		const today = new Date().toISOString().slice(0, 10);
 

@@ -92,7 +92,8 @@ html[data-mode='dark'] {
 		filter: brightness(95%);
 	}
 	.ds .ds-btn-primary {
-		background-color: var(--primary);
+		/* a little darker than links, so that the white label reads well (4.5:1) */
+		background-color: color-mix(in oklab, var(--primary) 96%, black);
 		color: var(--primary-foreground);
 	}
 	.ds .ds-btn-secondary {
@@ -117,7 +118,7 @@ html[data-mode='dark'] {
 @media (hover: hover) and (pointer: fine) {
 	html[data-mode='dark'] {
 		.ds .ds-btn-primary:hover:not(:disabled) {
-			background-color: color-mix(in oklab, var(--primary) 90%, transparent);
+			background-color: color-mix(in oklab, var(--primary) 88%, black);
 		}
 		.ds .ds-btn-secondary:hover:not(:disabled) {
 			background-color: var(--accent);

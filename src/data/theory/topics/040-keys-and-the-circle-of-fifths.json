@@ -6,8 +6,8 @@
 		"ua": "Тональності та квінтове коло"
 	},
 	"short": {
-		"en": "A key is a mode at a certain pitch, for example G major. The sharps or flats it always needs are written once, next to the clef, and are called the key signature. The circle of fifths arranges the keys so that each step adds one sign. For example, C major has no signs, G major, a fifth higher, has one sharp, and F major, a fifth lower, has one flat.",
-		"ua": "Тональність: це лад на певній висоті, наприклад соль мажор. Дієзи або бемолі, які їй постійно потрібні, записують один раз біля ключа й називають ключовими знаками. Квінтове коло розташовує тональності так, що кожен крок додає один знак. Наприклад, до мажор не має знаків, соль мажор, на квінту вище, має один дієз, а фа мажор, на квінту нижче, один бемоль."
+		"en": "A key is a mode at a certain pitch, for example G major. The sharps or flats it always needs are written once, next to the clef, and are called the key signature. The circle of fifths arranges the keys so that each step changes the signature by one sign. For example, C major has no signs, G major, a fifth higher, has one sharp, and F major, a fifth lower, has one flat.",
+		"ua": "Тональність: це лад на певній висоті, наприклад соль мажор. Дієзи або бемолі, які їй постійно потрібні, записують один раз біля ключа й називають ключовими знаками. Квінтове коло розташовує тональності так, що кожен крок змінює кількість ключових знаків на один. Наприклад, до мажор не має знаків, соль мажор, на квінту вище, має один дієз, а фа мажор, на квінту нижче, один бемоль."
 	},
 	"labels": {
 		"en": [

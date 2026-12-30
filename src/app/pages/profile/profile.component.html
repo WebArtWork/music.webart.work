@@ -42,7 +42,7 @@
 	<button
 		class="ds-btn ds-btn-outline ds-btn-lg w-full"
 		type="button"
-		[disabled]="signingOut()"
+		[disabled]="signingOut() || deleting()"
 		(click)="signOut()"
 	>
 		{{ 'Sign out' | t }}
@@ -83,10 +83,11 @@
 						{{ (deleting() ? 'Deleting…' : 'Delete my account') | t }}
 					</button>
 					<button
+						#cancelButton
 						class="ds-btn ds-btn-outline"
 						type="button"
 						[disabled]="deleting()"
-						(click)="confirmingDelete.set(false)"
+						(click)="confirmDelete(false)"
 					>
 						{{ 'Cancel' | t }}
 					</button>
@@ -94,9 +95,10 @@
 			</div>
 		} @else {
 			<button
+				#deleteButton
 				class="ds-btn ds-btn-ghost self-start text-danger!"
 				type="button"
-				(click)="confirmingDelete.set(true)"
+				(click)="confirmDelete(true)"
 			>
 				{{ 'Delete account' | t }}
 			</button>
