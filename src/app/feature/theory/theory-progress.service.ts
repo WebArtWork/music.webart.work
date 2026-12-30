@@ -10,6 +10,9 @@ export class TheoryProgressService {
 	/** Empty until the first render, like on the prerendered page: otherwise hydration would not match. */
 	readonly studied = signal<Record<string, boolean>>({});
 
+	/** The last save failed, so what is stored is older than what is on screen. */
+	private _unsaved = false;
+
 	constructor() {
 		const destroyRef = inject(DestroyRef);
 		afterNextRender(() => {
@@ -30,14 +33,17 @@ export class TheoryProgressService {
 	toggle(slug: string) {
 		const mark = !this.studied()[slug];
 		// from what is saved now, so that marks of another tab stay
-		const next = { ...(this._load() ?? this.studied()) };
+		const saved = this._unsaved ? null : this._load();
+		const next = { ...(saved ?? this.studied()) };
 		if (mark) next[slug] = true;
 		else delete next[slug];
 		this.studied.set(next);
 		if (!this._isBrowser) return;
 		try {
 			localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+			this._unsaved = false;
 		} catch {
+			this._unsaved = true;
 			// storage full or blocked: the mark lasts for this visit only
 		}
 	}

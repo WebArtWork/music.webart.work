@@ -44,6 +44,9 @@ export class PracticeService {
 	readonly rank = computed(() => rankOf(RANKS, this._state().rating));
 	readonly topics = computed(() => this._state().topics);
 	readonly mistakes = computed(() => this._state().mistakes);
+	/** The last save failed, so what is stored is older than what is on screen. */
+	private _unsaved = false;
+
 	constructor() {
 		const destroyRef = inject(DestroyRef);
 		afterNextRender(() => {
@@ -87,7 +90,8 @@ export class PracticeService {
 	record(problem: Problem, verdict: Verdict, fromReview = false): void {
 		if (verdict.unreadable) return;
 		// from what is saved now, so that answers of another tab stay
-		const state = recordAnswer(this._load() ?? this._state(), problem, verdict, { review: fromReview });
+		const saved = this._unsaved ? null : this._load();
+		const state = recordAnswer(saved ?? this._state(), problem, verdict, { review: fromReview });
 		this._state.set(state);
 		this._save(state);
 	}
@@ -111,7 +115,9 @@ export class PracticeService {
 		if (!this._isBrowser) return;
 		try {
 			localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+			this._unsaved = false;
 		} catch {
+			this._unsaved = true;
 			// storage full or blocked: progress lasts for this visit only
 		}
 	}
