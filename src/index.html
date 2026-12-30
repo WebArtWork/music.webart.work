@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+	<head>
+		<meta charset="utf-8" />
+		<title>Музика | Вивчайте й практикуйтеся</title>
+		<base href="/" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<script>
+			try {
+				const mode = localStorage.getItem('theme.mode');
+				document.documentElement.dataset.mode = mode === 'dark' ? 'dark' : 'light';
+			} catch {}
+		</script>
+		<meta
+			name="description"
+			content="Уроки музики українською й англійською: короткі пояснення, докладні теорії, розв’язані приклади та вправи."
+		/>
+		<meta name="author" content="Музика" />
+		<meta name="robots" content="index, follow" />
+		<meta name="theme-color" content="#FBF4F5" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#1B1417" media="(prefers-color-scheme: dark)" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="uk_UA" />
+		<meta property="og:site_name" content="Музика" />
+		<meta property="og:title" content="Музика | Вивчайте й практикуйтеся" />
+		<meta
+			property="og:description"
+			content="Уроки музики українською й англійською: короткі пояснення, докладні теорії, розв’язані приклади та вправи."
+		/>
+		<meta property="og:url" content="https://music.webart.work/" />
+		<meta property="og:image" content="https://music.webart.work/seo/cover.jpg" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content="https://music.webart.work/seo/cover.jpg" />
+		<link rel="canonical" href="https://music.webart.work/" />
+		<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+		<link rel="manifest" href="/manifest.webmanifest" />
+	</head>
+	<body>
+		<app-root></app-root>
+	</body>
+</html>

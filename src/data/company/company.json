@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Музика",
+	"title": "Музика | Вивчайте й практикуйтеся",
+	"description": "Музична грамота українською: 30 уроків від нот і ритму до опери та «Щедрика», із вправами на слух і поясненнями українською та англійською.",
+	"siteUrl": "https://music.webart.work",
+	"image": "https://music.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Музика | Вивчайте й практикуйтеся",
+		"description": "Музична грамота українською: 30 уроків від нот і ритму до опери та «Щедрика», із вправами на слух і поясненнями українською та англійською.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Музика | Вивчайте й практикуйтеся",
+			"description": "Музична грамота українською: 30 уроків від нот і ритму до опери та «Щедрика», із вправами на слух і поясненнями українською та англійською.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Теорії музики",
+			"description": "30 уроків із 11 тем: ноти, ритм, лади, акорди, форми, інструменти та історія музики.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Короткі теорії музики",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Повні теорії музики",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Музична практика",
+			"description": "Тренуйте слух і відповідайте на запитання до уроків: інтервали, акорди, гами, ритми та рейтинг, що росте разом із вами.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Сходження",
+			"description": "Розв’язуйте музичні завдання, підібрані за вашим рівнем. Правильні відповіді підвищують рейтинг.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Світ музики",
+			"description": "Прогуляйтеся віртуальною концертною залою, читайте уроки в тематичних кімнатах і відповідайте на запитання за столами.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Політика конфіденційності",
+			"description": "Дізнайтеся, як застосунок «Музика» обробляє дані облікового запису та зберігає поступ у навчанні.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Підтримка",
+			"description": "Зверніться до команди застосунку «Музика» із запитанням або повідомте про проблему.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії на програмне забезпечення та подяки проєктам, на яких побудовано застосунок «Музика».",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Увійти",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Ваш профіль",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/001-musical-sound-and-its-properties": {
+			"title": "Musical sound and its properties",
+			"description": "A sound appears when something vibrates: a string, the air in a pipe, the vocal folds. A musical sound has a definite pitch, so you can sing it. It has four properties: pitch, dura",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/003-notes-octaves-and-the-keyboard": {
+			"title": "Notes, octaves and the keyboard",
+			"description": "Music uses seven main note names: C, D, E, F, G, A and B. After B the names start again from C, and the new C sounds similar to the first one, only higher. The distance from one no",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/005-the-staff-and-clefs": {
+			"title": "The staff and clefs",
+			"description": "Notes are written on a staff: five parallel lines. The higher a note stands, the higher it usually sounds. A clef at the beginning of the staff tells which note is on which line. W",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/008-tones-semitones-and-accidentals": {
+			"title": "Tones, semitones and accidentals",
+			"description": "A semitone is the smallest distance between two keys of a piano: from a key to its nearest neighbor, black or white. Two semitones make a tone. Signs called accidentals change a no",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/017-note-values-and-rests": {
+			"title": "Note values and rests",
+			"description": "Note values show how long sounds last compared with each other. A whole note equals two half notes, a half note equals two quarter notes, then come eighths and sixteenths. Silence ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-bars-metre-and-time-signatures": {
+			"title": "Bars, metre and time signatures",
+			"description": "Music has a steady pulse, and some beats of this pulse are stronger than others. The regular change of strong and weak beats is called metre. A bar is the piece of music from one s",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/024-syncopation-triplets-and-ties": {
+			"title": "Syncopation, triplets and ties",
+			"description": "Rhythm does not always follow the even scheme of the bar. Syncopation moves the accent from a strong part to a weak one. A triplet puts three equal notes into the time usually take",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/033-major-and-minor": {
+			"title": "Major and minor",
+			"description": "A mode is a system in which some sounds feel stable and others strive towards them. The main stable sound is the tonic. Major and minor are the two most common modes. They differ a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-scales-major-and-three-forms-of-minor": {
+			"title": "Scales: major and three forms of minor",
+			"description": "A scale is the sounds of a key played in order from the tonic to the next tonic. Its pattern of tones and semitones shows the mode. Major has one pattern, and minor has three commo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/040-keys-and-the-circle-of-fifths": {
+			"title": "Keys and the circle of fifths",
+			"description": "A key is a mode at a certain pitch, for example G major. The sharps or flats it always needs are written once, next to the clef, and are called the key signature. The circle of fif",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/049-intervals-and-their-size": {
+			"title": "Intervals and their size",
+			"description": "An interval is the distance in pitch between two sounds. It has two measures: the number of scale degrees it covers, which gives its name (second, third, fifth), and the number of ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/053-inversion-consonance-and-dissonance": {
+			"title": "Inversion, consonance and dissonance",
+			"description": "To invert an interval is to move one of its sounds by an octave so that the lower one becomes the upper one. The numbers of an interval and its inversion add up to nine: a third be",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/063-triads-and-their-inversions": {
+			"title": "Triads and their inversions",
+			"description": "A triad is a chord of three sounds that can be arranged in thirds: the root, the third and the fifth. There are four kinds: major, minor, diminished and augmented. When the third o",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/068-the-main-triads-of-a-key": {
+			"title": "The main triads of a key",
+			"description": "The main triads of a key are built on its first, fourth and fifth degrees. They are called the tonic (T), the subdominant (S) and the dominant (D). The tonic sounds like rest, the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/072-the-dominant-seventh-chord": {
+			"title": "The dominant seventh chord",
+			"description": "The dominant seventh chord (D7) is a chord of four sounds on the fifth degree of a key: a major triad with a minor seventh from the root. It sounds tense and strongly pulls to the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/084-tempo-dynamics-articulation-and-timbre": {
+			"title": "Tempo, dynamics, articulation and timbre",
+			"description": "Tempo is the speed of music, dynamics is its loudness, articulation is the way the notes are joined or separated, and timbre is the color of the sound. Composers usually mark them ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/088-texture-from-one-voice-to-polyphony": {
+			"title": "Texture: from one voice to polyphony",
+			"description": "Texture is the way the sounds of a piece are arranged: how many voices there are and how they relate to one another. In monophony there is a single melody. In homophony one voice l",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/097-simple-musical-forms": {
+			"title": "Simple musical forms",
+			"description": "Musical form is the plan of a piece: which parts it has and in what order they repeat or change. Small units, motifs and phrases, build a period, and periods build larger forms. Th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/106-sonata-form-and-the-symphony": {
+			"title": "Sonata form and the symphony",
+			"description": "Sonata form is a plan of three main sections: the exposition presents contrasting themes, the development changes and combines them, and the recapitulation brings them back in the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/113-singing-voices-and-the-choir": {
+			"title": "Singing voices and the choir",
+			"description": "Singing voices are grouped by how high or low they sound. Women’s voices are soprano, mezzo-soprano and contralto, and men’s voices are tenor, baritone and bass. A choir is a group",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/117-the-symphony-orchestra": {
+			"title": "The symphony orchestra",
+			"description": "A symphony orchestra is a large ensemble of musicians led by a conductor. Its instruments are divided into four groups: strings, woodwinds, brass and percussion. The strings are th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/122-ukrainian-folk-instruments": {
+			"title": "Ukrainian folk instruments",
+			"description": "Ukrainian folk instruments are the instruments that people made and played for songs, dances and stories. Among them are the bandura and the kobza with plucked strings, the lira wi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/134-opera-and-ballet": {
+			"title": "Opera and ballet",
+			"description": "Opera and ballet are musical theater. In an opera the characters mainly sing, and an orchestra plays with them. In a ballet they usually do not sing or speak: the story is told by ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/138-the-ukrainian-folk-song": {
+			"title": "The Ukrainian folk song",
+			"description": "A Ukrainian folk song is a song created by the people and passed on from mouth to mouth. Its author is usually unknown, and one song may have many versions. Songs go with the year'",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/155-baroque-music": {
+			"title": "Baroque music",
+			"description": "Baroque music is the music of Europe from about 1600 to 1750. It loved contrast, ornament and movement. Composers used polyphony, where several melodies sound together, and a stead",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/160-viennese-classicism": {
+			"title": "Viennese Classicism",
+			"description": "Viennese Classicism is a period of music of the second half of the 18th century and the beginning of the 19th, linked above all with Haydn, Mozart and Beethoven, who worked in Vien",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/165-romanticism-in-music": {
+			"title": "Romanticism in music",
+			"description": "Romanticism is a period of 19th century music in which composers put personal feelings, nature, legends and national culture in the center. They wrote short piano pieces called min",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/172-jazz-rock-and-pop-music": {
+			"title": "Jazz, rock and pop music",
+			"description": "Jazz, rock and pop are large families of music that grew up in the 20th century. Blues and jazz come from the culture of African Americans in the United States. Jazz is known for i",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/181-the-ukrainian-choral-concerto": {
+			"title": "The Ukrainian choral concerto",
+			"description": "A choral concerto is a large work for a choir without instruments, written on sacred texts and made of several contrasting sections or movements. In Ukraine it grew from the partes",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/185-lysenko-leontovych-and-the-ukrainian-classics": {
+			"title": "Lysenko, Leontovych and the Ukrainian classics",
+			"description": "Mykola Lysenko is considered the founder of the Ukrainian national school of composition: he built his operas, choirs and piano pieces on Ukrainian song and literature. Mykola Leon",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

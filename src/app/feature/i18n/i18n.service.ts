@@ -1,0 +1,51 @@
+import { inject, Service } from '@angular/core';
+import { LanguageService, TranslateService } from '@wawjs/ngx-translate';
+import { environment } from '../../../environments/environment';
+
+export type I18nVars = Record<string, string | number | null | undefined>;
+
+/**
+ * The app's texts in the active language. English keys in templates are looked up in the registered
+ * dictionaries. Placeholders use `{name}` and plural strings use `|` to separate forms.
+ * The value of `vars.count` selects the plural form.
+ */
+@Service()
+export class I18nService {
+	private readonly _translate = inject(TranslateService);
+	readonly language = inject(LanguageService).language;
+	readonly languages = environment.languages;
+
+	/** The text in the active language. Reads a signal, so templates and computeds follow language changes. */
+	t(text: string, vars?: I18nVars): string {
+		let value = this._translate.translate(text)();
+		if (value.includes('|') && vars && typeof vars['count'] === 'number') {
+			value = pluralForm(value, vars['count'], this.language());
+		}
+		return vars ? fill(value, vars) : value;
+	}
+
+	setLanguage(code: string): Promise<void> {
+		return this._translate.setLanguage(code);
+	}
+}
+
+/** Plural forms per language, in the order the translation lists them. */
+const PLURAL_ORDER: Record<string, Intl.LDMLPluralRule[]> = {
+	en: ['one', 'other'],
+	uk: ['one', 'few', 'many'],
+};
+
+function pluralForm(text: string, count: number, language: string): string {
+	const locale = environment.languages.find((item) => item.code === language)?.htmlLang ?? 'en';
+	const forms = text.split('|');
+	const order = PLURAL_ORDER[locale] ?? PLURAL_ORDER['en'];
+	const index = order.indexOf(new Intl.PluralRules(locale).select(count));
+	return forms[index < 0 ? forms.length - 1 : Math.min(index, forms.length - 1)];
+}
+
+function fill(text: string, vars: I18nVars): string {
+	return text.replace(/\{(\w+)\}/g, (match, key: string) => {
+		const value = vars[key];
+		return value === undefined ? match : String(value ?? '');
+	});
+}

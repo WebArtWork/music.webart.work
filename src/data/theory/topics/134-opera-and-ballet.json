@@ -1,0 +1,52 @@
+{
+	"n": 134,
+	"slug": "134-opera-and-ballet",
+	"title": {
+		"en": "Opera and ballet",
+		"ua": "Опера й балет"
+	},
+	"short": {
+		"en": "Opera and ballet are musical theater. In an opera the characters mainly sing, and an orchestra plays with them. In a ballet they usually do not sing or speak: the story is told by dance and music. Both usually have acts and often begin with an overture, an orchestral introduction. For example, in Ukraine the opera \"Zaporozhets za Dunaiem\" by Semen Hulak-Artemovsky is widely known.",
+		"ua": "Опера й балет це музичний театр. В опері герої переважно співають, а з ними грає оркестр. У балеті вони зазвичай не співають і не говорять: історію розповідають танець і музика. Обидва зазвичай поділені на дії й часто починаються увертюрою, тобто оркестровим вступом. Наприклад, в Україні широко відома опера Семена Гулака-Артемовського «Запорожець за Дунаєм»."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Opera was born in Italy around 1600: musicians wanted to tell ancient stories in singing. One of the first famous operas is \"Orfeo\" by Claudio Monteverdi (1607). Ballet grew out of court dances of Renaissance Italy and developed strongly in France. Both genres join music, theater and painting. Over the centuries, opera and ballet spread across Europe, and many countries created their own works on national stories.",
+			"rules": "A composer usually writes music to a story, though some ballets have no plot. The text of an opera, or the plan of a ballet, is called a libretto. In opera the voice carries the action and feelings. In ballet the dancers express them by movement, and the orchestra leads the story. A choreographer composes the dances. The music does more than accompany: it shows the character of a hero, the mood of a scene and what is about to happen. A short theme can remind the listener of one person.",
+			"method": "An overture is an orchestral piece before the action. An aria is a solo song where a character shows feelings. A recitative is singing close to speech, which moves the action on. An ensemble is singing by several soloists, for example a duet or a trio. A chorus shows the people or a crowd. An act is a large part of a performance. Ukrainian examples: \"Zaporozhets za Dunaiem\" by Hulak-Artemovsky (1863), the operas \"Natalka Poltavka\" and \"Taras Bulba\" by Mykola Lysenko, and the ballet \"The Forest Song\" by Mykhailo Skorulsky based on the play by Lesya Ukrainka. World examples: the operas \"The Magic Flute\" by Mozart, \"La Traviata\" by Giuseppe Verdi and \"Carmen\" by Georges Bizet; the ballets \"Giselle\" by Adolphe Adam and \"Coppelia\" by Leo Delibes. The orchestra plays in a pit in front of the stage, led by the conductor. In ballet a solo dance of one dancer is often called a variation.",
+			"example": "To name a number in an opera, ask who sings and what happens. One person sharing feelings in a developed melody sings an aria. Singing like talking that tells news or starts an action is a recitative. Two, three or more soloists form an ensemble. Many singers together are the chorus. Music by the orchestra before the curtain rises is the overture. First decide whether it is opera or ballet: if singing leads the action, it is opera, and if dance does, it is ballet, even when somebody sings in it. Then name the number.",
+			"mistakes": "Task: in a scene, a girl alone sings a long melodious song about her love. What is this number? Step 1: there is one singer, so it is not an ensemble or a chorus. Step 2: the melody is developed and expresses feelings, so it is not a recitative. Step 3: the answer is an aria. Try it: two characters sing together. What is it? (Answer: an ensemble, a duet.)",
+			"practice": "Not every opera has all these parts: some have spoken dialogue, and in some the numbers flow into one another without breaks. Common mistakes: calling a ballet an opera without singing and forgetting that dance is its main language; confusing the libretto with the score, which is the music notation; thinking that the overture is sung; mixing up aria and recitative. A story may also exist in several works by different composers, so always name the author.",
+			"related": "Singing voices and the choir (#113); The symphony orchestra (#117); Lysenko, Leontovych and the Ukrainian classics (#185)"
+		},
+		"ua": {
+			"idea": "Опера народилася в Італії близько 1600 року: музиканти хотіли розповідати давні сюжети співом. Одна з перших знаменитих опер це «Орфей» Клаудіо Монтеверді (1607). Балет виріс із придворних танців Італії доби Відродження та сильно розвинувся у Франції. Обидва жанри поєднують музику, театр і живопис. Упродовж століть опера й балет поширилися Європою, і чимало народів створили власні твори на сюжети зі своєї історії, казок і народного життя.",
+			"rules": "Композитор зазвичай пише музику до певної історії, хоча є й балети без сюжету. Текст опери, а також сценарій балету називають лібрето. В опері дію й почуття передає голос. У балеті танцівники виражають їх рухами, а оркестр веде розповідь. Танці створює балетмейстер (хореограф). Музика не лише супроводжує дію: вона показує вдачу героя, настрій сцени й те, що ось-ось станеться. Коротка тема може нагадувати слухачеві про певну особу, і коли вона повертається, ми згадуємо цього героя.",
+			"method": "Увертюра це оркестровий твір перед початком дії. Арія це сольний спів, у якому герой розкриває почуття. Речитатив це спів, близький до мовлення, який рухає дію. Ансамбль це спів кількох солістів, наприклад дует чи тріо. Хор зображує народ або натовп. Дія це велика частина вистави. Українські приклади: «Запорожець за Дунаєм» Гулака-Артемовського (1863), опери Миколи Лисенка «Наталка Полтавка» та «Тарас Бульба», балет Михайла Скорульського «Лісова пісня» за п’єсою Лесі Українки. Світові приклади: опери «Чарівна флейта» Моцарта, «Травіата» Джузеппе Верді та «Кармен» Жоржа Бізе; балети «Жізель» Адольфа Адана та «Коппелія» Лео Деліба. Оркестр грає в оркестровій ямі перед сценою під керуванням диригента. У балеті сольний танець одного виконавця часто називають варіацією, а танець удвох називають па-де-де.",
+			"example": "Щоб назвати номер в опері, запитайте, хто співає і що відбувається. Один герой, що ділиться почуттями в розгорнутій мелодії, співає арію. Спів, схожий на розмову, який повідомляє новину чи починає дію, це речитатив. Двоє, троє чи більше солістів утворюють ансамбль. Багато співаків разом це хор. Музика оркестру перед підняттям завіси це увертюра. Спершу визначте, опера це чи балет: якщо дію веде спів, це опера, а якщо танець, балет, навіть коли в ньому хтось співає. Після цього називайте номер.",
+			"mistakes": "Задача: у сцені дівчина сама співає довгу співучу пісню про своє кохання. Як називається цей номер? Крок 1: співає одна людина, отже це не ансамбль і не хор. Крок 2: мелодія розгорнута й передає почуття, отже це не речитатив. Крок 3: відповідь: арія. Спробуйте самі: двоє героїв співають разом. Що це? (Відповідь: ансамбль, а саме дует.)",
+			"practice": "Не в кожній опері є всі ці частини: у деяких є розмовні діалоги, а в інших номери переходять один в один без перерв. Типові помилки: називати балет оперою без співу й забувати, що танець є його головною мовою; плутати лібрето з партитурою, тобто нотним записом; думати, що увертюру співають; плутати арію з речитативом. Той самий сюжет може мати кілька музичних втілень у різних композиторів, тому називайте автора.",
+			"related": "Співацькі голоси та хор (#113); Симфонічний оркестр (#117); Лисенко, Леонтович та українська класика (#185)"
+		}
+	}
+}

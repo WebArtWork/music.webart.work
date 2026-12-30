@@ -1,0 +1,13 @@
+[
+	{"id": "sound-and-notation", "label": "Sound and notation", "labelUa": "Звук і нотний запис", "from": 1, "to": 16},
+	{"id": "rhythm-and-metre", "label": "Rhythm and metre", "labelUa": "Ритм і метр", "from": 17, "to": 32},
+	{"id": "modes-and-keys", "label": "Modes and keys", "labelUa": "Лади й тональності", "from": 33, "to": 48},
+	{"id": "intervals", "label": "Intervals", "labelUa": "Інтервали", "from": 49, "to": 62},
+	{"id": "chords-and-harmony", "label": "Chords and harmony", "labelUa": "Акорди й гармонія", "from": 63, "to": 80},
+	{"id": "means-of-expression", "label": "Means of expression", "labelUa": "Засоби музичної виразності", "from": 81, "to": 96},
+	{"id": "musical-form", "label": "Musical form", "labelUa": "Музична форма", "from": 97, "to": 112},
+	{"id": "voices-and-instruments", "label": "Voices and instruments", "labelUa": "Голоси та інструменти", "from": 113, "to": 130},
+	{"id": "genres-and-folk-music", "label": "Genres and folk music", "labelUa": "Жанри й народна музика", "from": 131, "to": 152},
+	{"id": "world-music-history", "label": "World music history", "labelUa": "Історія світової музики", "from": 153, "to": 178},
+	{"id": "ukrainian-music", "label": "Ukrainian music", "labelUa": "Українська музика", "from": 179, "to": 196}
+]
