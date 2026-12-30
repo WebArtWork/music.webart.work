@@ -1,0 +1,52 @@
+{
+	"n": 172,
+	"slug": "172-jazz-rock-and-pop-music",
+	"title": {
+		"en": "Jazz, rock and pop music",
+		"ua": "Джаз, рок і поп-музика"
+	},
+	"short": {
+		"en": "Jazz, rock and pop are large families of music that grew up in the 20th century. Blues and jazz come from the culture of African Americans in the United States. Jazz is known for improvisation and swing, rock for electric guitars and a strong beat, and pop for short songs with a chorus that is easy to remember. For example, Louis Armstrong became one of the most famous jazz musicians.",
+		"ua": "Джаз, рок і поп-музика: великі родини музики, що виросли у XX столітті. Блюз і джаз походять із культури афроамериканців у США. Джаз відомий імпровізацією та свінгом, рок електрогітарами й міцним ритмом, а поп-музика короткими піснями з приспівом, який легко запам’ятати. Наприклад, Луї Армстронг став одним із найвідоміших джазових музикантів."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "At the end of the 19th century African Americans in the southern United States sang work songs, spirituals and the blues, in which African traditions met European harmony. At the beginning of the 20th century jazz took shape, with New Orleans as one of its main cradles. In the 1950s rock and roll appeared, mixing rhythm and blues with country music, and from it rock grew in the 1960s. Pop music developed together with radio, records and television. Sound recording played a special role: an improvisation that is not written in notes could now be kept and heard far from the place where it was played.",
+			"rules": "These styles rest on rhythm and on the song or theme that players shape in their own way. In jazz a musician often improvises, that is, composes a melody while playing, usually over the chords of a known tune. Swing is a lively uneven way of playing pairs of notes: the first is held longer than the second. In rock and pop the backbeat is important: in four-four time the second and fourth beats are accented. Usually the rhythm section, that is, drums, bass and a chord instrument, keeps a steady pulse, and the soloist moves freely above it. This mix of order and freedom gives jazz its character.",
+			"method": "Blues often uses a twelve bar pattern built on the tonic, subdominant and dominant chords, and blue notes, that is, slightly lowered degrees of the scale. Famous jazz musicians are the trumpeter and singer Louis Armstrong and the pianist and bandleader Duke Ellington. Swing is also the name of the big band style popular in the 1930s. Early stars of rock and roll are Chuck Berry and Elvis Presley, and in the 1960s the British group The Beatles from Liverpool became world famous. A typical rock band has a singer, electric guitar, bass guitar and drums, often with keyboards. Pop song form usually alternates a verse, with new words, and a chorus, which repeats. A hook is a short catchy turn of melody or words.",
+			"example": "To tell the styles apart, ask what leads. If the soloists improvise on a theme and the rhythm swings, think of jazz. If loud electric guitars and drums carry a driving beat, think of rock. If a short song is built of verses and a repeated chorus made to be remembered, think of pop. In a blues task count the bars: a twelve bar pattern is a strong clue. When you listen to a song, try to clap on the second and fourth beats and find the places where the chorus begins.",
+			"mistakes": "Task: in the key of C major, name the three chords usually found in a simple twelve bar blues. Step 1: the blues uses the tonic, subdominant and dominant, that is, the chords on degrees I, IV and V. Step 2: the degrees of C major are C, D, E, F, G, A, B, so I is C, IV is F and V is G. Answer: C, F and G, often as seventh chords. Try it: what are the tonic, subdominant and dominant chords in G major? (Answer: G, C and D.)",
+			"practice": "The borders are not sharp: there are jazz rock, pop rock and many other mixtures. Improvisation is not random playing, because it follows the chords and the rhythm. It is also wrong to say that jazz and blues are the same: the blues is one of the roots of jazz and a style of its own. Pop is short for popular, but not every popular song of the past is pop music.",
+			"related": "Syncopation, triplets and ties (#24); The main triads of a key (#68); The dominant seventh chord (#72); Bars, metre and time signatures (#20)"
+		},
+		"ua": {
+			"idea": "Наприкінці XIX століття афроамериканці півдня США співали трудові пісні, спірічуелс і блюз, у яких африканські традиції поєдналися з європейською гармонією. На початку XX століття склався джаз, і одним з головних його осередків був Новий Орлеан. У 1950-х роках з’явився рок-н-рол, що поєднав ритм-енд-блюз із кантрі, а з нього у 1960-х виріс рок. Поп-музика розвивалася разом із радіо, платівками й телебаченням. Звукозапис відіграв особливу роль: імпровізацію, якої немає в нотах, тепер можна було зберегти й почути далеко від місця, де її зіграли.",
+			"rules": "Ці стилі спираються на ритм і на пісню чи тему, яку виконавці опрацьовують по-своєму. У джазі музикант часто імпровізує, тобто складає мелодію під час гри, зазвичай на акорди відомої теми. Свінг: жвава нерівна манера гри пар нот, коли першу тримають довше за другу. У році та поп-музиці важливий бекбіт: у розмірі чотири чверті акцентують другу й четверту долі. Зазвичай ритмічна секція, тобто ударні, бас і акордовий інструмент, тримає рівний пульс, а соліст вільно рухається поверх нього. Саме це поєднання порядку та свободи створює характерний настрій джазу.",
+			"method": "Блюз часто має дванадцятитактову схему на акордах тоніки, субдомінанти й домінанти та блюзові ноти, тобто трохи понижені ступені ладу. Відомі джазмени: трубач і співак Луї Армстронг та піаніст і керівник оркестру Дюк Еллінгтон. Свінгом називають також біг-бендовий стиль, популярний у 1930-х роках. Ранні зірки рок-н-ролу: Чак Беррі та Елвіс Преслі, а у 1960-х світову славу здобув британський гурт The Beatles із Ліверпуля. Типовий рок-гурт: вокаліст, електрогітара, бас-гітара й ударні, часто також клавішні. Пісня в поп-музиці зазвичай чергує куплет із новими словами та приспів, що повторюється. Хук: короткий чіпкий мотив або фраза.",
+			"example": "Щоб розрізняти стилі, запитайте, що веде. Якщо солісти імпровізують на тему, а ритм свінгує, думайте про джаз. Якщо гучні електрогітари й ударні тримають напористий ритм, думайте про рок. Якщо коротка пісня складається з куплетів і повторюваного приспіву, створеного, щоб запам’ятатися, думайте про поп-музику. У завданні про блюз рахуйте такти: дванадцятитактова схема є сильною підказкою. Коли слухаєте пісню, спробуйте відзначити плескачами другу й четверту долі та знайти місця, де починається приспів.",
+			"mistakes": "Завдання: назвіть у тональності до мажор три акорди, які зазвичай є в простому дванадцятитактовому блюзі. Крок 1: блюз використовує тоніку, субдомінанту й домінанту, тобто акорди I, IV і V ступенів. Крок 2: ступені до мажору: до, ре, мі, фа, соль, ля, сі, тому I це до, IV це фа, V це соль. Відповідь: акорди від до, фа й соль, часто у вигляді септакордів. Спробуйте самі: які основи тоніки, субдомінанти та домінанти в соль мажорі? (Відповідь: соль, до та ре.)",
+			"practice": "Межі між стилями не різкі: є джаз-рок, поп-рок та багато інших поєднань. Імпровізація не є грою навмання, бо вона тримається акордів і ритму. Неправильно також ототожнювати джаз і блюз: блюз є одним із коренів джазу та окремим стилем. Слово «поп» походить від «популярна», але не кожна популярна пісня минулого є поп-музикою.",
+			"related": "Синкопа, тріоль і ліга (#24); Головні тризвуки ладу (#68); Домінантсептакорд (#72); Такт, метр і розмір (#20)"
+		}
+	}
+}

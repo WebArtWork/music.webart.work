@@ -1,0 +1,52 @@
+{
+	"n": 53,
+	"slug": "053-inversion-consonance-and-dissonance",
+	"title": {
+		"en": "Inversion, consonance and dissonance",
+		"ua": "Обернення інтервалів, консонанси й дисонанси"
+	},
+	"short": {
+		"en": "To invert an interval is to move one of its sounds by an octave so that the lower one becomes the upper one. The numbers of an interval and its inversion add up to nine: a third becomes a sixth. Intervals are also divided into consonances, which sound stable and blended, and dissonances, which sound tense. For example, C and E is a consonance, and C and D is a dissonance.",
+		"ua": "Обернути інтервал означає перенести один із його звуків на октаву так, щоб нижній став верхнім. Числа інтервалу та його обернення в сумі дають дев’ять: терція стає секстою. Інтервали також поділяють на консонанси, які звучать злагоджено й стійко, та дисонанси, які звучать напружено. Наприклад, до та мі є консонансом, а до та ре дисонансом."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Musicians noticed that the same two notes keep a family likeness when one of them jumps an octave, and that some pairs of sounds merge while others clash. Inversion answers how an interval changes after such a jump. The division into consonances and dissonances helps composers to create tension and to release it. Its rules changed over the centuries: in the Middle Ages the third was not treated as a full consonance.",
+			"rules": "An interval and its inversion together fill exactly an octave. Move the lower sound an octave up, or the upper one an octave down. The number of the new interval is nine minus the old number, and its semitones are twelve minus the old semitones. The quality turns into the opposite one, except for perfect intervals, which stay perfect. Consonances are heard as calm and can end a phrase. Dissonances are heard as tense and usually move on to a consonance. This movement is called resolution. Because inversion only moves a sound by an octave, the note names do not change. That is why an interval and its inversion belong to the same group: a consonance stays a consonance and a dissonance stays a dissonance.",
+			"method": "The pairs are unison and octave, second and seventh, third and sixth, fourth and fifth. Major becomes minor, minor becomes major, augmented becomes diminished, diminished becomes augmented. Perfect consonances are the unison, octave, fifth and fourth. Imperfect consonances are major and minor thirds and sixths. Dissonances are major and minor seconds and sevenths and the tritone. Ukrainian textbooks often put the unison and octave into a separate group of the most blended consonances. The tritone, 6 semitones, is an augmented fourth or a diminished fifth, and its inversion is again a tritone. In a natural major key it lies between the fourth and the seventh degrees, in C major between F and B.",
+			"example": "To find an inversion, subtract the number from nine and change the quality: a minor third becomes a major sixth. Check by semitones: the two sizes must give 12. To decide whether an interval is consonant, first name it and then look at its group. To resolve the tritone of a major key, move each sound by a step: the augmented fourth F and B opens outward into the sixth E and C, and the diminished fifth B and F closes inward into the third C and E. Learn three pairs of semitones by heart: 3 and 9, 4 and 8, 5 and 7. They cover the consonances that are inverted most often in tasks.",
+			"mistakes": "Task: invert the major second C and D and say whether the result is consonant. Move C an octave up: now D is below and C is above. Nine minus two is seven, and major becomes minor, so this is a minor seventh. Check the semitones: 2 and 10 give 12. A seventh is a dissonance. Try it: invert the perfect fifth C and G. (Answer: the perfect fourth G and C, 5 semitones, a consonance.)",
+			"practice": "The rule of nine works for intervals within an octave. Consonance does not mean good and dissonance does not mean bad: music needs both. In strict voice leading a fourth above the lowest voice is treated as a dissonance, although school theory lists the fourth among the consonances. Common mistakes: making the numbers add up to eight; keeping major as major after inversion; changing a perfect interval into a major or minor one.",
+			"related": "Intervals and their size (#49); Triads and their inversions (#63); The dominant seventh chord (#72)"
+		},
+		"ua": {
+			"idea": "Музиканти помітили, що дві ті самі ноти зберігають споріднене звучання, коли одна з них переноситься на октаву, і що одні пари звуків зливаються, а інші ніби сперечаються. Обернення пояснює, як змінюється інтервал після такого перенесення. Поділ на консонанси й дисонанси допомагає композиторам створювати напруження та знімати його. Ці правила змінювалися впродовж століть: у Середньовіччі терцію не вважали повноцінним консонансом.",
+			"rules": "Інтервал і його обернення разом заповнюють рівно октаву. Нижній звук переносять на октаву вгору або верхній на октаву вниз. Число нового інтервалу дорівнює дев’ять мінус старе число, а кількість півтонів дванадцять мінус стара кількість. Якість змінюється на протилежну, крім чистих інтервалів, які залишаються чистими. Консонанси сприймаються спокійно, ними можна завершити фразу. Дисонанси напружені й зазвичай переходять у консонанс. Такий перехід називають розв’язанням. Оскільки під час обернення звук лише переноситься на октаву, назви нот не змінюються. Тому інтервал та його обернення належать до однієї групи: консонанс лишається консонансом, а дисонанс дисонансом.",
+			"method": "Пари обернень: прима й октава, секунда й септима, терція й секста, кварта й квінта. Великий інтервал стає малим, малий великим, збільшений зменшеним, зменшений збільшеним. Досконалими консонансами є прима, октава, квінта й кварта. Недосконалими консонансами є великі та малі терції й сексти. Дисонансами є великі та малі секунди й септими, а також тритон. В українських підручниках приму й октаву часто виділяють в окрему групу найбільш злитих консонансів. Тритон (6 півтонів) є збільшеною квартою або зменшеною квінтою, а його обернення знову тритон. У натуральному мажорі він лежить між IV і VII ступенями, у до мажорі між фа та сі.",
+			"example": "Щоб знайти обернення, відніміть число інтервалу від дев’яти й змініть якість: мала терція стає великою секстою. Перевірте півтонами: два розміри мають дати 12. Щоб визначити, чи є інтервал консонансом, спочатку назвіть його, а потім знайдіть його групу. Щоб розв’язати тритон мажору, перемістіть кожен звук на сусідній ступінь: збільшена кварта фа та сі розходиться в сексту мі та до, а зменшена квінта сі та фа сходиться в терцію до та мі. Запам’ятайте три пари півтонів: 3 і 9, 4 і 8, 5 і 7. Вони охоплюють консонанси, які найчастіше доводиться обертати в завданнях.",
+			"mistakes": "Задача: оберніть велику секунду до та ре й скажіть, чи є результат консонансом. Переносимо до на октаву вгору: тепер ре внизу, а до вгорі. Дев’ять мінус два дорівнює сім, а великий інтервал стає малим, отже це мала септима. Перевіряємо півтони: 2 і 10 дають 12. Септима є дисонансом. Спробуйте самі: оберніть чисту квінту до та соль. (Відповідь: чиста кварта соль та до, 5 півтонів, консонанс.)",
+			"practice": "Правило дев’яти діє для інтервалів у межах октави. Консонанс не означає добрий, а дисонанс поганий: музиці потрібні обидва. У строгому голосоведенні кварту над нижнім голосом вважають дисонансом, хоча шкільна теорія зараховує кварту до консонансів. Типові помилки: вважати, що сума чисел дорівнює вісім; залишати великий інтервал великим після обернення; перетворювати чистий інтервал на великий чи малий.",
+			"related": "Інтервали та їхня величина (#49); Тризвуки та їхні обернення (#63); Домінантсептакорд (#72)"
+		}
+	}
+}

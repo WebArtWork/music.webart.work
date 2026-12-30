@@ -1,0 +1,242 @@
+[
+	{
+		"n": 1,
+		"slug": "001-musical-sound-and-its-properties",
+		"title": {
+			"en": "Musical sound and its properties",
+			"ua": "Музичний звук та його властивості"
+		}
+	},
+	{
+		"n": 3,
+		"slug": "003-notes-octaves-and-the-keyboard",
+		"title": {
+			"en": "Notes, octaves and the keyboard",
+			"ua": "Ноти, октави та клавіатура"
+		}
+	},
+	{
+		"n": 5,
+		"slug": "005-the-staff-and-clefs",
+		"title": {
+			"en": "The staff and clefs",
+			"ua": "Нотний стан і ключі"
+		}
+	},
+	{
+		"n": 8,
+		"slug": "008-tones-semitones-and-accidentals",
+		"title": {
+			"en": "Tones, semitones and accidentals",
+			"ua": "Тон, півтон і знаки альтерації"
+		}
+	},
+	{
+		"n": 17,
+		"slug": "017-note-values-and-rests",
+		"title": {
+			"en": "Note values and rests",
+			"ua": "Тривалості нот і паузи"
+		}
+	},
+	{
+		"n": 20,
+		"slug": "020-bars-metre-and-time-signatures",
+		"title": {
+			"en": "Bars, metre and time signatures",
+			"ua": "Такт, метр і розмір"
+		}
+	},
+	{
+		"n": 24,
+		"slug": "024-syncopation-triplets-and-ties",
+		"title": {
+			"en": "Syncopation, triplets and ties",
+			"ua": "Синкопа, тріоль і ліга"
+		}
+	},
+	{
+		"n": 33,
+		"slug": "033-major-and-minor",
+		"title": {
+			"en": "Major and minor",
+			"ua": "Мажор і мінор"
+		}
+	},
+	{
+		"n": 37,
+		"slug": "037-scales-major-and-three-forms-of-minor",
+		"title": {
+			"en": "Scales: major and three forms of minor",
+			"ua": "Гами: мажорна й три види мінорної"
+		}
+	},
+	{
+		"n": 40,
+		"slug": "040-keys-and-the-circle-of-fifths",
+		"title": {
+			"en": "Keys and the circle of fifths",
+			"ua": "Тональності та квінтове коло"
+		}
+	},
+	{
+		"n": 49,
+		"slug": "049-intervals-and-their-size",
+		"title": {
+			"en": "Intervals and their size",
+			"ua": "Інтервали та їхня величина"
+		}
+	},
+	{
+		"n": 53,
+		"slug": "053-inversion-consonance-and-dissonance",
+		"title": {
+			"en": "Inversion, consonance and dissonance",
+			"ua": "Обернення інтервалів, консонанси й дисонанси"
+		}
+	},
+	{
+		"n": 63,
+		"slug": "063-triads-and-their-inversions",
+		"title": {
+			"en": "Triads and their inversions",
+			"ua": "Тризвуки та їхні обернення"
+		}
+	},
+	{
+		"n": 68,
+		"slug": "068-the-main-triads-of-a-key",
+		"title": {
+			"en": "The main triads of a key",
+			"ua": "Головні тризвуки ладу"
+		}
+	},
+	{
+		"n": 72,
+		"slug": "072-the-dominant-seventh-chord",
+		"title": {
+			"en": "The dominant seventh chord",
+			"ua": "Домінантсептакорд"
+		}
+	},
+	{
+		"n": 84,
+		"slug": "084-tempo-dynamics-articulation-and-timbre",
+		"title": {
+			"en": "Tempo, dynamics, articulation and timbre",
+			"ua": "Темп, динаміка, штрихи й тембр"
+		}
+	},
+	{
+		"n": 88,
+		"slug": "088-texture-from-one-voice-to-polyphony",
+		"title": {
+			"en": "Texture: from one voice to polyphony",
+			"ua": "Музична фактура: від одноголосся до поліфонії"
+		}
+	},
+	{
+		"n": 97,
+		"slug": "097-simple-musical-forms",
+		"title": {
+			"en": "Simple musical forms",
+			"ua": "Прості музичні форми"
+		}
+	},
+	{
+		"n": 106,
+		"slug": "106-sonata-form-and-the-symphony",
+		"title": {
+			"en": "Sonata form and the symphony",
+			"ua": "Сонатна форма й симфонія"
+		}
+	},
+	{
+		"n": 113,
+		"slug": "113-singing-voices-and-the-choir",
+		"title": {
+			"en": "Singing voices and the choir",
+			"ua": "Співацькі голоси та хор"
+		}
+	},
+	{
+		"n": 117,
+		"slug": "117-the-symphony-orchestra",
+		"title": {
+			"en": "The symphony orchestra",
+			"ua": "Симфонічний оркестр"
+		}
+	},
+	{
+		"n": 122,
+		"slug": "122-ukrainian-folk-instruments",
+		"title": {
+			"en": "Ukrainian folk instruments",
+			"ua": "Українські народні інструменти"
+		}
+	},
+	{
+		"n": 134,
+		"slug": "134-opera-and-ballet",
+		"title": {
+			"en": "Opera and ballet",
+			"ua": "Опера й балет"
+		}
+	},
+	{
+		"n": 138,
+		"slug": "138-the-ukrainian-folk-song",
+		"title": {
+			"en": "The Ukrainian folk song",
+			"ua": "Українська народна пісня"
+		}
+	},
+	{
+		"n": 155,
+		"slug": "155-baroque-music",
+		"title": {
+			"en": "Baroque music",
+			"ua": "Музика бароко"
+		}
+	},
+	{
+		"n": 160,
+		"slug": "160-viennese-classicism",
+		"title": {
+			"en": "Viennese Classicism",
+			"ua": "Віденський класицизм"
+		}
+	},
+	{
+		"n": 165,
+		"slug": "165-romanticism-in-music",
+		"title": {
+			"en": "Romanticism in music",
+			"ua": "Музичний романтизм"
+		}
+	},
+	{
+		"n": 172,
+		"slug": "172-jazz-rock-and-pop-music",
+		"title": {
+			"en": "Jazz, rock and pop music",
+			"ua": "Джаз, рок і поп-музика"
+		}
+	},
+	{
+		"n": 181,
+		"slug": "181-the-ukrainian-choral-concerto",
+		"title": {
+			"en": "The Ukrainian choral concerto",
+			"ua": "Український хоровий концерт"
+		}
+	},
+	{
+		"n": 185,
+		"slug": "185-lysenko-leontovych-and-the-ukrainian-classics",
+		"title": {
+			"en": "Lysenko, Leontovych and the Ukrainian classics",
+			"ua": "Лисенко, Леонтович та українська класика"
+		}
+	}
+]

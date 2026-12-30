@@ -1,0 +1,52 @@
+{
+	"n": 88,
+	"slug": "088-texture-from-one-voice-to-polyphony",
+	"title": {
+		"en": "Texture: from one voice to polyphony",
+		"ua": "Музична фактура: від одноголосся до поліфонії"
+	},
+	"short": {
+		"en": "Texture is the way the sounds of a piece are arranged: how many voices there are and how they relate to one another. In monody there is a single melody. In homophony one voice leads and the others accompany it. In polyphony several independent melodies sound at once. For example, when a singer sings a tune and a guitar plays chords, the texture is homophonic, and when children sing a round, it is polyphonic.",
+		"ua": "Фактура є способом викладу звуків у творі: скільки в ньому голосів і як вони пов’язані між собою. У монодії є лише одна мелодія. У гомофонії один голос веде, а інші його супроводжують. У поліфонії одночасно звучать кілька самостійних мелодій. Наприклад, коли співак співає пісню, а гітара грає акорди, фактура гомофонна, а коли діти співають канон, вона поліфонічна."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The oldest way of making music is a single melody, sung alone or by many people together. The church chant of the Middle Ages, known as Gregorian chant, was sung in one line. From about the 9th century musicians in Western Europe began to add a second voice to it, and over the following centuries polyphony grew very rich. It reached high points in the Renaissance and the Baroque. In the time of Classicism the melody with accompaniment became the leading way of writing.",
+			"rules": "To understand texture, ask what each voice does. A voice here means one melodic line, sung or played. If there is only one line, even doubled by many performers or in other octaves, it is monody. If one line is the main one and the others support it with chords or figures, it is homophony. If two or more lines each have their own melody and rhythm and are of similar importance, it is polyphony.",
+			"method": "Monody is one melody without accompaniment. Unison means several performers sounding the same pitches, and the texture stays one-voiced. Homophony, or homophonic harmonic texture, is melody plus accompaniment. In chordal texture, common in choral singing, all voices move mostly in the same rhythm and the top voice usually carries the tune. Polyphony has several kinds. Imitative polyphony means that one voice repeats what another has just sung. A canon is strict imitation: the voices perform the same melody, entering one after another. A fugue is a polyphonic piece built on a short theme (the subject) that each voice takes up in turn, often at a different pitch. Johann Sebastian Bach wrote two books called The Well-Tempered Clavier, each with 24 preludes and fugues. Ukrainian folk singing often has the so-called subvoice polyphony: the other singers vary the main melody while it sounds.",
+			"example": "Listen or look at the score in steps. First count the lines: one or several. If several, ask whether you can name one main melody and whether the others only support it. If they do, the texture is homophonic. If each line could be hummed as a tune of its own, it is polyphonic. Then check for imitation: does a later voice repeat the beginning of an earlier one? An exact repeat of the whole melody points to a canon, and a short theme that enters in turn, followed by free continuation, points to a fugue.",
+			"mistakes": "Task: a round has a melody of 8 bars. Three groups sing it once each, entering 2 bars apart. What is the texture, and in which bar does the last group finish? The groups sing the same melody with delayed entries, so this is a canon, a kind of polyphony. The first group starts in bar 1, the second in bar 3, the third in bar 5. The third sings 8 bars: from bar 5 through bar 12. So it finishes in bar 12. Try it: two groups, a melody of 8 bars, the second enters 4 bars later. In which bar does it finish? (Answer: in bar 12.)",
+			"practice": "Real pieces often change texture from one section to another or mix two kinds, for example an imitation over chords. Common mistakes: calling unison singing of a large choir polyphony, although many people can sing one line; thinking that homophony means one voice; calling every piece with several instruments polyphonic; mixing up a canon, where the whole melody is repeated, with a fugue, where only the theme returns and the rest is free.",
+			"related": "The main triads of a key (#68); Baroque music (#155); The Ukrainian folk song (#138)"
+		},
+		"ua": {
+			"idea": "Найдавніший спосіб музикування: одна мелодія, яку співає одна людина або багато людей разом. Церковний спів Середньовіччя, відомий як григоріанський хорал, виконували в один голос. Приблизно з IX століття музиканти Західної Європи почали додавати до нього другий голос, і за наступні століття поліфонія стала дуже багатою. Вершин вона досягла в добу Відродження та бароко. У добу класицизму провідним способом письма стала мелодія з супроводом.",
+			"rules": "Щоб зрозуміти фактуру, запитайте, що робить кожен голос. Голосом тут називають одну мелодичну лінію, яку співають або грають. Якщо лінія лише одна, навіть подвоєна багатьма виконавцями чи в інших октавах, це монодія. Якщо одна лінія головна, а інші підтримують її акордами чи фігураціями, це гомофонія. Якщо дві або більше ліній мають власну мелодію й ритм і приблизно однакову вагу, це поліфонія.",
+			"method": "Монодія є однією мелодією без супроводу. Унісон означає, що кілька виконавців звучать на тій самій висоті, і фактура лишається одноголосною. Гомофонія, або гомофонно-гармонічна фактура, є мелодією з акомпанементом. В акордовій фактурі, поширеній у хоровому співі, усі голоси рухаються здебільшого в одному ритмі, а мелодію зазвичай веде верхній. Поліфонія буває різною. Імітаційна поліфонія означає, що один голос повторює те, що щойно проспівав інший. Канон є суворою імітацією: голоси виконують ту саму мелодію, вступаючи один за одним. Фуга є поліфонічним твором на коротку тему, яку голоси проводять по черзі, часто на різній висоті. Йоганн Себастьян Бах написав два томи «Добре темперованого клавіру», у кожному по 24 прелюдії та фуги. Для українського народного співу характерна підголоскова поліфонія: інші співаки видозмінюють основну мелодію, поки вона звучить.",
+			"example": "Слухайте твір або розглядайте ноти за кроками. Спочатку порахуйте лінії: одна чи кілька. Якщо кілька, з’ясуйте, чи можна назвати одну головну мелодію і чи інші лише її підтримують. Якщо так, фактура гомофонна. Якщо кожну лінію можна наспівати як окрему мелодію, вона поліфонічна. Потім перевірте імітацію: чи повторює пізніший голос початок ранішого? Точне повторення всієї мелодії вказує на канон, а коротка тема, що вступає по черзі й далі продовжується вільно, вказує на фугу.",
+			"mistakes": "Завдання: мелодія канону має 8 тактів. Три групи співають її по одному разу, вступаючи з проміжком 2 такти. Яка це фактура і в якому такті закінчить остання група? Групи співають ту саму мелодію з запізненими вступами, отже це канон, вид поліфонії. Перша група починає в 1-му такті, друга в 3-му, третя в 5-му. Третя співає 8 тактів: з 5-го по 12-й включно. Отже, вона закінчить у 12-му такті. Спробуйте самі: дві групи, мелодія на 8 тактів, друга вступає на 4 такти пізніше. У якому такті вона закінчить? (Відповідь: у 12-му.)",
+			"practice": "Справжні твори часто змінюють фактуру від розділу до розділу або поєднують два види, наприклад імітацію на тлі акордів. Типові помилки: називати унісонний спів великого хору поліфонією, хоча багато людей можуть співати одну лінію; думати, що гомофонія означає один голос; вважати поліфонічним кожен твір для кількох інструментів; плутати канон, де повторюється вся мелодія, з фугою, де повертається лише тема, а решта вільна.",
+			"related": "Головні тризвуки ладу (#68); Музика бароко (#155); Українська народна пісня (#138)"
+		}
+	}
+}

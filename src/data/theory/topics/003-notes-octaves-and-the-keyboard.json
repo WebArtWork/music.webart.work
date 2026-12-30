@@ -1,0 +1,52 @@
+{
+	"n": 3,
+	"slug": "003-notes-octaves-and-the-keyboard",
+	"title": {
+		"en": "Notes, octaves and the keyboard",
+		"ua": "Ноти, октави та клавіатура"
+	},
+	"short": {
+		"en": "Music uses seven main note names: C, D, E, F, G, A and B. After B the names start again from C, and the new C sounds similar to the first one, only higher. The distance from one note to the nearest note with the same name is an octave. On a keyboard, C is the white key just to the left of a group of two black keys.",
+		"ua": "У музиці є сім основних назв нот: до, ре, мі, фа, соль, ля, сі. Після сі назви повторюються знову від до, і нове до звучить схоже на перше, тільки вище. Відстань від одного звуку до найближчого з такою самою назвою називають октавою. На клавіатурі до: це біла клавіша ліворуч від групи з двох чорних."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Musicians needed names to talk about sounds and to teach songs. The syllables do (first ut), re, mi, fa, sol and la are linked with Guido of Arezzo, an Italian monk of the eleventh century: he took them from the first syllables of the lines of a Latin hymn. The syllable si was added later. Letter names are even older as a way of marking pitches and are used today in many countries.",
+			"rules": "The seven names repeat again and again from low sounds to high ones. When a note returns, its frequency is exactly twice that of the previous note with the same name, so our ear hears the two as very similar. Each such group, from C up to the next B, is called an octave. Octaves have their own names or numbers, so we can say which C we mean. On a keyboard the low sounds are on the left and the high sounds are on the right.",
+			"method": "The note names in order are C, D, E, F, G, A, B. In the syllable system they are do, re, mi, fa, sol, la, si. In English, B means B natural. In Ukraine and Germany the same note is written H, and there B means B flat. Octaves are numbered: middle C is C4, and the A of 440 Hz is A4. A new number begins at every C, so the B just below middle C is B3. White keys give the seven main notes. Black keys come in groups of two and three and give the sounds between some of them. C is to the left of the two black keys, F is to the left of the three black keys. A full piano usually has 88 keys.",
+			"example": "To find any white key, first find a group of two or three black keys. In the group of two, C is on the left, D is in the middle and E is on the right. In the group of three, F is on the left, G and A are between the black keys, and B is on the right. To count up, move to the right and go through the names in order, starting again after B. To count down, move to the left and say the names backwards. Change the octave number when you pass from B to C.",
+			"mistakes": "Task: you are on A4. Which note is three white keys to the right, and in which octave is it? Step 1: the first key to the right is B4. Step 2: the second is C, and here a new octave begins, so it is C5. Step 3: the third is D5. The answer is D5. Try it: you are on D4. Which note is two white keys to the left? (Answer: B3, because one key left is C4 and the next is B of the lower octave.)",
+			"practice": "The keyboard shows the order of sounds well, but on strings or wind instruments the same notes are found in other ways. Common mistakes: starting an octave from A instead of C; taking the key left of the three black keys for C, although it is F; giving B3 and B4 the same number because they are close on the keyboard or in the names; forgetting that an octave joins eight letters counted from C to the next C, although there are only seven different names.",
+			"related": "Musical sound and its properties (#1); The staff and clefs (#5); Tones, semitones and accidentals (#8)"
+		},
+		"ua": {
+			"idea": "Музикантам були потрібні назви, щоб говорити про звуки та вчити пісні. Склади до (спершу ут), ре, мі, фа, соль і ля пов’язують із Гвідо д’Ареццо, італійським ченцем XI століття: він узяв їх із початкових складів рядків латинського гімну. Склад сі додали пізніше. Літерні позначення висоти ще давніші, і їх досі вживають у багатьох країнах.",
+			"rules": "Сім назв повторюються знову й знову від низьких звуків до високих. Коли назва повертається, частота звуку рівно вдвічі більша, ніж у попереднього з такою самою назвою, тому наше вухо чує ці два звуки дуже схожими. Кожну таку групу від до до наступного сі називають октавою. Октави мають власні назви, тому можна сказати, про яке саме до йдеться. На клавіатурі низькі звуки ліворуч, а високі праворуч.",
+			"method": "Назви нот за порядком: до (C), ре (D), мі (E), фа (F), соль (G), ля (A), сі (H). Увага: в Україні й Німеччині сі позначають літерою H, а літера B означає сі-бемоль. В англомовних країнах сі позначають літерою B. Назви октав знизу вгору: субконтроктава, контроктава, велика, мала, перша, друга, третя, четверта, п’ята. Середнє до на клавіатурі це до першої октави, а ля з частотою 440 Гц це ля першої октави. Нова октава починається з кожного до, тому сі, що нижче за до першої октави, належить до малої октави. Білі клавіші дають сім основних звуків. Чорні розташовані групами по дві й по три та дають звуки між деякими з них. До лежить ліворуч від двох чорних клавіш, фа ліворуч від трьох. Повне фортепіано зазвичай має 88 клавіш.",
+			"example": "Щоб знайти білу клавішу, спочатку знайдіть групу з двох або трьох чорних. Біля групи з двох ліворуч до, посередині ре, праворуч мі. Біля групи з трьох ліворуч фа, між чорними клавішами соль і ля, праворуч сі. Щоб рахувати вгору, рухайтеся праворуч і називайте ноти за порядком, після сі починайте знову з до. Щоб рахувати вниз, рухайтеся ліворуч і називайте ноти у зворотному порядку. Переходячи із сі на до, змінюйте назву октави.",
+			"mistakes": "Завдання: ви на ля першої октави. Яка нота на три білі клавіші праворуч і в якій вона октаві? Крок 1: перша клавіша праворуч це сі першої октави. Крок 2: друга це до, і тут починається нова октава, тобто друга. Крок 3: третя це ре другої октави. Відповідь: ре другої октави. Спробуйте самі: ви на ре першої октави. Яка нота на дві білі клавіші ліворуч? (Відповідь: сі малої октави, бо одна клавіша ліворуч це до першої октави, а наступна вже сі нижчої октави.)",
+			"practice": "Клавіатура добре показує порядок звуків, але на струнних і духових інструментах ті самі ноти знаходять інакше. Типові помилки: починати октаву з ля замість до; приймати клавішу ліворуч від трьох чорних за до, хоча це фа; відносити сі до тієї самої октави, що й сусіднє праворуч до; читати літеру B як сі, хоча в українському записі це сі-бемоль; забувати, що від до до наступного до вісім ступенів, хоча різних назв лише сім.",
+			"related": "Музичний звук та його властивості (#1); Нотний стан і ключі (#5); Тон, півтон і знаки альтерації (#8)"
+		}
+	}
+}

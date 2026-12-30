@@ -1,0 +1,8048 @@
+[
+	{
+		"id": "q1-1",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which property of a sound helps us tell a violin from a flute when they play the same note equally loudly and equally long?",
+			"ua": "Яка властивість звуку допомагає відрізнити скрипку від флейти, коли вони грають ту саму ноту однаково гучно й однаково довго?"
+		},
+		"solution": {
+			"en": "Timbre is the color of a sound, by which we recognize an instrument. The pitch here is the same.",
+			"ua": "Тембр є забарвленням звуку, за яким ми впізнаємо інструмент. Висота тут однакова."
+		},
+		"options": [
+			{
+				"en": "Timbre",
+				"ua": "Тембр"
+			},
+			{
+				"en": "Pitch",
+				"ua": "Висота"
+			},
+			{
+				"en": "Duration",
+				"ua": "Тривалість"
+			},
+			{
+				"en": "Loudness",
+				"ua": "Гучність"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q1-2",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The louder a sound is, the higher its frequency.",
+			"ua": "Що гучніший звук, то більша його частота."
+		},
+		"solution": {
+			"en": "Loudness depends on how wide the vibrations swing. Frequency sets the pitch, not the loudness.",
+			"ua": "Гучність залежить від розмаху коливань. Частота визначає висоту, а не гучність."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q1-3",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The number of vibrations in one second is called ___.",
+			"ua": "Кількість коливань за одну секунду називають ___."
+		},
+		"solution": {
+			"en": "Frequency is measured in hertz, and it sets the pitch of a sound.",
+			"ua": "Частоту вимірюють у герцах, і вона визначає висоту звуку."
+		},
+		"accepted": {
+			"en": [
+				"frequency"
+			],
+			"ua": [
+				"частотою",
+				"частота"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q1-4",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each change with the property of the sound that it changes.",
+			"ua": "Установіть відповідність між зміною та властивістю звуку, яка змінюється."
+		},
+		"solution": {
+			"en": "A harder pluck gives a wider swing, a shorter string vibrates faster, a longer hold lasts more, and another instrument has another color.",
+			"ua": "Сильніший щипок дає більший розмах, коротша струна коливається швидше, довше тримання збільшує тривалість, а інший інструмент має інше забарвлення."
+		},
+		"options": [
+			{
+				"en": "A string is plucked harder",
+				"ua": "Струну смикнули сильніше"
+			},
+			{
+				"en": "A string is made shorter",
+				"ua": "Струну зробили коротшою"
+			},
+			{
+				"en": "A note is held longer",
+				"ua": "Ноту тримають довше"
+			},
+			{
+				"en": "A melody moves from a flute to a cello in the same octave",
+				"ua": "Мелодію передали від флейти віолончелі в тій самій октаві"
+			}
+		],
+		"targets": [
+			{
+				"en": "loudness",
+				"ua": "гучність"
+			},
+			{
+				"en": "pitch",
+				"ua": "висота"
+			},
+			{
+				"en": "duration",
+				"ua": "тривалість"
+			},
+			{
+				"en": "timbre",
+				"ua": "тембр"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q1-5",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which of these gives a sound with a definite pitch?",
+			"ua": "Що з переліченого дає звук із визначеною висотою?"
+		},
+		"solution": {
+			"en": "A string vibrates regularly, so we hear a clear pitch. The other sounds are noises.",
+			"ua": "Струна коливається рівномірно, тому ми чуємо чітку висоту. Решта звуків є шумами."
+		},
+		"options": [
+			{
+				"en": "A vibrating string of a bandura",
+				"ua": "Коливання струни бандури"
+			},
+			{
+				"en": "Rustling paper",
+				"ua": "Шелест паперу"
+			},
+			{
+				"en": "A knock on a door",
+				"ua": "Стук у двері"
+			},
+			{
+				"en": "Footsteps on gravel",
+				"ua": "Кроки по гравію"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q1-6",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "A4 has a frequency of 440 Hz. What is the frequency of the A one octave higher, in hertz?",
+			"ua": "Ля першої октави має частоту 440 Гц. Яка частота в герцах у ля на октаву вище?"
+		},
+		"solution": {
+			"en": "One octave up doubles the frequency: 440 times 2 is 880.",
+			"ua": "На октаву вгору частота подвоюється: 440 помножити на 2 буде 880."
+		},
+		"answer": 880
+	},
+	{
+		"id": "q1-7",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A4 has a frequency of 440 Hz. What is the frequency of the A two octaves lower, in hertz?",
+			"ua": "Ля першої октави має частоту 440 Гц. Яка частота в герцах у ля на дві октави нижче?"
+		},
+		"solution": {
+			"en": "Each octave down halves the frequency: 440, then 220, then 110.",
+			"ua": "Кожна октава вниз зменшує частоту вдвічі: 440, потім 220, потім 110."
+		},
+		"answer": 110
+	},
+	{
+		"id": "q1-8",
+		"theory": 1,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "multi",
+		"text": {
+			"en": "A singer sings the same note again, but much more softly and twice as long. Which properties of the sound changed?",
+			"ua": "Співачка співає ту саму ноту ще раз, але набагато тихіше й удвічі довше. Які властивості звуку змінилися?"
+		},
+		"solution": {
+			"en": "Softer means another loudness, and twice as long means another duration. The same note keeps its pitch and frequency.",
+			"ua": "Тихіше означає іншу гучність, а вдвічі довше означає іншу тривалість. Та сама нота зберігає висоту й частоту."
+		},
+		"options": [
+			{
+				"en": "Loudness",
+				"ua": "Гучність"
+			},
+			{
+				"en": "Duration",
+				"ua": "Тривалість"
+			},
+			{
+				"en": "Pitch",
+				"ua": "Висота"
+			},
+			{
+				"en": "Frequency of the note",
+				"ua": "Частота ноти"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q3-1",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which white key lies just to the left of a group of two black keys?",
+			"ua": "Яка біла клавіша розташована одразу ліворуч від групи з двох чорних?"
+		},
+		"solution": {
+			"en": "C is left of the two black keys. F is left of the group of three.",
+			"ua": "До лежить ліворуч від двох чорних клавіш. Фа розташоване ліворуч від групи з трьох."
+		},
+		"options": [
+			{
+				"en": "C",
+				"ua": "До"
+			},
+			{
+				"en": "F",
+				"ua": "Фа"
+			},
+			{
+				"en": "A",
+				"ua": "Ля"
+			},
+			{
+				"en": "E",
+				"ua": "Мі"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q3-2",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A new octave begins at the note A.",
+			"ua": "Нова октава починається з ноти ля."
+		},
+		"solution": {
+			"en": "A new octave begins at every C.",
+			"ua": "Нова октава починається з кожного до."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q3-3",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The distance from one note to the nearest note with the same name is called an ___.",
+			"ua": "Відстань від одного звуку до найближчого з такою самою назвою називають ___."
+		},
+		"solution": {
+			"en": "An octave joins two notes with the same name, and the higher one has twice the frequency.",
+			"ua": "Октава з’єднує два звуки з однаковою назвою, і у вищого частота вдвічі більша."
+		},
+		"accepted": {
+			"en": [
+				"octave"
+			],
+			"ua": [
+				"октавою",
+				"октава"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q3-4",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these keyboard notes in order from left to right, starting with C4 (middle C).",
+			"ua": "Розташуйте ноти на клавіатурі зліва направо, починаючи з до першої октави."
+		},
+		"solution": {
+			"en": "Low sounds are on the left, and D5 belongs to the next octave, so it is the farthest to the right.",
+			"ua": "Низькі звуки розташовані ліворуч, а ре другої октави належить уже до наступної октави, тому воно найправіше."
+		},
+		"options": [
+			{
+				"en": "C4",
+				"ua": "До першої октави"
+			},
+			{
+				"en": "E4",
+				"ua": "Мі першої октави"
+			},
+			{
+				"en": "G4",
+				"ua": "Соль першої октави"
+			},
+			{
+				"en": "B4",
+				"ua": "Сі першої октави"
+			},
+			{
+				"en": "D5",
+				"ua": "Ре другої октави"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	{
+		"id": "q3-5",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each description of a key with its note.",
+			"ua": "Установіть відповідність між описом клавіші та нотою."
+		},
+		"solution": {
+			"en": "The groups of black keys are the landmarks for finding every white key.",
+			"ua": "Групи чорних клавіш є орієнтирами, за якими знаходять кожну білу клавішу."
+		},
+		"options": [
+			{
+				"en": "Left of the group of two black keys",
+				"ua": "Ліворуч від групи з двох чорних"
+			},
+			{
+				"en": "Between the two black keys",
+				"ua": "Між двома чорними клавішами"
+			},
+			{
+				"en": "Left of the group of three black keys",
+				"ua": "Ліворуч від групи з трьох чорних"
+			},
+			{
+				"en": "Right of the group of three black keys",
+				"ua": "Праворуч від групи з трьох чорних"
+			}
+		],
+		"targets": [
+			{
+				"en": "C",
+				"ua": "до"
+			},
+			{
+				"en": "D",
+				"ua": "ре"
+			},
+			{
+				"en": "F",
+				"ua": "фа"
+			},
+			{
+				"en": "B",
+				"ua": "сі"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q3-6",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which note is one white key to the left of C4?",
+			"ua": "Яка нота на одну білу клавішу ліворуч від до першої октави?"
+		},
+		"solution": {
+			"en": "Left of C is B, and it belongs to the lower octave because octaves begin at C.",
+			"ua": "Ліворуч від до лежить сі, і воно належить до нижчої октави, бо октави починаються з до."
+		},
+		"options": [
+			{
+				"en": "B3",
+				"ua": "Сі малої октави"
+			},
+			{
+				"en": "B4",
+				"ua": "Сі першої октави"
+			},
+			{
+				"en": "D4",
+				"ua": "Ре першої октави"
+			},
+			{
+				"en": "A3",
+				"ua": "Ля малої октави"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q3-7",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "You are on G4. Which note is four white keys to the right?",
+			"ua": "Ви на соль першої октави. Яка нота на чотири білі клавіші праворуч?"
+		},
+		"solution": {
+			"en": "Step by step we get A4, B4, C5, D5. The octave changes at C.",
+			"ua": "Крок за кроком отримуємо ля, сі першої октави, далі до й ре другої октави. Октава змінюється на до."
+		},
+		"options": [
+			{
+				"en": "D5",
+				"ua": "Ре другої октави"
+			},
+			{
+				"en": "D4",
+				"ua": "Ре першої октави"
+			},
+			{
+				"en": "C5",
+				"ua": "До другої октави"
+			},
+			{
+				"en": "E5",
+				"ua": "Мі другої октави"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q3-8",
+		"theory": 3,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many white keys are there from C4 to C6, counting both of these keys?",
+			"ua": "Скільки білих клавіш від до першої октави до до третьої октави, якщо рахувати обидві ці клавіші?"
+		},
+		"solution": {
+			"en": "Two octaves hold 7 and 7 white keys, and the last C adds one more: 15.",
+			"ua": "У двох октавах 7 і 7 білих клавіш, і ще одна останнє до: разом 15."
+		},
+		"answer": 15
+	},
+	{
+		"id": "q5-1",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "How many lines does a staff have?",
+			"ua": "Скільки ліній має нотний стан?"
+		},
+		"solution": {
+			"en": "A staff has five lines and four spaces between them.",
+			"ua": "Нотний стан має п’ять ліній і чотири проміжки між ними."
+		},
+		"options": [
+			{
+				"en": "Five",
+				"ua": "П’ять"
+			},
+			{
+				"en": "Four",
+				"ua": "Чотири"
+			},
+			{
+				"en": "Six",
+				"ua": "Шість"
+			},
+			{
+				"en": "Seven",
+				"ua": "Сім"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q5-2",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The lines of a staff are counted from the top.",
+			"ua": "Лінії нотного стану рахують згори вниз."
+		},
+		"solution": {
+			"en": "The first line is the lowest one, and the lines are counted upward.",
+			"ua": "Перша лінія найнижча, і лінії рахують знизу вгору."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q5-3",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The short lines added above or below the staff are called ___ lines.",
+			"ua": "Короткі лінії, які додають над нотним станом або під ним, називають ___ лініями."
+		},
+		"solution": {
+			"en": "Ledger lines make room for notes that are too high or too low for the five lines.",
+			"ua": "Додаткові лінії дають місце нотам, які надто високі або надто низькі для п’яти ліній."
+		},
+		"accepted": {
+			"en": [
+				"ledger",
+				"leger"
+			],
+			"ua": [
+				"додатковими",
+				"додаткові"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q5-4",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each place on the treble staff (lines and spaces are counted from the bottom) with its note.",
+			"ua": "Установіть відповідність між місцем на стані в скрипковому ключі (лінії та проміжки рахують знизу) і нотою."
+		},
+		"solution": {
+			"en": "The treble clef puts G4 on the second line, and the other notes are counted from it step by step.",
+			"ua": "Скрипковий ключ ставить соль першої октави на другу лінію, а інші ноти рахують від неї крок за кроком."
+		},
+		"options": [
+			{
+				"en": "First line",
+				"ua": "Перша лінія"
+			},
+			{
+				"en": "Second line",
+				"ua": "Друга лінія"
+			},
+			{
+				"en": "Second space",
+				"ua": "Другий проміжок"
+			},
+			{
+				"en": "Third line",
+				"ua": "Третя лінія"
+			}
+		],
+		"targets": [
+			{
+				"en": "E4",
+				"ua": "мі першої октави"
+			},
+			{
+				"en": "G4",
+				"ua": "соль першої октави"
+			},
+			{
+				"en": "A4",
+				"ua": "ля першої октави"
+			},
+			{
+				"en": "B4",
+				"ua": "сі першої октави"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q5-5",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which note does the bass clef place on the fourth line?",
+			"ua": "Яку ноту басовий ключ ставить на четверту лінію?"
+		},
+		"solution": {
+			"en": "The bass clef is the F clef: its two dots surround the fourth line, where F3 stands.",
+			"ua": "Басовий ключ називають ключем фа: дві його крапки оточують четверту лінію, де стоїть фа малої октави."
+		},
+		"options": [
+			{
+				"en": "F3",
+				"ua": "Фа малої октави"
+			},
+			{
+				"en": "G4",
+				"ua": "Соль першої октави"
+			},
+			{
+				"en": "D3",
+				"ua": "Ре малої октави"
+			},
+			{
+				"en": "C4",
+				"ua": "До першої октави"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q5-6",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which statements about middle C (C4) are true?",
+			"ua": "Які твердження про до першої октави правильні?"
+		},
+		"solution": {
+			"en": "C4 lies between the two staves. The first treble line holds E4, and the top bass space holds G3.",
+			"ua": "До першої октави лежить між двома станами. На першій лінії в скрипковому ключі стоїть мі, а у верхньому проміжку в басовому соль малої октави."
+		},
+		"options": [
+			{
+				"en": "In the treble clef it is on the first ledger line below the staff",
+				"ua": "У скрипковому ключі воно на першій додатковій лінії під станом"
+			},
+			{
+				"en": "In the bass clef it is on the first ledger line above the staff",
+				"ua": "У басовому ключі воно на першій додатковій лінії над станом"
+			},
+			{
+				"en": "In the treble clef it is on the first line of the staff",
+				"ua": "У скрипковому ключі воно на першій лінії стану"
+			},
+			{
+				"en": "In the bass clef it is in the top space of the staff",
+				"ua": "У басовому ключі воно у верхньому проміжку стану"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q5-7",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which note is in the fourth space of the treble staff, counting from the bottom?",
+			"ua": "Яка нота стоїть у четвертому знизу проміжку в скрипковому ключі?"
+		},
+		"solution": {
+			"en": "The treble spaces from the bottom are F4, A4, C5, E5. G3 is the top space of the bass staff.",
+			"ua": "У проміжках скрипкового ключа знизу стоять фа, ля першої октави, до, мі другої. Соль малої октави є у верхньому проміжку басового ключа."
+		},
+		"options": [
+			{
+				"en": "E5",
+				"ua": "Мі другої октави"
+			},
+			{
+				"en": "C5",
+				"ua": "До другої октави"
+			},
+			{
+				"en": "D5",
+				"ua": "Ре другої октави"
+			},
+			{
+				"en": "G3",
+				"ua": "Соль малої октави"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q5-8",
+		"theory": 5,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student reads the note on the second line of the bass staff as G4. Which note is really there?",
+			"ua": "Учень прочитав ноту на другій лінії в басовому ключі як соль першої октави. Яка нота там насправді?"
+		},
+		"solution": {
+			"en": "The student used the treble clef rule. The bass lines from the bottom are G2, B2, D3, F3, A3.",
+			"ua": "Учень застосував правило скрипкового ключа. На лініях басового ключа знизу стоять соль і сі великої, ре, фа, ля малої октави."
+		},
+		"options": [
+			{
+				"en": "B2",
+				"ua": "Сі великої октави"
+			},
+			{
+				"en": "G2",
+				"ua": "Соль великої октави"
+			},
+			{
+				"en": "D3",
+				"ua": "Ре малої октави"
+			},
+			{
+				"en": "B4",
+				"ua": "Сі першої октави"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q8-1",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What does a sharp do to a note?",
+			"ua": "Що робить дієз зі звуком?"
+		},
+		"solution": {
+			"en": "A sharp raises a note by a semitone. A flat lowers it, and a natural cancels a sign.",
+			"ua": "Дієз підвищує звук на півтон. Бемоль знижує, а бекар скасовує знак."
+		},
+		"options": [
+			{
+				"en": "Raises it by a semitone",
+				"ua": "Підвищує на півтон"
+			},
+			{
+				"en": "Lowers it by a semitone",
+				"ua": "Знижує на півтон"
+			},
+			{
+				"en": "Raises it by a tone",
+				"ua": "Підвищує на тон"
+			},
+			{
+				"en": "Cancels the previous sign",
+				"ua": "Скасовує попередній знак"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q8-2",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "There is no black key between E and F.",
+			"ua": "Між мі та фа немає чорної клавіші."
+		},
+		"solution": {
+			"en": "E and F are neighboring keys, so they are a semitone apart.",
+			"ua": "Мі та фа є сусідніми клавішами, тому між ними півтон."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q8-3",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The sign that cancels a sharp or a flat is called a ___.",
+			"ua": "Знак, який скасовує дію дієза чи бемоля, називають ___."
+		},
+		"solution": {
+			"en": "A natural returns the note to its main pitch.",
+			"ua": "Бекар повертає ноту до її основної висоти."
+		},
+		"accepted": {
+			"en": [
+				"natural",
+				"natural sign"
+			],
+			"ua": [
+				"бекаром",
+				"бекар"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q8-4",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each sign with what it does.",
+			"ua": "Установіть відповідність між знаком і його дією."
+		},
+		"solution": {
+			"en": "A single sign moves a sound by a semitone, and a double sign by two semitones, that is by a tone.",
+			"ua": "Простий знак зсуває звук на півтон, а подвійний на два півтони, тобто на тон."
+		},
+		"options": [
+			{
+				"en": "Sharp",
+				"ua": "Дієз"
+			},
+			{
+				"en": "Flat",
+				"ua": "Бемоль"
+			},
+			{
+				"en": "Double sharp",
+				"ua": "Дубль-дієз"
+			},
+			{
+				"en": "Double flat",
+				"ua": "Дубль-бемоль"
+			}
+		],
+		"targets": [
+			{
+				"en": "raises by a semitone",
+				"ua": "підвищує на півтон"
+			},
+			{
+				"en": "lowers by a semitone",
+				"ua": "знижує на півтон"
+			},
+			{
+				"en": "raises by a tone",
+				"ua": "підвищує на тон"
+			},
+			{
+				"en": "lowers by a tone",
+				"ua": "знижує на тон"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q8-5",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which pairs of sounds are a semitone apart?",
+			"ua": "Між якими парами звуків відстань дорівнює півтону?"
+		},
+		"solution": {
+			"en": "B and C are neighboring keys, and so are F and F sharp. Between C and D and between G and A there is a black key.",
+			"ua": "Сі та до є сусідніми клавішами, як і фа та фа-дієз. Між до і ре та між соль і ля є чорна клавіша."
+		},
+		"options": [
+			{
+				"en": "B and C",
+				"ua": "Сі та до"
+			},
+			{
+				"en": "F and F sharp",
+				"ua": "Фа та фа-дієз"
+			},
+			{
+				"en": "C and D",
+				"ua": "До та ре"
+			},
+			{
+				"en": "G and A",
+				"ua": "Соль та ля"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q8-6",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which note sounds the same as D flat on a piano?",
+			"ua": "Який звук на фортепіано збігається за висотою з ре-бемолем?"
+		},
+		"solution": {
+			"en": "The black key between C and D is both C sharp and D flat.",
+			"ua": "Чорна клавіша між до та ре є водночас до-дієзом і ре-бемолем."
+		},
+		"options": [
+			{
+				"en": "C sharp",
+				"ua": "До-дієз"
+			},
+			{
+				"en": "D sharp",
+				"ua": "Ре-дієз"
+			},
+			{
+				"en": "C flat",
+				"ua": "До-бемоль"
+			},
+			{
+				"en": "E flat",
+				"ua": "Мі-бемоль"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q8-7",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many semitones are there from E up to the nearest G sharp?",
+			"ua": "Скільки півтонів від мі вгору до найближчого соль-дієза?"
+		},
+		"solution": {
+			"en": "The steps are E to F, F to F sharp, F sharp to G and G to G sharp: four semitones.",
+			"ua": "Кроки такі: мі, фа, фа-дієз, соль, соль-дієз, тобто чотири півтони."
+		},
+		"answer": 4
+	},
+	{
+		"id": "q8-8",
+		"theory": 8,
+		"group": "sound-and-notation",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student says that E sharp must be a black key. Which key really gives E sharp?",
+			"ua": "Учень каже, що мі-дієз обов’язково є чорною клавішею. Яка клавіша насправді дає мі-дієз?"
+		},
+		"solution": {
+			"en": "A sharp moves one semitone up, and the nearest key to the right of E is the white key F.",
+			"ua": "Дієз підвищує на півтон, а найближча клавіша праворуч від мі це біла клавіша фа."
+		},
+		"options": [
+			{
+				"en": "The white key F",
+				"ua": "Біла клавіша фа"
+			},
+			{
+				"en": "The white key D",
+				"ua": "Біла клавіша ре"
+			},
+			{
+				"en": "The black key to the left of E",
+				"ua": "Чорна клавіша ліворуч від мі"
+			},
+			{
+				"en": "The black key to the right of F",
+				"ua": "Чорна клавіша праворуч від фа"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q17-1",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "How many quarter notes last as long as one whole note?",
+			"ua": "Скільки четвертних нот триває стільки ж, скільки одна ціла?"
+		},
+		"solution": {
+			"en": "A whole note equals two halves, and each half equals two quarters.",
+			"ua": "Ціла нота дорівнює двом половинним, а кожна половинна двом четвертним."
+		},
+		"options": [
+			{
+				"en": "Four",
+				"ua": "Чотири"
+			},
+			{
+				"en": "Two",
+				"ua": "Дві"
+			},
+			{
+				"en": "Eight",
+				"ua": "Вісім"
+			},
+			{
+				"en": "Three",
+				"ua": "Три"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q17-2",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A dot after a note doubles its value.",
+			"ua": "Крапка після ноти подвоює її тривалість."
+		},
+		"solution": {
+			"en": "A dot adds only half of the value of the note.",
+			"ua": "Крапка додає лише половину тривалості ноти."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q17-3",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A sign that shows silence of a certain length is called a ___.",
+			"ua": "Знак, який показує тишу певної тривалості, називають ___."
+		},
+		"solution": {
+			"en": "A rest counts silence in the same values as notes count sound.",
+			"ua": "Пауза відлічує тишу такими самими тривалостями, якими ноти відлічують звук."
+		},
+		"accepted": {
+			"en": [
+				"rest"
+			],
+			"ua": [
+				"паузою",
+				"пауза"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q17-4",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these note values in order from the longest to the shortest.",
+			"ua": "Розташуйте тривалості нот від найдовшої до найкоротшої."
+		},
+		"solution": {
+			"en": "Each next value is half of the previous one.",
+			"ua": "Кожна наступна тривалість удвічі коротша за попередню."
+		},
+		"options": [
+			{
+				"en": "Whole note",
+				"ua": "Ціла нота"
+			},
+			{
+				"en": "Half note",
+				"ua": "Половинна нота"
+			},
+			{
+				"en": "Quarter note",
+				"ua": "Четвертна нота"
+			},
+			{
+				"en": "Eighth note",
+				"ua": "Восьма нота"
+			},
+			{
+				"en": "Sixteenth note",
+				"ua": "Шістнадцята нота"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	{
+		"id": "q17-5",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "A quarter note lasts one beat. Match each sign with its length.",
+			"ua": "Четвертна нота триває одну долю. Установіть відповідність між знаком і тривалістю."
+		},
+		"solution": {
+			"en": "A dot adds half of the value, and a rest has the same length as the note with the same name.",
+			"ua": "Крапка додає половину тривалості, а пауза триває стільки ж, скільки однойменна нота."
+		},
+		"options": [
+			{
+				"en": "Dotted half note",
+				"ua": "Половинна нота з крапкою"
+			},
+			{
+				"en": "Dotted quarter note",
+				"ua": "Четвертна нота з крапкою"
+			},
+			{
+				"en": "Half rest",
+				"ua": "Половинна пауза"
+			},
+			{
+				"en": "Eighth note",
+				"ua": "Восьма нота"
+			}
+		],
+		"targets": [
+			{
+				"en": "3 beats",
+				"ua": "3 долі"
+			},
+			{
+				"en": "1.5 beats",
+				"ua": "1,5 долі"
+			},
+			{
+				"en": "2 beats",
+				"ua": "2 долі"
+			},
+			{
+				"en": "0.5 beats",
+				"ua": "0,5 долі"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q17-6",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which single note lasts as long as a quarter note and an eighth note together?",
+			"ua": "Яка одна нота триває стільки, скільки четвертна й восьма разом?"
+		},
+		"solution": {
+			"en": "A quarter and its half, an eighth, give a dotted quarter.",
+			"ua": "Четвертна та її половина, тобто восьма, дають четвертну з крапкою."
+		},
+		"options": [
+			{
+				"en": "Dotted quarter note",
+				"ua": "Четвертна з крапкою"
+			},
+			{
+				"en": "Half note",
+				"ua": "Половинна"
+			},
+			{
+				"en": "Dotted eighth note",
+				"ua": "Восьма з крапкою"
+			},
+			{
+				"en": "Dotted half note",
+				"ua": "Половинна з крапкою"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q17-7",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A quarter note lasts one beat. How many beats do a dotted half note, two eighth notes and a quarter rest last together?",
+			"ua": "Четвертна нота триває одну долю. Скільки долей триватимуть разом половинна з крапкою, дві восьмі та четвертна пауза?"
+		},
+		"solution": {
+			"en": "3 beats, plus 0.5 and 0.5, plus 1 for the rest, give 5 beats.",
+			"ua": "3 долі, ще 0,5 і 0,5, та 1 доля паузи дають 5 долей."
+		},
+		"answer": 5
+	},
+	{
+		"id": "q17-8",
+		"theory": 17,
+		"group": "rhythm-and-metre",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many sixteenth notes must be added to a dotted quarter note to get the length of a half note?",
+			"ua": "Скільки шістнадцятих нот треба додати до четвертної з крапкою, щоб отримати тривалість половинної?"
+		},
+		"solution": {
+			"en": "A half note is 8 sixteenths, a dotted quarter is 6, so 2 are missing.",
+			"ua": "Половинна це 8 шістнадцятих, четвертна з крапкою це 6, тож бракує 2."
+		},
+		"answer": 2
+	},
+	{
+		"id": "q20-1",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What does the upper number of a time signature show?",
+			"ua": "Що показує верхнє число розміру такту?"
+		},
+		"solution": {
+			"en": "The upper number gives the count, and the lower one names the note value. Speed is shown by the tempo mark.",
+			"ua": "Верхнє число показує кількість, а нижнє називає тривалість. Швидкість позначають темпом."
+		},
+		"options": [
+			{
+				"en": "How many counting parts are in one bar",
+				"ua": "Скільки лічильних частин є в одному такті"
+			},
+			{
+				"en": "Which note value is one counting part",
+				"ua": "Якою тривалістю є одна лічильна частина"
+			},
+			{
+				"en": "How fast the music should be played",
+				"ua": "Як швидко треба грати музику"
+			},
+			{
+				"en": "How many bars are in the piece",
+				"ua": "Скільки тактів є у творі"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q20-2",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In 3/4 time the first beat of a bar is strong, and the other two are weak.",
+			"ua": "У розмірі 3/4 перша доля такту сильна, а дві інші слабкі."
+		},
+		"solution": {
+			"en": "The pattern of 3/4 is strong, weak, weak, as in a waltz.",
+			"ua": "Порядок долей у 3/4: сильна, слабка, слабка, як у вальсі."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q20-3",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "An incomplete bar before the first full bar of a piece is called a ___.",
+			"ua": "Неповний такт перед першим повним тактом твору називають ___."
+		},
+		"solution": {
+			"en": "The pickup starts on a weak part and leads to the first strong beat.",
+			"ua": "Затакт починається зі слабкої частини й веде до першої сильної долі."
+		},
+		"accepted": {
+			"en": [
+				"pickup",
+				"pick-up",
+				"anacrusis",
+				"upbeat"
+			],
+			"ua": [
+				"затактом",
+				"затакт"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q20-4",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each time signature with its pattern of accents.",
+			"ua": "Установіть відповідність між розміром і порядком акцентів у такті."
+		},
+		"solution": {
+			"en": "Each time signature has its own order of strong and weak parts.",
+			"ua": "Кожен розмір має власний порядок сильних і слабких частин."
+		},
+		"options": [
+			{
+				"en": "2/4",
+				"ua": "2/4"
+			},
+			{
+				"en": "3/4",
+				"ua": "3/4"
+			},
+			{
+				"en": "4/4",
+				"ua": "4/4"
+			},
+			{
+				"en": "6/8",
+				"ua": "6/8"
+			}
+		],
+		"targets": [
+			{
+				"en": "strong, weak",
+				"ua": "сильна, слабка"
+			},
+			{
+				"en": "strong, weak, weak",
+				"ua": "сильна, слабка, слабка"
+			},
+			{
+				"en": "strong, weak, medium, weak",
+				"ua": "сильна, слабка, відносно сильна, слабка"
+			},
+			{
+				"en": "two groups of three eighths",
+				"ua": "дві групи по три восьмі"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q20-5",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "How many eighth notes fill one bar of 4/4 time?",
+			"ua": "Скільки восьмих нот заповнюють один такт розміру 4/4?"
+		},
+		"solution": {
+			"en": "A bar of 4/4 has four quarters, and each quarter equals two eighths.",
+			"ua": "Такт 4/4 має чотири четвертні, а кожна четвертна дорівнює двом восьмим."
+		},
+		"answer": 8
+	},
+	{
+		"id": "q20-6",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A bar of 2/4 time already has one eighth note. What completes it?",
+			"ua": "У такті розміру 2/4 вже є одна восьма нота. Що доповнить такт?"
+		},
+		"solution": {
+			"en": "A bar of 2/4 holds four eighths, so three are missing: a quarter is two and an eighth is one.",
+			"ua": "Такт 2/4 вміщує чотири восьмі, тож бракує трьох: четвертна дає дві, а восьма одну."
+		},
+		"options": [
+			{
+				"en": "A quarter note and an eighth note",
+				"ua": "Четвертна і восьма ноти"
+			},
+			{
+				"en": "A half note",
+				"ua": "Половинна нота"
+			},
+			{
+				"en": "Two quarter notes",
+				"ua": "Дві четвертні ноти"
+			},
+			{
+				"en": "A single quarter note",
+				"ua": "Одна четвертна нота"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q20-7",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Bars of 3/4 and 6/8 both hold six eighth notes. How do these time signatures differ?",
+			"ua": "Такти 3/4 і 6/8 вміщують по шість восьмих. Чим відрізняються ці розміри?"
+		},
+		"solution": {
+			"en": "The accents fall in different places. Speed depends on the tempo, not on the time signature alone.",
+			"ua": "Акценти припадають на різні місця. Швидкість залежить від темпу, а не лише від розміру."
+		},
+		"options": [
+			{
+				"en": "3/4 groups the eighths in three pairs, 6/8 in two threes",
+				"ua": "У 3/4 восьмі групуються трьома парами, а в 6/8 двома трійками"
+			},
+			{
+				"en": "3/4 is always played faster than 6/8",
+				"ua": "Розмір 3/4 завжди грають швидше, ніж 6/8"
+			},
+			{
+				"en": "A bar of 6/8 lasts twice as long as a bar of 3/4",
+				"ua": "Такт 6/8 триває вдвічі довше за такт 3/4"
+			},
+			{
+				"en": "They do not differ, they are two records of one metre",
+				"ua": "Вони не відрізняються, це два записи одного метра"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q20-8",
+		"theory": 20,
+		"group": "rhythm-and-metre",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A bar of 6/8 time has a quarter note and two sixteenth notes. How many eighth notes are still needed to fill the bar?",
+			"ua": "У такті розміру 6/8 є четвертна і дві шістнадцяті ноти. Скільки восьмих ще бракує, щоб заповнити такт?"
+		},
+		"solution": {
+			"en": "The quarter is two eighths and two sixteenths are one eighth, so three of the six are used and three remain.",
+			"ua": "Четвертна дорівнює двом восьмим, а дві шістнадцяті одній, тож із шести зайнято три і бракує трьох."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q24-1",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is syncopation?",
+			"ua": "Що таке синкопа?"
+		},
+		"solution": {
+			"en": "In syncopation a sound starts on a weak part and is held through a stronger one. Three equal parts make a triplet.",
+			"ua": "У синкопі звук починається на слабкій частині й тягнеться через сильнішу. Три рівні частини утворюють тріоль."
+		},
+		"options": [
+			{
+				"en": "A shift of the accent from a strong part to a weak one",
+				"ua": "Зміщення акценту із сильної частини на слабку"
+			},
+			{
+				"en": "A division of a beat into three equal parts",
+				"ua": "Поділ долі на три рівні частини"
+			},
+			{
+				"en": "A gradual speeding up of the music",
+				"ua": "Поступове прискорення музики"
+			},
+			{
+				"en": "A smooth joining of notes of different pitches",
+				"ua": "Плавне з’єднання нот різної висоти"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q24-2",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Three triplet eighth notes last as long as one quarter note.",
+			"ua": "Три тріольні восьмі ноти тривають стільки, скільки одна четвертна."
+		},
+		"solution": {
+			"en": "A triplet puts three notes into the time of two eighths, and two eighths make a quarter.",
+			"ua": "Тріоль вміщує три ноти в час двох восьмих, а дві восьмі дають четвертну."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q24-3",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A group of three equal notes played in the time of two is called a ___.",
+			"ua": "Групу з трьох рівних нот, що виконується за час двох, називають ___."
+		},
+		"solution": {
+			"en": "The triplet is marked with the digit 3.",
+			"ua": "Тріоль позначають цифрою 3."
+		},
+		"accepted": {
+			"en": [
+				"triplet",
+				"triplets"
+			],
+			"ua": [
+				"тріоллю",
+				"тріоль"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q24-4",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each triplet with the single note that lasts the same time.",
+			"ua": "Установіть відповідність між тріоллю та однією нотою такої самої тривалості."
+		},
+		"solution": {
+			"en": "Three triplet notes take the time of two ordinary notes of the same value.",
+			"ua": "Три тріольні ноти займають час двох звичайних нот тієї самої тривалості."
+		},
+		"options": [
+			{
+				"en": "Three triplet quarters",
+				"ua": "Три тріольні четвертні"
+			},
+			{
+				"en": "Three triplet eighths",
+				"ua": "Три тріольні восьмі"
+			},
+			{
+				"en": "Three triplet sixteenths",
+				"ua": "Три тріольні шістнадцяті"
+			}
+		],
+		"targets": [
+			{
+				"en": "half note",
+				"ua": "половинна"
+			},
+			{
+				"en": "quarter note",
+				"ua": "четвертна"
+			},
+			{
+				"en": "eighth note",
+				"ua": "восьма"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q24-5",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A curved line joins two neighbouring notes of the same pitch. How do you perform them?",
+			"ua": "Дуга з’єднує дві сусідні ноти однакової висоти. Як їх виконувати?"
+		},
+		"solution": {
+			"en": "This is a tie: it adds the durations. A slur over different pitches asks for legato.",
+			"ua": "Це ліга тривалості: вона складає тривалості. Дуга над нотами різної висоти означає легато."
+		},
+		"options": [
+			{
+				"en": "Take the first one and hold it for the time of both",
+				"ua": "Взяти першу й тримати стільки, скільки тривають обидві"
+			},
+			{
+				"en": "Take both separately, but very smoothly",
+				"ua": "Взяти обидві окремо, але дуже плавно"
+			},
+			{
+				"en": "Take only the second one and skip the first",
+				"ua": "Взяти лише другу, а першу пропустити"
+			},
+			{
+				"en": "Shorten each note and leave a pause between them",
+				"ua": "Скоротити кожну ноту й зробити між ними паузу"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q24-6",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 2,
+		"kind": "number",
+		"text": {
+			"en": "A quarter note is tied to an eighth note of the same pitch. How many eighth notes does the sound last?",
+			"ua": "Четвертну ноту заліговано з восьмою тієї самої висоти. Скільки восьмих триває звук?"
+		},
+		"solution": {
+			"en": "The quarter equals two eighths, and one more eighth is added.",
+			"ua": "Четвертна дорівнює двом восьмим, і додається ще одна восьма."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q24-7",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "In a 2/4 bar the rhythm is eighth, quarter, eighth. Where does the syncopation begin?",
+			"ua": "У такті 2/4 записано ритм: восьма, четвертна, восьма. Де починається синкопа?"
+		},
+		"solution": {
+			"en": "The quarter starts on a weak eighth and is held through the second beat, which is on the third eighth.",
+			"ua": "Четвертна починається на слабкій восьмій і тягнеться через другу долю, що припадає на третю восьму."
+		},
+		"options": [
+			{
+				"en": "On the second eighth of the bar, where the quarter starts",
+				"ua": "На другій восьмій такту, де починається четвертна"
+			},
+			{
+				"en": "On the first eighth of the bar",
+				"ua": "На першій восьмій такту"
+			},
+			{
+				"en": "On the fourth eighth of the bar",
+				"ua": "На четвертій восьмій такту"
+			},
+			{
+				"en": "On the third eighth, with the second beat",
+				"ua": "На третій восьмій, разом із другою долею"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q24-8",
+		"theory": 24,
+		"group": "rhythm-and-metre",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A 4/4 bar has one group of three triplet quarters. How many ordinary quarter notes are still needed to fill the bar?",
+			"ua": "У такті 4/4 є одна тріоль четвертними. Скільки звичайних четвертних ще бракує, щоб заповнити такт?"
+		},
+		"solution": {
+			"en": "The triplet of quarters lasts as long as a half note, that is, two quarters, so two more are needed.",
+			"ua": "Тріоль четвертними триває як половинна, тобто дві четвертні, тож бракує ще двох."
+		},
+		"answer": 2
+	},
+	{
+		"id": "q33-1",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which degrees of a mode are stable?",
+			"ua": "Які ступені ладу є стійкими?"
+		},
+		"solution": {
+			"en": "The I, III and V degrees form the tonic triad. The IV degree is unstable and tends to the III.",
+			"ua": "I, III і V ступені утворюють тонічний тризвук. IV ступінь нестійкий і тяжіє до III."
+		},
+		"options": [
+			{
+				"en": "I, III and V",
+				"ua": "I, III і V"
+			},
+			{
+				"en": "I, IV and V",
+				"ua": "I, IV і V"
+			},
+			{
+				"en": "II, IV and VI",
+				"ua": "II, IV і VI"
+			},
+			{
+				"en": "I, II and III",
+				"ua": "I, II і III"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q33-2",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The II degree of a mode is its most stable sound.",
+			"ua": "II ступінь ладу є його найстійкішим звуком."
+		},
+		"solution": {
+			"en": "The II degree is unstable. The main stable sound is the I degree, the tonic.",
+			"ua": "II ступінь нестійкий. Головний стійкий звук це I ступінь, тоніка."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q33-3",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The first degree of a mode, its main stable sound, is called the ___.",
+			"ua": "Перший ступінь ладу, його головний стійкий звук, називають ___."
+		},
+		"solution": {
+			"en": "A key is named after its tonic.",
+			"ua": "Тональність називають за її тонікою."
+		},
+		"accepted": {
+			"en": [
+				"tonic"
+			],
+			"ua": [
+				"тонікою",
+				"тоніка"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q33-4",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each unstable degree with the stable degree it usually resolves to.",
+			"ua": "Установіть відповідність між нестійким ступенем і стійким, у який він зазвичай розв’язується."
+		},
+		"solution": {
+			"en": "An unstable sound usually moves to a neighbouring stable one: IV down to III, VI down to V, VII up to I.",
+			"ua": "Нестійкий звук зазвичай переходить у сусідній стійкий: IV униз у III, VI униз у V, VII угору в I."
+		},
+		"options": [
+			{
+				"en": "IV",
+				"ua": "IV"
+			},
+			{
+				"en": "VI",
+				"ua": "VI"
+			},
+			{
+				"en": "VII",
+				"ua": "VII"
+			}
+		],
+		"targets": [
+			{
+				"en": "III",
+				"ua": "III"
+			},
+			{
+				"en": "V",
+				"ua": "V"
+			},
+			{
+				"en": "I",
+				"ua": "I"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q33-5",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A triad has 3 semitones from its lowest note to the middle one and 7 semitones to the top one. Which triad is it?",
+			"ua": "У тризвуку від нижньої ноти до середньої 3 півтони, а до верхньої 7 півтонів. Який це тризвук?"
+		},
+		"solution": {
+			"en": "A minor third, 3 semitones, above the lowest note makes the triad minor. A major one would have 4.",
+			"ua": "Мала терція, 3 півтони, над нижньою нотою робить тризвук мінорним. У мажорному було б 4."
+		},
+		"options": [
+			{
+				"en": "Minor",
+				"ua": "Мінорний"
+			},
+			{
+				"en": "Major",
+				"ua": "Мажорний"
+			},
+			{
+				"en": "It can be either, only the mood shows it",
+				"ua": "Може бути будь-який, це видно лише з настрою"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q33-6",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which three notes are the stable sounds of G major?",
+			"ua": "Які три ноти є стійкими звуками соль мажору?"
+		},
+		"solution": {
+			"en": "These are the I, III and V degrees counted from G. With B flat the third would be minor.",
+			"ua": "Це I, III і V ступені, відлічені від соль. Із сі-бемоль терція була б малою."
+		},
+		"options": [
+			{
+				"en": "G, B, D",
+				"ua": "Соль, сі, ре"
+			},
+			{
+				"en": "G, C, D",
+				"ua": "Соль, до, ре"
+			},
+			{
+				"en": "C, E, G",
+				"ua": "До, мі, соль"
+			},
+			{
+				"en": "G, B flat, D",
+				"ua": "Соль, сі-бемоль, ре"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q33-7",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many semitones are there from the tonic to the III degree in A major, from A to C sharp?",
+			"ua": "Скільки півтонів від тоніки до III ступеня в ля мажорі, від ля до до-дієз?"
+		},
+		"solution": {
+			"en": "The steps are A sharp, B, C and C sharp, four semitones, which is a major third.",
+			"ua": "Кроки такі: ля-дієз, сі, до, до-дієз, тобто чотири півтони, велика терція."
+		},
+		"answer": 4
+	},
+	{
+		"id": "q33-8",
+		"theory": 33,
+		"group": "modes-and-keys",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A pupil says: \"This melody is fast and lively, so it must be in major.\" What is wrong with this reasoning?",
+			"ua": "Учень каже: «Ця мелодія швидка й жвава, отже вона мажорна». Що не так у цьому міркуванні?"
+		},
+		"solution": {
+			"en": "Fast pieces exist both in major and in minor. To find the mode, look at the tonic and the third above it.",
+			"ua": "Швидкі твори бувають і в мажорі, і в мінорі. Щоб визначити лад, знайдіть тоніку й терцію над нею."
+		},
+		"options": [
+			{
+				"en": "Speed does not set the mode: it depends on the relations between the sounds",
+				"ua": "Швидкість не визначає лад: він залежить від співвідношень між звуками"
+			},
+			{
+				"en": "A fast melody is always in minor",
+				"ua": "Швидка мелодія завжди мінорна"
+			},
+			{
+				"en": "The mode is set only by the first note of the melody",
+				"ua": "Лад визначає лише перша нота мелодії"
+			},
+			{
+				"en": "The mode is set only by the time signature",
+				"ua": "Лад визначає лише розмір такту"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q37-1",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which pattern of tones (T) and semitones (S) builds a major scale?",
+			"ua": "За якою схемою тонів (Т) і півтонів (П) будують мажорну гаму?"
+		},
+		"solution": {
+			"en": "Major has semitones between III and IV and between VII and VIII. The pattern T, S, T, T, S, T, T is natural minor.",
+			"ua": "У мажорі півтони між III і IV та між VII і VIII ступенями. Схема Т, П, Т, Т, П, Т, Т належить натуральному мінору."
+		},
+		"options": [
+			{
+				"en": "T, T, S, T, T, T, S",
+				"ua": "Т, Т, П, Т, Т, Т, П"
+			},
+			{
+				"en": "T, S, T, T, S, T, T",
+				"ua": "Т, П, Т, Т, П, Т, Т"
+			},
+			{
+				"en": "T, T, T, S, T, T, S",
+				"ua": "Т, Т, Т, П, Т, Т, П"
+			},
+			{
+				"en": "S, T, T, T, S, T, T",
+				"ua": "П, Т, Т, Т, П, Т, Т"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q37-2",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Harmonic minor raises the VI degree of natural minor.",
+			"ua": "Гармонічний мінор підвищує VI ступінь натурального мінору."
+		},
+		"solution": {
+			"en": "Harmonic minor raises only the VII degree. The VI is raised together with it in ascending melodic minor.",
+			"ua": "Гармонічний мінор підвищує лише VII ступінь. VI разом із ним підвищують у висхідному мелодичному мінорі."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q37-3",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The form of minor with no raised degrees is called ___ minor.",
+			"ua": "Вид мінору без підвищених ступенів називають ___ мінором."
+		},
+		"solution": {
+			"en": "The other two forms, harmonic and melodic, raise some degrees.",
+			"ua": "Два інші види, гармонічний і мелодичний, підвищують окремі ступені."
+		},
+		"accepted": {
+			"en": [
+				"natural"
+			],
+			"ua": [
+				"натуральним",
+				"натуральний"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q37-4",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each scale with its sign.",
+			"ua": "Установіть відповідність між гамою та її прикметою."
+		},
+		"solution": {
+			"en": "The third tells major from minor, and the VI and VII degrees tell the forms of minor apart.",
+			"ua": "Терція відрізняє мажор від мінору, а VI і VII ступені відрізняють види мінору."
+		},
+		"options": [
+			{
+				"en": "Harmonic minor",
+				"ua": "Гармонічний мінор"
+			},
+			{
+				"en": "Melodic minor going up",
+				"ua": "Мелодичний мінор угору"
+			},
+			{
+				"en": "Natural minor",
+				"ua": "Натуральний мінор"
+			},
+			{
+				"en": "Major",
+				"ua": "Мажор"
+			}
+		],
+		"targets": [
+			{
+				"en": "VII degree raised",
+				"ua": "підвищений VII ступінь"
+			},
+			{
+				"en": "VI and VII degrees raised",
+				"ua": "підвищені VI і VII ступені"
+			},
+			{
+				"en": "no raised degrees",
+				"ua": "немає підвищених ступенів"
+			},
+			{
+				"en": "major third from I to III",
+				"ua": "велика терція від I до III ступеня"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q37-5",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which note is raised in harmonic A minor compared with natural A minor?",
+			"ua": "Яку ноту підвищено в гармонічному ля мінорі порівняно з натуральним?"
+		},
+		"solution": {
+			"en": "G is the VII degree counted from A.",
+			"ua": "Соль є VII ступенем, якщо лічити від ля."
+		},
+		"options": [
+			{
+				"en": "G becomes G sharp",
+				"ua": "Соль стає соль-дієз"
+			},
+			{
+				"en": "F becomes F sharp",
+				"ua": "Фа стає фа-дієз"
+			},
+			{
+				"en": "C becomes C sharp",
+				"ua": "До стає до-дієз"
+			},
+			{
+				"en": "D becomes D sharp",
+				"ua": "Ре стає ре-дієз"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q37-6",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the notes of the ascending melodic A minor in order, from the V degree to the upper tonic.",
+			"ua": "Розташуйте ноти висхідного мелодичного ля мінору по порядку, від V ступеня до верхньої тоніки."
+		},
+		"solution": {
+			"en": "Going up, melodic minor raises both the VI and the VII degree.",
+			"ua": "Під час руху вгору мелодичний мінор підвищує і VI, і VII ступені."
+		},
+		"options": [
+			{
+				"en": "E",
+				"ua": "Мі"
+			},
+			{
+				"en": "F sharp",
+				"ua": "Фа-дієз"
+			},
+			{
+				"en": "G sharp",
+				"ua": "Соль-дієз"
+			},
+			{
+				"en": "A",
+				"ua": "Ля"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q37-7",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many semitones are there between the VI and VII degrees of a harmonic minor scale?",
+			"ua": "Скільки півтонів між VI і VII ступенями гармонічної мінорної гами?"
+		},
+		"solution": {
+			"en": "In A minor the step from F to G sharp has three semitones: F sharp, G, G sharp.",
+			"ua": "У ля мінорі крок від фа до соль-дієз має три півтони: фа-дієз, соль, соль-дієз."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q37-8",
+		"theory": 37,
+		"group": "modes-and-keys",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A pupil wrote D harmonic minor as D, E, F, G, A, B flat, D flat, D. What is the mistake?",
+			"ua": "Учень записав гармонічний ре мінор так: ре, мі, фа, соль, ля, сі-бемоль, ре-бемоль, ре. У чому помилка?"
+		},
+		"solution": {
+			"en": "Each degree has its own letter, so the VII degree of D is a form of C. D flat sounds like C sharp but leaves C out.",
+			"ua": "Кожен ступінь має свою назву, тож VII ступінь від ре це різновид до. Ре-бемоль звучить як до-дієз, але тоді пропущено назву до."
+		},
+		"options": [
+			{
+				"en": "The VII degree must be written as C sharp, not D flat",
+				"ua": "VII ступінь треба записати як до-дієз, а не ре-бемоль"
+			},
+			{
+				"en": "B flat must be replaced with B",
+				"ua": "Сі-бемоль треба замінити на сі"
+			},
+			{
+				"en": "F must be replaced with F sharp",
+				"ua": "Фа треба замінити на фа-дієз"
+			},
+			{
+				"en": "The VII degree must be C without any sign",
+				"ua": "VII ступінь має бути до без жодного знака"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q40-1",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which major key has no sharps or flats at the clef?",
+			"ua": "Яка мажорна тональність не має ключових знаків?"
+		},
+		"solution": {
+			"en": "C major uses only the white keys. G major has one sharp and F major has one flat.",
+			"ua": "До мажор складається лише з білих клавіш. Соль мажор має один дієз, а фа мажор один бемоль."
+		},
+		"options": [
+			{
+				"en": "C major",
+				"ua": "До мажор"
+			},
+			{
+				"en": "G major",
+				"ua": "Соль мажор"
+			},
+			{
+				"en": "F major",
+				"ua": "Фа мажор"
+			},
+			{
+				"en": "A major",
+				"ua": "Ля мажор"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q40-2",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "C major and A minor have the same key signature.",
+			"ua": "До мажор і ля мінор мають однакові ключові знаки."
+		},
+		"solution": {
+			"en": "Neither has any sharps or flats: the tonic of A minor is the VI degree of C major.",
+			"ua": "Обидві не мають знаків: тоніка ля мінору є VI ступенем до мажору."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q40-3",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The sharps or flats written next to the clef are called the key ___.",
+			"ua": "Дієзи чи бемолі, записані біля ключа, називають ключовими ___."
+		},
+		"solution": {
+			"en": "The key signature works for the whole line.",
+			"ua": "Ключові знаки діють протягом усього нотного рядка."
+		},
+		"accepted": {
+			"en": [
+				"signature",
+				"signatures"
+			],
+			"ua": [
+				"знаками",
+				"знаки"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q40-4",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the first four sharps of a key signature in the order they appear.",
+			"ua": "Розташуйте перші чотири ключові дієзи в порядку їх появи."
+		},
+		"solution": {
+			"en": "Each next sharp is a fifth above the previous one.",
+			"ua": "Кожен наступний дієз на квінту вищий за попередній."
+		},
+		"options": [
+			{
+				"en": "F sharp",
+				"ua": "Фа-дієз"
+			},
+			{
+				"en": "C sharp",
+				"ua": "До-дієз"
+			},
+			{
+				"en": "G sharp",
+				"ua": "Соль-дієз"
+			},
+			{
+				"en": "D sharp",
+				"ua": "Ре-дієз"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q40-5",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each major key with its key signature.",
+			"ua": "Установіть відповідність між мажорною тональністю та її ключовими знаками."
+		},
+		"solution": {
+			"en": "Each fifth up from C adds a sharp, and each fifth down adds a flat.",
+			"ua": "Кожна квінта вгору від до додає дієз, а кожна квінта вниз додає бемоль."
+		},
+		"options": [
+			{
+				"en": "G major",
+				"ua": "Соль мажор"
+			},
+			{
+				"en": "D major",
+				"ua": "Ре мажор"
+			},
+			{
+				"en": "F major",
+				"ua": "Фа мажор"
+			},
+			{
+				"en": "E flat major",
+				"ua": "Мі-бемоль мажор"
+			}
+		],
+		"targets": [
+			{
+				"en": "one sharp",
+				"ua": "один дієз"
+			},
+			{
+				"en": "two sharps",
+				"ua": "два дієзи"
+			},
+			{
+				"en": "one flat",
+				"ua": "один бемоль"
+			},
+			{
+				"en": "three flats",
+				"ua": "три бемолі"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q40-6",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which minor key has the same key signature as G major?",
+			"ua": "Яка мінорна тональність має такі самі ключові знаки, як соль мажор?"
+		},
+		"solution": {
+			"en": "E is the VI degree of G major, 3 semitones below G. G minor shares only the tonic and has two flats.",
+			"ua": "Мі є VI ступенем соль мажору, на 3 півтони нижче від соль. Соль мінор має лише спільну тоніку й два бемолі."
+		},
+		"options": [
+			{
+				"en": "E minor",
+				"ua": "Мі мінор"
+			},
+			{
+				"en": "G minor",
+				"ua": "Соль мінор"
+			},
+			{
+				"en": "D minor",
+				"ua": "Ре мінор"
+			},
+			{
+				"en": "B minor",
+				"ua": "Сі мінор"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q40-7",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many sharps are in the key signature of B minor?",
+			"ua": "Скільки дієзів при ключі в сі мінорі?"
+		},
+		"solution": {
+			"en": "B minor shares its signature with D major, 3 semitones higher, which has F sharp and C sharp.",
+			"ua": "Сі мінор має спільні знаки з ре мажором, на 3 півтони вище, а це фа-дієз і до-дієз."
+		},
+		"answer": 2
+	},
+	{
+		"id": "q40-8",
+		"theory": 40,
+		"group": "modes-and-keys",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A piece has two flats at the clef and ends on G, on a minor tonic triad. What is its most likely key?",
+			"ua": "У творі при ключі два бемолі, а закінчується він на соль мінорним тонічним тризвуком. Яка це, найімовірніше, тональність?"
+		},
+		"solution": {
+			"en": "Two flats belong to B flat major and G minor, and the final minor triad on G points to G minor.",
+			"ua": "Два бемолі мають сі-бемоль мажор і соль мінор, а кінцевий мінорний тризвук від соль вказує на соль мінор."
+		},
+		"options": [
+			{
+				"en": "G minor",
+				"ua": "Соль мінор"
+			},
+			{
+				"en": "B flat major",
+				"ua": "Сі-бемоль мажор"
+			},
+			{
+				"en": "G major",
+				"ua": "Соль мажор"
+			},
+			{
+				"en": "D minor",
+				"ua": "Ре мінор"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q49-1",
+		"theory": 49,
+		"group": "intervals",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "How many semitones are there in a perfect fifth?",
+			"ua": "Скільки півтонів у чистій квінті?"
+		},
+		"solution": {
+			"en": "A perfect fifth has 7 semitones, for example from C up to G. Five semitones make a perfect fourth.",
+			"ua": "У чистій квінті 7 півтонів, наприклад від до вгору до соль. П’ять півтонів утворюють чисту кварту."
+		},
+		"options": [
+			{
+				"en": "5",
+				"ua": "5"
+			},
+			{
+				"en": "6",
+				"ua": "6"
+			},
+			{
+				"en": "7",
+				"ua": "7"
+			},
+			{
+				"en": "8",
+				"ua": "8"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q49-2",
+		"theory": 49,
+		"group": "intervals",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A fourth can be major or minor.",
+			"ua": "Кварта буває великою або малою."
+		},
+		"solution": {
+			"en": "The fourth belongs to the perfect intervals. It can be perfect, augmented or diminished, but not major or minor.",
+			"ua": "Кварта належить до чистих інтервалів. Вона буває чистою, збільшеною чи зменшеною, але не великою чи малою."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q49-3",
+		"theory": 49,
+		"group": "intervals",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The interval of six semitones is called a ___.",
+			"ua": "Інтервал у шість півтонів називають ___."
+		},
+		"solution": {
+			"en": "Six semitones are three whole tones, hence the name tritone.",
+			"ua": "Шість півтонів це три цілі тони, звідси назва тритон."
+		},
+		"accepted": {
+			"en": [
+				"tritone",
+				"tri-tone"
+			],
+			"ua": [
+				"тритоном",
+				"тритон"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q49-4",
+		"theory": 49,
+		"group": "intervals",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each interval built up from C with its name.",
+			"ua": "Установіть відповідність між інтервалом, побудованим угору від до, та його назвою."
+		},
+		"solution": {
+			"en": "The semitones are 2, 3, 5 and 9, and the number of note names gives the second, third, fourth and sixth.",
+			"ua": "Кількість півтонів: 2, 3, 5 і 9, а кількість назв нот дає секунду, терцію, кварту й сексту."
+		},
+		"options": [
+			{
+				"en": "C and D",
+				"ua": "До та ре"
+			},
+			{
+				"en": "C and E flat",
+				"ua": "До та мі-бемоль"
+			},
+			{
+				"en": "C and F",
+				"ua": "До та фа"
+			},
+			{
+				"en": "C and A",
+				"ua": "До та ля"
+			}
+		],
+		"targets": [
+			{
+				"en": "major second",
+				"ua": "велика секунда"
+			},
+			{
+				"en": "minor third",
+				"ua": "мала терція"
+			},
+			{
+				"en": "perfect fourth",
+				"ua": "чиста кварта"
+			},
+			{
+				"en": "major sixth",
+				"ua": "велика секста"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q49-5",
+		"theory": 49,
+		"group": "intervals",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which interval is formed by E and the G above it?",
+			"ua": "Який інтервал утворюють мі та соль, що вище за нього?"
+		},
+		"solution": {
+			"en": "E, F, G give three note names, so it is a third. It has 3 semitones, so it is minor.",
+			"ua": "Мі, фа, соль це три назви нот, тобто терція. У ній 3 півтони, тому вона мала."
+		},
+		"options": [
+			{
+				"en": "Minor third",
+				"ua": "Мала терція"
+			},
+			{
+				"en": "Major third",
+				"ua": "Велика терція"
+			},
+			{
+				"en": "Minor second",
+				"ua": "Мала секунда"
+			},
+			{
+				"en": "Perfect fourth",
+				"ua": "Чиста кварта"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q49-6",
+		"theory": 49,
+		"group": "intervals",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the intervals in order from the smallest to the largest.",
+			"ua": "Розташуйте інтервали від найменшого до найбільшого."
+		},
+		"solution": {
+			"en": "They have 1, 4, 7 and 10 semitones.",
+			"ua": "У них відповідно 1, 4, 7 і 10 півтонів."
+		},
+		"options": [
+			{
+				"en": "Minor second",
+				"ua": "Мала секунда"
+			},
+			{
+				"en": "Major third",
+				"ua": "Велика терція"
+			},
+			{
+				"en": "Perfect fifth",
+				"ua": "Чиста квінта"
+			},
+			{
+				"en": "Minor seventh",
+				"ua": "Мала септима"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q49-7",
+		"theory": 49,
+		"group": "intervals",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many semitones are there from D up to the B above it?",
+			"ua": "Скільки півтонів від ре вгору до найближчого сі?"
+		},
+		"solution": {
+			"en": "D to E 2, E to F 1, F to G 2, G to A 2, A to B 2: together 9, a major sixth.",
+			"ua": "Від ре до мі 2, від мі до фа 1, від фа до соль 2, від соль до ля 2, від ля до сі 2: разом 9, це велика секста."
+		},
+		"answer": 9
+	},
+	{
+		"id": "q49-8",
+		"theory": 49,
+		"group": "intervals",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A pupil says that C to D sharp is a minor third because it has 3 semitones. What is the interval really?",
+			"ua": "Учень каже, що від до до ре-дієз мала терція, бо там 3 півтони. Який це інтервал насправді?"
+		},
+		"solution": {
+			"en": "C and D are two note names, so it is a second. With 3 semitones instead of 2 it is augmented.",
+			"ua": "До та ре це дві назви нот, тобто секунда. Коли в ній 3 півтони замість 2, вона збільшена."
+		},
+		"options": [
+			{
+				"en": "Augmented second",
+				"ua": "Збільшена секунда"
+			},
+			{
+				"en": "Minor third",
+				"ua": "Мала терція"
+			},
+			{
+				"en": "Major second",
+				"ua": "Велика секунда"
+			},
+			{
+				"en": "Diminished third",
+				"ua": "Зменшена терція"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q53-1",
+		"theory": 53,
+		"group": "intervals",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What do the numbers of an interval and its inversion add up to?",
+			"ua": "Чому дорівнює сума чисел інтервалу та його обернення?"
+		},
+		"solution": {
+			"en": "A third and a sixth, or a fourth and a fifth, give 9. The number 12 is the sum of their semitones.",
+			"ua": "Терція й секста або кварта й квінта дають 9. Число 12 це сума їхніх півтонів."
+		},
+		"options": [
+			{
+				"en": "7",
+				"ua": "7"
+			},
+			{
+				"en": "8",
+				"ua": "8"
+			},
+			{
+				"en": "9",
+				"ua": "9"
+			},
+			{
+				"en": "12",
+				"ua": "12"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q53-2",
+		"theory": 53,
+		"group": "intervals",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A minor second is a consonance.",
+			"ua": "Мала секунда є консонансом."
+		},
+		"solution": {
+			"en": "Both seconds, major and minor, are dissonances.",
+			"ua": "Обидві секунди, велика й мала, є дисонансами."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q53-3",
+		"theory": 53,
+		"group": "intervals",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The movement of a dissonance into a consonance is called ___.",
+			"ua": "Перехід дисонансу в консонанс називають ___."
+		},
+		"solution": {
+			"en": "A tense interval resolves into a calm one.",
+			"ua": "Напружений інтервал розв’язується в спокійний."
+		},
+		"accepted": {
+			"en": [
+				"resolution",
+				"a resolution"
+			],
+			"ua": [
+				"розв’язанням",
+				"розв’язання",
+				"розв'язанням",
+				"розв'язання"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q53-4",
+		"theory": 53,
+		"group": "intervals",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each interval with its inversion.",
+			"ua": "Установіть відповідність між інтервалом та його оберненням."
+		},
+		"solution": {
+			"en": "The numbers add up to 9, major and minor change places, and perfect stays perfect.",
+			"ua": "Числа в сумі дають 9, великий і малий міняються місцями, а чистий залишається чистим."
+		},
+		"options": [
+			{
+				"en": "Minor second",
+				"ua": "Мала секунда"
+			},
+			{
+				"en": "Major third",
+				"ua": "Велика терція"
+			},
+			{
+				"en": "Perfect fourth",
+				"ua": "Чиста кварта"
+			},
+			{
+				"en": "Minor third",
+				"ua": "Мала терція"
+			}
+		],
+		"targets": [
+			{
+				"en": "major seventh",
+				"ua": "велика септима"
+			},
+			{
+				"en": "minor sixth",
+				"ua": "мала секста"
+			},
+			{
+				"en": "perfect fifth",
+				"ua": "чиста квінта"
+			},
+			{
+				"en": "major sixth",
+				"ua": "велика секста"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q53-5",
+		"theory": 53,
+		"group": "intervals",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these intervals are dissonances?",
+			"ua": "Які з цих інтервалів є дисонансами?"
+		},
+		"solution": {
+			"en": "Seconds, sevenths and the tritone are dissonances. Thirds, sixths and the perfect fifth are consonances.",
+			"ua": "Секунди, септими й тритон є дисонансами. Терції, сексти й чиста квінта є консонансами."
+		},
+		"options": [
+			{
+				"en": "Major second",
+				"ua": "Велика секунда"
+			},
+			{
+				"en": "Minor seventh",
+				"ua": "Мала септима"
+			},
+			{
+				"en": "Tritone",
+				"ua": "Тритон"
+			},
+			{
+				"en": "Major third",
+				"ua": "Велика терція"
+			},
+			{
+				"en": "Perfect fifth",
+				"ua": "Чиста квінта"
+			},
+			{
+				"en": "Minor sixth",
+				"ua": "Мала секста"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q53-6",
+		"theory": 53,
+		"group": "intervals",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "The lower sound of the minor third A and C is moved an octave up. Which interval appears?",
+			"ua": "У малій терції ля та до нижній звук перенесли на октаву вгору. Який інтервал утворився?"
+		},
+		"solution": {
+			"en": "C is now below and A above: six note names and 9 semitones.",
+			"ua": "Тепер до внизу, а ля вгорі: шість назв нот і 9 півтонів."
+		},
+		"options": [
+			{
+				"en": "Major sixth",
+				"ua": "Велика секста"
+			},
+			{
+				"en": "Minor sixth",
+				"ua": "Мала секста"
+			},
+			{
+				"en": "Major third",
+				"ua": "Велика терція"
+			},
+			{
+				"en": "Major seventh",
+				"ua": "Велика септима"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q53-7",
+		"theory": 53,
+		"group": "intervals",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A major seventh has 11 semitones. How many semitones does its inversion have?",
+			"ua": "У великій септимі 11 півтонів. Скільки півтонів у її оберненні?"
+		},
+		"solution": {
+			"en": "The interval and its inversion give 12 semitones, and 12 minus 11 is 1, a minor second.",
+			"ua": "Інтервал та його обернення разом дають 12 півтонів, а 12 мінус 11 дорівнює 1, це мала секунда."
+		},
+		"answer": 1
+	},
+	{
+		"id": "q53-8",
+		"theory": 53,
+		"group": "intervals",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "In C major, into which interval does the augmented fourth F and B resolve?",
+			"ua": "У який інтервал розв’язується в до мажорі збільшена кварта фа та сі?"
+		},
+		"solution": {
+			"en": "The augmented fourth opens outward: F goes down to E and B goes up to C. The third C and E resolves the diminished fifth B and F.",
+			"ua": "Збільшена кварта розходиться: фа йде вниз у мі, а сі вгору в до. У терцію до та мі розв’язується зменшена квінта сі та фа."
+		},
+		"options": [
+			{
+				"en": "The sixth E and C",
+				"ua": "У сексту мі та до"
+			},
+			{
+				"en": "The third C and E",
+				"ua": "У терцію до та мі"
+			},
+			{
+				"en": "The fifth C and G",
+				"ua": "У квінту до та соль"
+			},
+			{
+				"en": "The second C and D",
+				"ua": "У секунду до та ре"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q63-1",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which thirds form a major triad, counting from the bottom?",
+			"ua": "З яких терцій, рахуючи знизу, складається мажорний тризвук?"
+		},
+		"solution": {
+			"en": "A major third of 4 semitones lies below a minor third of 3. The reverse order gives a minor triad.",
+			"ua": "Велика терція з 4 півтонів лежить під малою з 3. Зворотний порядок дає мінорний тризвук."
+		},
+		"options": [
+			{
+				"en": "Major, then minor",
+				"ua": "Велика, потім мала"
+			},
+			{
+				"en": "Minor, then major",
+				"ua": "Мала, потім велика"
+			},
+			{
+				"en": "Major, then major",
+				"ua": "Велика, потім велика"
+			},
+			{
+				"en": "Minor, then minor",
+				"ua": "Мала, потім мала"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q63-2",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In a sixth chord the fifth of the triad is the lowest sound.",
+			"ua": "У секстакорді нижнім звуком є квінта тризвуку."
+		},
+		"solution": {
+			"en": "A sixth chord has the third at the bottom. The fifth is at the bottom of a six-four chord.",
+			"ua": "У секстакорді внизу терція. Квінта внизу у квартсекстакорді."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q63-3",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The second inversion of a triad is called a ___ chord.",
+			"ua": "Друге обернення тризвуку називають ___."
+		},
+		"solution": {
+			"en": "From its lowest note there are a fourth and a sixth to the other notes.",
+			"ua": "Від нижнього звука до інших звуків утворюються кварта й секста."
+		},
+		"accepted": {
+			"en": [
+				"six-four",
+				"six four",
+				"sixfour",
+				"6/4"
+			],
+			"ua": [
+				"квартсекстакордом",
+				"квартсекстакорд"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q63-4",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each triad built on the given notes with its kind.",
+			"ua": "Установіть відповідність між тризвуком із поданих нот та його видом."
+		},
+		"solution": {
+			"en": "Their thirds have 4 and 3, 3 and 4, 3 and 3, 4 and 4 semitones.",
+			"ua": "Їхні терції мають 4 і 3, 3 і 4, 3 і 3, 4 і 4 півтони."
+		},
+		"options": [
+			{
+				"en": "C, E, G",
+				"ua": "До, мі, соль"
+			},
+			{
+				"en": "D, F, A",
+				"ua": "Ре, фа, ля"
+			},
+			{
+				"en": "B, D, F",
+				"ua": "Сі, ре, фа"
+			},
+			{
+				"en": "C, E, G sharp",
+				"ua": "До, мі, соль-дієз"
+			}
+		],
+		"targets": [
+			{
+				"en": "major",
+				"ua": "мажорний"
+			},
+			{
+				"en": "minor",
+				"ua": "мінорний"
+			},
+			{
+				"en": "diminished",
+				"ua": "зменшений"
+			},
+			{
+				"en": "augmented",
+				"ua": "збільшений"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q63-5",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "What is the chord E, G, C, listed from the bottom up?",
+			"ua": "Що це за акорд: мі, соль, до (знизу вгору)?"
+		},
+		"solution": {
+			"en": "In thirds the notes are C, E, G, a C major triad, and its third E is at the bottom.",
+			"ua": "По терціях це до, мі, соль, тризвук до мажору, а внизу його терція мі."
+		},
+		"options": [
+			{
+				"en": "Sixth chord of C major",
+				"ua": "Секстакорд до мажору"
+			},
+			{
+				"en": "Six-four chord of C major",
+				"ua": "Квартсекстакорд до мажору"
+			},
+			{
+				"en": "Triad of E minor",
+				"ua": "Тризвук мі мінору"
+			},
+			{
+				"en": "Sixth chord of E minor",
+				"ua": "Секстакорд мі мінору"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q63-6",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Arrange the notes of the A minor six-four chord from the lowest to the highest, within one octave.",
+			"ua": "Розташуйте ноти квартсекстакорду ля мінору від найнижчої до найвищої в межах однієї октави."
+		},
+		"solution": {
+			"en": "A six-four chord has the fifth at the bottom, then the root and the third.",
+			"ua": "У квартсекстакорді внизу квінта, потім прима й терція."
+		},
+		"options": [
+			{
+				"en": "E",
+				"ua": "Мі"
+			},
+			{
+				"en": "A",
+				"ua": "Ля"
+			},
+			{
+				"en": "C",
+				"ua": "До"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q63-7",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many semitones are there between the outer notes of an augmented triad in root position?",
+			"ua": "Скільки півтонів між крайніми звуками збільшеного тризвуку в основному виді?"
+		},
+		"solution": {
+			"en": "Two major thirds give 4 plus 4 semitones, an augmented fifth.",
+			"ua": "Дві великі терції дають 4 плюс 4 півтони, це збільшена квінта."
+		},
+		"answer": 8
+	},
+	{
+		"id": "q63-8",
+		"theory": 63,
+		"group": "chords-and-harmony",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Name the chord F sharp, B, D, listed from the bottom up.",
+			"ua": "Назвіть акорд: фа-дієз, сі, ре (знизу вгору)."
+		},
+		"solution": {
+			"en": "In thirds the notes are B, D, F sharp with 3 and 4 semitones, a minor triad. The fifth F sharp is at the bottom.",
+			"ua": "По терціях це сі, ре, фа-дієз з 3 і 4 півтонами, мінорний тризвук. Унизу квінта фа-дієз."
+		},
+		"options": [
+			{
+				"en": "Six-four chord of B minor",
+				"ua": "Квартсекстакорд сі мінору"
+			},
+			{
+				"en": "Sixth chord of B minor",
+				"ua": "Секстакорд сі мінору"
+			},
+			{
+				"en": "Six-four chord of B major",
+				"ua": "Квартсекстакорд сі мажору"
+			},
+			{
+				"en": "Triad of F sharp minor",
+				"ua": "Тризвук фа-дієз мінору"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q68-1",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "On which degrees of a key are the main triads built?",
+			"ua": "На яких ступенях ладу будують головні тризвуки?"
+		},
+		"solution": {
+			"en": "These are the tonic, subdominant and dominant. The degrees I, III and V are the notes of the tonic triad itself.",
+			"ua": "Це тоніка, субдомінанта й домінанта. Ступені I, III та V є звуками самого тонічного тризвуку."
+		},
+		"options": [
+			{
+				"en": "I, III, V",
+				"ua": "I, III, V"
+			},
+			{
+				"en": "I, IV, V",
+				"ua": "I, IV, V"
+			},
+			{
+				"en": "I, IV, VI",
+				"ua": "I, IV, VI"
+			},
+			{
+				"en": "II, V, VII",
+				"ua": "II, V, VII"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q68-2",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In a major key the tonic, subdominant and dominant triads are all major.",
+			"ua": "У мажорі тонічний, субдомінантовий і домінантовий тризвуки всі мажорні."
+		},
+		"solution": {
+			"en": "On degrees I, IV and V of a major scale the lower third is major and the fifth is perfect.",
+			"ua": "На I, IV та V ступенях мажорної гами нижня терція велика, а квінта чиста."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q68-3",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The triad on the fourth degree of a key is called the ___.",
+			"ua": "Тризвук IV ступеня ладу називають ___."
+		},
+		"solution": {
+			"en": "The subdominant, marked S, stands on degree IV.",
+			"ua": "Субдомінанта, позначена S, стоїть на IV ступені."
+		},
+		"accepted": {
+			"en": [
+				"subdominant",
+				"sub-dominant"
+			],
+			"ua": [
+				"субдомінантою",
+				"субдомінанта",
+				"субдомінантовим",
+				"субдомінантовий"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q68-4",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each triad with its function in C major.",
+			"ua": "Установіть відповідність між тризвуком та його функцією в до мажорі."
+		},
+		"solution": {
+			"en": "Their roots C, F and G are degrees I, IV and V.",
+			"ua": "Їхні основні тони до, фа та соль є I, IV та V ступенями."
+		},
+		"options": [
+			{
+				"en": "C, E, G",
+				"ua": "До, мі, соль"
+			},
+			{
+				"en": "F, A, C",
+				"ua": "Фа, ля, до"
+			},
+			{
+				"en": "G, B, D",
+				"ua": "Соль, сі, ре"
+			}
+		],
+		"targets": [
+			{
+				"en": "tonic",
+				"ua": "тоніка"
+			},
+			{
+				"en": "subdominant",
+				"ua": "субдомінанта"
+			},
+			{
+				"en": "dominant",
+				"ua": "домінанта"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q68-5",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which notes form the dominant triad of G major?",
+			"ua": "З яких нот складається домінантовий тризвук соль мажору?"
+		},
+		"solution": {
+			"en": "Degree V of G major is D, and the key has F sharp.",
+			"ua": "V ступенем соль мажору є ре, а в тональності є фа-дієз."
+		},
+		"options": [
+			{
+				"en": "D, F sharp, A",
+				"ua": "Ре, фа-дієз, ля"
+			},
+			{
+				"en": "D, F, A",
+				"ua": "Ре, фа, ля"
+			},
+			{
+				"en": "C, E, G",
+				"ua": "До, мі, соль"
+			},
+			{
+				"en": "E, G, B",
+				"ua": "Мі, соль, сі"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q68-6",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the chords of a full harmonic turn in order, from start to finish.",
+			"ua": "Розташуйте акорди повного гармонічного звороту за порядком від початку до кінця."
+		},
+		"solution": {
+			"en": "Music leaves the tonic, moves away through S, gathers tension on D and returns to T.",
+			"ua": "Музика виходить із тоніки, відходить через S, набирає напруження на D і повертається в T."
+		},
+		"options": [
+			{
+				"en": "Tonic at the start",
+				"ua": "Тоніка на початку"
+			},
+			{
+				"en": "Subdominant",
+				"ua": "Субдомінанта"
+			},
+			{
+				"en": "Dominant",
+				"ua": "Домінанта"
+			},
+			{
+				"en": "Tonic at the end",
+				"ua": "Тоніка наприкінці"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q68-7",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which is the major dominant triad of D minor in its harmonic form?",
+			"ua": "Який мажорний домінантовий тризвук має ре мінор у гармонічному виді?"
+		},
+		"solution": {
+			"en": "Degree V is A, and the raised seventh degree C sharp makes the triad major.",
+			"ua": "V ступенем є ля, а підвищений VII ступінь до-дієз робить тризвук мажорним."
+		},
+		"options": [
+			{
+				"en": "A, C sharp, E",
+				"ua": "Ля, до-дієз, мі"
+			},
+			{
+				"en": "A, C, E",
+				"ua": "Ля, до, мі"
+			},
+			{
+				"en": "G, B flat, D",
+				"ua": "Соль, сі-бемоль, ре"
+			},
+			{
+				"en": "A, C sharp, E sharp",
+				"ua": "Ля, до-дієз, мі-дієз"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q68-8",
+		"theory": 68,
+		"group": "chords-and-harmony",
+		"level": 3,
+		"kind": "multi",
+		"text": {
+			"en": "A melody in C major has the note C on a strong beat. Which of these chords contain this note?",
+			"ua": "У мелодії в до мажорі на сильній долі стоїть нота до. Які з цих акордів її містять?"
+		},
+		"solution": {
+			"en": "C is the root of C, E, G and the fifth of F, A, C. The dominant G, B, D and the dominant seventh chord G, B, D, F do not have it.",
+			"ua": "До є примою тризвуку до, мі, соль і квінтою тризвуку фа, ля, до. У домінанті соль, сі, ре та домінантсептакорді соль, сі, ре, фа цього звука немає."
+		},
+		"options": [
+			{
+				"en": "Tonic",
+				"ua": "Тоніка"
+			},
+			{
+				"en": "Subdominant",
+				"ua": "Субдомінанта"
+			},
+			{
+				"en": "Dominant",
+				"ua": "Домінанта"
+			},
+			{
+				"en": "Dominant seventh chord",
+				"ua": "Домінантсептакорд"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q72-1",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "On which degree of a key is the dominant seventh chord built?",
+			"ua": "На якому ступені ладу будують домінантсептакорд?"
+		},
+		"solution": {
+			"en": "The dominant is the fifth degree. Degree VII is the third of this chord, not its root.",
+			"ua": "Домінанта це V ступінь. VII ступінь є терцією цього акорду, а не його основним тоном."
+		},
+		"options": [
+			{
+				"en": "I",
+				"ua": "I"
+			},
+			{
+				"en": "IV",
+				"ua": "IV"
+			},
+			{
+				"en": "V",
+				"ua": "V"
+			},
+			{
+				"en": "VII",
+				"ua": "VII"
+			}
+		],
+		"answer": 2
+	},
+	{
+		"id": "q72-2",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The outer notes of a dominant seventh chord in root position form a minor seventh.",
+			"ua": "Крайні звуки домінантсептакорду в основному виді утворюють малу септиму."
+		},
+		"solution": {
+			"en": "The thirds give 4, 3 and 3 semitones, 10 in all, which is a minor seventh.",
+			"ua": "Терції дають 4, 3 і 3 півтони, разом 10, а це мала септима."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q72-3",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The dominant seventh chord strongly pulls to the chord called the ___.",
+			"ua": "Домінантсептакорд сильно тяжіє до акорду, який називають ___."
+		},
+		"solution": {
+			"en": "Its dissonances resolve into the tonic.",
+			"ua": "Його дисонанси розв’язуються в тоніку."
+		},
+		"accepted": {
+			"en": [
+				"tonic",
+				"the tonic"
+			],
+			"ua": [
+				"тонікою",
+				"тоніка",
+				"тонічним",
+				"тонічний"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q72-4",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each form of the dominant seventh chord of C major with its notes from the bottom up.",
+			"ua": "Установіть відповідність між видом домінантсептакорду до мажору та його нотами знизу вгору."
+		},
+		"solution": {
+			"en": "Each inversion puts the next sound of the chord at the bottom: the third, the fifth, the seventh.",
+			"ua": "Кожне обернення ставить униз наступний звук акорду: терцію, квінту, септиму."
+		},
+		"options": [
+			{
+				"en": "Root position",
+				"ua": "Основний вид"
+			},
+			{
+				"en": "Five-six chord",
+				"ua": "Квінтсекстакорд"
+			},
+			{
+				"en": "Three-four chord",
+				"ua": "Терцквартакорд"
+			},
+			{
+				"en": "Second chord",
+				"ua": "Секундакорд"
+			}
+		],
+		"targets": [
+			{
+				"en": "G, B, D, F",
+				"ua": "Соль, сі, ре, фа"
+			},
+			{
+				"en": "B, D, F, G",
+				"ua": "Сі, ре, фа, соль"
+			},
+			{
+				"en": "D, F, G, B",
+				"ua": "Ре, фа, соль, сі"
+			},
+			{
+				"en": "F, G, B, D",
+				"ua": "Фа, соль, сі, ре"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q72-5",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which notes form the dominant seventh chord of G major?",
+			"ua": "З яких нот складається домінантсептакорд соль мажору?"
+		},
+		"solution": {
+			"en": "On degree V, D, a major triad is built and a minor seventh, C, is added.",
+			"ua": "На V ступені, ре, будують мажорний тризвук і додають малу септиму до."
+		},
+		"options": [
+			{
+				"en": "D, F sharp, A, C",
+				"ua": "Ре, фа-дієз, ля, до"
+			},
+			{
+				"en": "D, F sharp, A, C sharp",
+				"ua": "Ре, фа-дієз, ля, до-дієз"
+			},
+			{
+				"en": "D, F, A, C",
+				"ua": "Ре, фа, ля, до"
+			},
+			{
+				"en": "G, B, D, F sharp",
+				"ua": "Соль, сі, ре, фа-дієз"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q72-6",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which notes form the dominant seventh chord of A minor?",
+			"ua": "З яких нот складається домінантсептакорд ля мінору?"
+		},
+		"solution": {
+			"en": "The harmonic minor raises the seventh degree G to G sharp, so the triad on E is major.",
+			"ua": "Гармонічний мінор підвищує VII ступінь соль до соль-дієза, тому тризвук від мі мажорний."
+		},
+		"options": [
+			{
+				"en": "E, G sharp, B, D",
+				"ua": "Мі, соль-дієз, сі, ре"
+			},
+			{
+				"en": "E, G, B, D",
+				"ua": "Мі, соль, сі, ре"
+			},
+			{
+				"en": "A, C, E, G",
+				"ua": "Ля, до, мі, соль"
+			},
+			{
+				"en": "E, G sharp, B, D sharp",
+				"ua": "Мі, соль-дієз, сі, ре-дієз"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q72-7",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "How many notes C does the tonic chord have when the full dominant seventh chord of C major in root position is resolved by the school rule?",
+			"ua": "Скільки звуків до має тонічний акорд, коли повний домінантсептакорд до мажору в основному виді розв’язано за шкільним правилом?"
+		},
+		"solution": {
+			"en": "G moves to C, B rises to C and D falls to C, while F falls to E.",
+			"ua": "Соль переходить у до, сі піднімається в до, ре спускається в до, а фа спускається в мі."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q72-8",
+		"theory": 72,
+		"group": "chords-and-harmony",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Into which chord does the second chord (2) of the dominant seventh resolve?",
+			"ua": "У який акорд розв’язується секундакорд (2) домінантсептакорду?"
+		},
+		"solution": {
+			"en": "The seventh is at the bottom and moves down a step to the third of the tonic, so the tonic has its third in the bass.",
+			"ua": "Септима внизу спускається на ступінь у терцію тоніки, тому в басу тоніки опиняється терція."
+		},
+		"options": [
+			{
+				"en": "Tonic sixth chord",
+				"ua": "У тонічний секстакорд"
+			},
+			{
+				"en": "Tonic triad in root position",
+				"ua": "У тонічний тризвук в основному виді"
+			},
+			{
+				"en": "Tonic six-four chord",
+				"ua": "У тонічний квартсекстакорд"
+			},
+			{
+				"en": "Subdominant triad",
+				"ua": "У субдомінантовий тризвук"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-1",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What does tempo show?",
+			"ua": "Що показує темп?"
+		},
+		"solution": {
+			"en": "Tempo is the speed of music. Loudness is called dynamics.",
+			"ua": "Темп є швидкістю музики. Гучність називають динамікою."
+		},
+		"options": [
+			{
+				"en": "How fast the music goes",
+				"ua": "Як швидко звучить музика"
+			},
+			{
+				"en": "How loud the music is",
+				"ua": "Як голосно звучить музика"
+			},
+			{
+				"en": "How high the notes are",
+				"ua": "Як високо звучать звуки"
+			},
+			{
+				"en": "Which instrument is playing",
+				"ua": "Який інструмент грає"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-2",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The mark f (forte) asks the performer to play loudly.",
+			"ua": "Позначення f (форте) означає, що треба грати голосно."
+		},
+		"solution": {
+			"en": "Forte means loud, and the opposite mark is p (piano), quiet.",
+			"ua": "Forte означає голосно, а протилежне позначення p (piano) означає тихо."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-3",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The device that ticks a chosen number of beats per minute is called a ___.",
+			"ua": "Прилад, що відбиває задану кількість ударів за хвилину, називають ___."
+		},
+		"solution": {
+			"en": "Johann Nepomuk Maelzel patented the metronome in 1815.",
+			"ua": "Йоганн Непомук Мельцель запатентував метроном у 1815 році."
+		},
+		"accepted": {
+			"en": [
+				"metronome"
+			],
+			"ua": [
+				"метрономом",
+				"метроном"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q84-4",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the tempo terms in order from the slowest to the fastest.",
+			"ua": "Розташуйте позначення темпу від найповільнішого до найшвидшого."
+		},
+		"solution": {
+			"en": "Largo is very slow, Andante is a walking pace, Allegro is fast, and Presto is very fast.",
+			"ua": "Largo дуже повільний, Andante є темпом ходи, Allegro швидкий, а Presto дуже швидкий."
+		},
+		"options": [
+			{
+				"en": "Largo",
+				"ua": "Largo"
+			},
+			{
+				"en": "Andante",
+				"ua": "Andante"
+			},
+			{
+				"en": "Allegro",
+				"ua": "Allegro"
+			},
+			{
+				"en": "Presto",
+				"ua": "Presto"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q84-5",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each musical term with its meaning.",
+			"ua": "Установіть відповідність між музичними термінами та їхнім значенням."
+		},
+		"solution": {
+			"en": "The first two terms describe loudness, and the last two describe speed.",
+			"ua": "Перші два терміни описують гучність, а останні два описують швидкість."
+		},
+		"options": [
+			{
+				"en": "crescendo",
+				"ua": "crescendo"
+			},
+			{
+				"en": "diminuendo",
+				"ua": "diminuendo"
+			},
+			{
+				"en": "accelerando",
+				"ua": "accelerando"
+			},
+			{
+				"en": "ritardando",
+				"ua": "ritardando"
+			}
+		],
+		"targets": [
+			{
+				"en": "gradually louder",
+				"ua": "поступово голосніше"
+			},
+			{
+				"en": "gradually quieter",
+				"ua": "поступово тихіше"
+			},
+			{
+				"en": "gradually faster",
+				"ua": "поступово швидше"
+			},
+			{
+				"en": "gradually slower",
+				"ua": "поступово повільніше"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q84-6",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "There is a dot below the head of each note in a passage. How should you play these notes?",
+			"ua": "У пасажі під голівкою кожної ноти стоїть крапка. Як треба грати ці ноти?"
+		},
+		"solution": {
+			"en": "A dot above or below the note means staccato. It is the dot to the right of a note that makes it longer.",
+			"ua": "Крапка над або під нотою означає стакато. Подовжує ноту крапка праворуч від неї."
+		},
+		"options": [
+			{
+				"en": "Short and detached",
+				"ua": "Коротко й уривчасто"
+			},
+			{
+				"en": "Smoothly, without breaks",
+				"ua": "Зв’язно, без перерв"
+			},
+			{
+				"en": "One and a half times longer",
+				"ua": "У півтора раза довше"
+			},
+			{
+				"en": "Gradually louder",
+				"ua": "Поступово голосніше"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q84-7",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A piece has 60 bars in 4/4 time, and the mark is quarter note = 120. How many minutes does it last if the speed does not change and nothing is repeated?",
+			"ua": "Твір має 60 тактів у розмірі 4/4, позначення «чверть = 120». Скільки хвилин він триває, якщо швидкість не змінюється і немає повторень?"
+		},
+		"solution": {
+			"en": "There are 60 times 4 = 240 quarter beats, and 240 divided by 120 is 2 minutes.",
+			"ua": "Усього 60 помножити на 4 дорівнює 240 чвертей, а 240 поділити на 120 дорівнює 2 хвилинам."
+		},
+		"answer": 2
+	},
+	{
+		"id": "q84-8",
+		"theory": 84,
+		"group": "means-of-expression",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A violin and a flute play the same note equally loudly and equally long. What still lets us tell them apart?",
+			"ua": "Скрипка і флейта грають той самий звук однаково голосно й однаково довго. Що все ж дозволяє їх розрізнити?"
+		},
+		"solution": {
+			"en": "Timbre is the color of a sound. Pitch, loudness and duration are the same in this case.",
+			"ua": "Тембр є забарвленням звуку. Висота, гучність і тривалість у цьому випадку однакові."
+		},
+		"options": [
+			{
+				"en": "Timbre",
+				"ua": "Тембр"
+			},
+			{
+				"en": "Tempo",
+				"ua": "Темп"
+			},
+			{
+				"en": "Dynamics",
+				"ua": "Динаміка"
+			},
+			{
+				"en": "Pitch",
+				"ua": "Висота"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-1",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is monody?",
+			"ua": "Що таке монодія?"
+		},
+		"solution": {
+			"en": "Monody has only one melodic line. A melody with chords is homophony.",
+			"ua": "У монодії лише одна мелодична лінія. Мелодія з акордами є гомофонією."
+		},
+		"options": [
+			{
+				"en": "A single melody without accompaniment",
+				"ua": "Одна мелодія без супроводу"
+			},
+			{
+				"en": "A melody with chords under it",
+				"ua": "Мелодія з акордами під нею"
+			},
+			{
+				"en": "Several independent melodies at once",
+				"ua": "Кілька самостійних мелодій одночасно"
+			},
+			{
+				"en": "A theme that voices take up in turn",
+				"ua": "Тема, яку голоси проводять по черзі"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-2",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A large choir that sings one melody in unison is singing in one voice.",
+			"ua": "Великий хор, що співає одну мелодію в унісон, співає одноголосно."
+		},
+		"solution": {
+			"en": "Texture depends on the number of different melodic lines, not on the number of singers.",
+			"ua": "Фактура залежить від кількості різних мелодичних ліній, а не від кількості співаків."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-3",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The texture in which one voice carries the melody and the others accompany it is called ___.",
+			"ua": "Фактуру, в якій один голос веде мелодію, а інші її супроводжують, називають ___."
+		},
+		"solution": {
+			"en": "In homophony there is one main melody and a supporting accompaniment.",
+			"ua": "У гомофонії є одна головна мелодія та підтримувальний супровід."
+		},
+		"accepted": {
+			"en": [
+				"homophony",
+				"homophonic"
+			],
+			"ua": [
+				"гомофонною",
+				"гомофонна",
+				"гомофонією",
+				"гомофонія",
+				"гомофонно-гармонічною",
+				"гомофонно-гармонічна"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q88-4",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each situation with the type of texture.",
+			"ua": "Установіть відповідність між ситуацією та видом фактури."
+		},
+		"solution": {
+			"en": "One line gives monody, melody with chords gives homophony, and delayed entries of one melody give a canon.",
+			"ua": "Одна лінія дає монодію, мелодія з акордами дає гомофонію, а запізнені вступи однієї мелодії дають канон."
+		},
+		"options": [
+			{
+				"en": "One person sings without accompaniment",
+				"ua": "Одна людина співає без супроводу"
+			},
+			{
+				"en": "A singer performs a tune with guitar chords",
+				"ua": "Співак виконує пісню під акорди гітари"
+			},
+			{
+				"en": "Groups sing one melody, entering in turn",
+				"ua": "Групи співають одну мелодію, вступаючи по черзі"
+			}
+		],
+		"targets": [
+			{
+				"en": "monody",
+				"ua": "монодія"
+			},
+			{
+				"en": "homophony",
+				"ua": "гомофонія"
+			},
+			{
+				"en": "polyphonic canon",
+				"ua": "поліфонічний канон"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q88-5",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Three voices enter one after another with a short theme, often at different pitches, and then continue freely with their own lines. What is this most like?",
+			"ua": "Три голоси по черзі вступають із короткою темою, часто на різній висоті, а далі вільно ведуть власні лінії. На що це найбільше схоже?"
+		},
+		"solution": {
+			"en": "In a fugue only the theme returns in each voice and the continuation is free. A canon repeats the whole melody.",
+			"ua": "У фузі в кожному голосі повертається лише тема, а продовження вільне. Канон повторює всю мелодію."
+		},
+		"options": [
+			{
+				"en": "A fugue",
+				"ua": "Фуга"
+			},
+			{
+				"en": "A strict canon",
+				"ua": "Суворий канон"
+			},
+			{
+				"en": "A chordal texture",
+				"ua": "Акордова фактура"
+			},
+			{
+				"en": "Monody",
+				"ua": "Монодія"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q88-6",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these stages of the history of texture in order from the earliest.",
+			"ua": "Розташуйте етапи історії фактури від найдавнішого."
+		},
+		"solution": {
+			"en": "Polyphony grew out of one-voiced chant, and homophony became leading in the time of Classicism.",
+			"ua": "Поліфонія виросла з одноголосного наспіву, а гомофонія стала провідною в добу класицизму."
+		},
+		"options": [
+			{
+				"en": "Church chant in one voice",
+				"ua": "Одноголосний церковний спів"
+			},
+			{
+				"en": "A second voice is added to the chant",
+				"ua": "До наспіву додають другий голос"
+			},
+			{
+				"en": "Rich polyphony of the Renaissance",
+				"ua": "Багата поліфонія доби Відродження"
+			},
+			{
+				"en": "Melody with accompaniment leads in Classicism",
+				"ua": "У класицизмі провідною стає мелодія з супроводом"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q88-7",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A canon melody has 12 bars. Four voices sing it once each, entering 2 bars apart. In which bar does the last voice finish?",
+			"ua": "Мелодія канону має 12 тактів. Чотири голоси співають її по одному разу, вступаючи з проміжком 2 такти. У якому такті закінчить останній голос?"
+		},
+		"solution": {
+			"en": "The voices start in bars 1, 3, 5 and 7. Twelve bars counted from bar 7 end in bar 18.",
+			"ua": "Голоси починають у тактах 1, 3, 5 і 7. Дванадцять тактів від 7-го закінчуються 18-м."
+		},
+		"answer": 18
+	},
+	{
+		"id": "q88-8",
+		"theory": 88,
+		"group": "means-of-expression",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which statement about texture is a common mistake?",
+			"ua": "Яке твердження про фактуру є типовою помилкою?"
+		},
+		"solution": {
+			"en": "In homophony several voices may sound, but one leads and the others accompany. A single voice is monody.",
+			"ua": "У гомофонії може звучати кілька голосів, але один веде, а інші супроводжують. Один голос є монодією."
+		},
+		"options": [
+			{
+				"en": "Homophony means that only one voice sounds",
+				"ua": "Гомофонія означає, що звучить лише один голос"
+			},
+			{
+				"en": "A canon is a kind of polyphony",
+				"ua": "Канон є видом поліфонії"
+			},
+			{
+				"en": "One piece may change its texture",
+				"ua": "Один твір може змінювати фактуру"
+			},
+			{
+				"en": "Unison singing is one-voiced",
+				"ua": "Унісонний спів є одноголосним"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q97-1",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is the smallest meaningful unit of a melody called?",
+			"ua": "Як називають найменшу змістовну одиницю мелодії?"
+		},
+		"solution": {
+			"en": "A motif is often just a few notes with one main stress. A period is a complete thought.",
+			"ua": "Мотив часто складається з кількох звуків з одним головним наголосом. Період є завершеною думкою."
+		},
+		"options": [
+			{
+				"en": "A motif",
+				"ua": "Мотив"
+			},
+			{
+				"en": "A period",
+				"ua": "Період"
+			},
+			{
+				"en": "A rondo",
+				"ua": "Рондо"
+			},
+			{
+				"en": "A verse",
+				"ua": "Куплет"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q97-2",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In strophic form every verse of the text has a new melody.",
+			"ua": "У куплетній формі кожен куплет тексту має нову мелодію."
+		},
+		"solution": {
+			"en": "In strophic form the melody is repeated and the words change.",
+			"ua": "У куплетній формі мелодія повторюється, а слова змінюються."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q97-3",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The returning main theme of a rondo is called the ___.",
+			"ua": "Головну тему рондо, що повертається, називають ___."
+		},
+		"solution": {
+			"en": "The refrain is heard at least three times, with episodes between its appearances.",
+			"ua": "Рефрен звучить щонайменше тричі, а між його появами звучать епізоди."
+		},
+		"accepted": {
+			"en": [
+				"refrain",
+				"ritornello"
+			],
+			"ua": [
+				"рефреном",
+				"рефрен"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q97-4",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each scheme of letters with the name of the form.",
+			"ua": "Установіть відповідність між схемою з літер і назвою форми."
+		},
+		"solution": {
+			"en": "Each letter marks a part, and a number marks a changed repeat.",
+			"ua": "Кожна літера позначає частину, а номер позначає змінене повторення."
+		},
+		"options": [
+			{
+				"en": "A B",
+				"ua": "A B"
+			},
+			{
+				"en": "A B A",
+				"ua": "A B A"
+			},
+			{
+				"en": "A B A C A",
+				"ua": "A B A C A"
+			},
+			{
+				"en": "A A1 A2 A3",
+				"ua": "A A1 A2 A3"
+			}
+		],
+		"targets": [
+			{
+				"en": "binary form",
+				"ua": "двочастинна форма"
+			},
+			{
+				"en": "ternary form",
+				"ua": "тричастинна форма"
+			},
+			{
+				"en": "rondo",
+				"ua": "рондо"
+			},
+			{
+				"en": "variations",
+				"ua": "варіації"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q97-5",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the units of musical structure in order from the smallest to the largest.",
+			"ua": "Розташуйте одиниці музичної будови від найменшої до найбільшої."
+		},
+		"solution": {
+			"en": "Motifs build phrases, phrases build a period, and periods build larger forms.",
+			"ua": "З мотивів складаються фрази, з фраз період, а з періодів більші форми."
+		},
+		"options": [
+			{
+				"en": "Motif",
+				"ua": "Мотив"
+			},
+			{
+				"en": "Phrase",
+				"ua": "Фраза"
+			},
+			{
+				"en": "Period",
+				"ua": "Період"
+			},
+			{
+				"en": "Ternary form",
+				"ua": "Тричастинна форма"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q97-6",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A composer plays a theme and then repeats it four times, each time changing its rhythm or accompaniment. What form is this?",
+			"ua": "Композитор викладає тему, а потім чотири рази повторює її, щоразу змінюючи ритм або супровід. Яка це форма?"
+		},
+		"solution": {
+			"en": "One theme in several changed versions makes variations. A rondo needs contrasting episodes between returns.",
+			"ua": "Одна тема в кількох змінених версіях утворює варіації. Для рондо потрібні контрастні епізоди між поверненнями."
+		},
+		"options": [
+			{
+				"en": "Variations",
+				"ua": "Варіації"
+			},
+			{
+				"en": "Rondo",
+				"ua": "Рондо"
+			},
+			{
+				"en": "Strophic form",
+				"ua": "Куплетна форма"
+			},
+			{
+				"en": "Binary form",
+				"ua": "Двочастинна форма"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q97-7",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A rondo follows the scheme A B A C A, and each section has 8 bars. How many bars does it have in all if nothing else is added?",
+			"ua": "Рондо побудоване за схемою A B A C A, і кожен розділ має 8 тактів. Скільки тактів у ньому всього, якщо нічого більше не додано?"
+		},
+		"solution": {
+			"en": "There are five sections, and 5 times 8 = 40.",
+			"ua": "Розділів п’ять, а 5 помножити на 8 дорівнює 40."
+		},
+		"answer": 40
+	},
+	{
+		"id": "q97-8",
+		"theory": 97,
+		"group": "musical-form",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A pupil says that a piece with the scheme A B A is a rondo. What is wrong?",
+			"ua": "Учень каже, що твір зі схемою A B A є рондо. У чому помилка?"
+		},
+		"solution": {
+			"en": "The scheme A B A has the theme only twice and is ternary form. A rondo is, for example, A B A C A.",
+			"ua": "У схемі A B A тема звучить лише двічі, це тричастинна форма. Рондо виглядає, наприклад, як A B A C A."
+		},
+		"options": [
+			{
+				"en": "In a rondo the main theme is heard at least three times",
+				"ua": "У рондо головна тема звучить щонайменше тричі"
+			},
+			{
+				"en": "In a rondo the main theme never returns",
+				"ua": "У рондо головна тема ніколи не повертається"
+			},
+			{
+				"en": "A rondo must have only two sections",
+				"ua": "Рондо повинно мати лише два розділи"
+			},
+			{
+				"en": "A rondo must change its theme each time",
+				"ua": "Рондо повинно щоразу змінювати свою тему"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-1",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What are the three main sections of sonata form?",
+			"ua": "Які три основні розділи має сонатна форма?"
+		},
+		"solution": {
+			"en": "The themes are presented, then developed, then brought back. An introduction and a coda are optional additions.",
+			"ua": "Теми спочатку викладають, потім розробляють, потім повертають. Вступ і кода є необов’язковими доповненнями."
+		},
+		"options": [
+			{
+				"en": "Exposition, development, recapitulation",
+				"ua": "Експозиція, розробка, реприза"
+			},
+			{
+				"en": "Introduction, refrain, coda",
+				"ua": "Вступ, рефрен, кода"
+			},
+			{
+				"en": "Theme, variations, coda",
+				"ua": "Тема, варіації, кода"
+			},
+			{
+				"en": "Verse, refrain, verse",
+				"ua": "Заспів, приспів, заспів"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-2",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "A concerto is a work for a soloist and orchestra.",
+			"ua": "Концерт є твором для соліста з оркестром."
+		},
+		"solution": {
+			"en": "In a concerto the soloist has the leading role beside the orchestra.",
+			"ua": "У концерті соліст має провідну роль поряд з оркестром."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-3",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The section of sonata form where motifs of the themes are changed and pass through different keys is called the ___.",
+			"ua": "Розділ сонатної форми, де мотиви тем змінюються й проходять через різні тональності, називають ___."
+		},
+		"solution": {
+			"en": "The development is the most restless section, between the exposition and the recapitulation.",
+			"ua": "Розробка є найнеспокійнішим розділом між експозицією та репризою."
+		},
+		"accepted": {
+			"en": [
+				"development",
+				"development section"
+			],
+			"ua": [
+				"розробкою",
+				"розробка"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q106-4",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the movements of a typical classical symphony in order.",
+			"ua": "Розташуйте частини типової класичної симфонії за порядком."
+		},
+		"solution": {
+			"en": "This is the usual four-movement plan, although some composers change it.",
+			"ua": "Це звичний план із чотирьох частин, хоча дехто з композиторів його змінює."
+		},
+		"options": [
+			{
+				"en": "Fast movement in sonata form",
+				"ua": "Швидка частина в сонатній формі"
+			},
+			{
+				"en": "Slow movement",
+				"ua": "Повільна частина"
+			},
+			{
+				"en": "Minuet or scherzo",
+				"ua": "Менует або скерцо"
+			},
+			{
+				"en": "Fast finale",
+				"ua": "Швидкий фінал"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q106-5",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each term with its meaning.",
+			"ua": "Установіть відповідність між терміном і його значенням."
+		},
+		"solution": {
+			"en": "A sonata and a symphony are whole works, while a cadenza and a coda are sections.",
+			"ua": "Соната й симфонія є цілими творами, а каденція та кода є розділами."
+		},
+		"options": [
+			{
+				"en": "sonata",
+				"ua": "соната"
+			},
+			{
+				"en": "symphony",
+				"ua": "симфонія"
+			},
+			{
+				"en": "cadenza",
+				"ua": "каденція"
+			},
+			{
+				"en": "coda",
+				"ua": "кода"
+			}
+		],
+		"targets": [
+			{
+				"en": "work of several movements for one or two instruments",
+				"ua": "твір із кількох частин для одного або двох інструментів"
+			},
+			{
+				"en": "large work for orchestra, usually in four movements",
+				"ua": "великий твір для оркестру, зазвичай із чотирьох частин"
+			},
+			{
+				"en": "passage where the soloist plays alone",
+				"ua": "епізод, де соліст грає сам"
+			},
+			{
+				"en": "closing section after the recapitulation",
+				"ua": "завершальний розділ після репризи"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q106-6",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A movement in sonata form is in D major. In which key does the second theme usually sound in the exposition?",
+			"ua": "Частина в сонатній формі написана в ре мажорі. У якій тональності зазвичай звучить побічна тема в експозиції?"
+		},
+		"solution": {
+			"en": "In a major key the second theme usually goes to the dominant, and the fifth step of D major is A.",
+			"ua": "У мажорі побічна тема зазвичай переходить у домінанту, а п’ятий ступінь ре мажору є ля."
+		},
+		"options": [
+			{
+				"en": "A major",
+				"ua": "Ля мажор"
+			},
+			{
+				"en": "G major",
+				"ua": "Соль мажор"
+			},
+			{
+				"en": "D major",
+				"ua": "Ре мажор"
+			},
+			{
+				"en": "D minor",
+				"ua": "Ре мінор"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q106-7",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A movement in sonata form is in A minor. In the exposition the second theme is in the relative major. How many semitones above A is the tonic of that key?",
+			"ua": "Частина в сонатній формі написана в ля мінорі. В експозиції побічна тема звучить у паралельному мажорі. На скільки півтонів вище від ля лежить тоніка цієї тональності?"
+		},
+		"solution": {
+			"en": "The relative major of A minor is C major. From A to C there are three semitones: A, B flat, B, C.",
+			"ua": "Паралельний мажор ля мінору: до мажор. Від ля до до три півтони: ля, сі-бемоль (B), сі (H), до."
+		},
+		"answer": 3
+	},
+	{
+		"id": "q106-8",
+		"theory": 106,
+		"group": "musical-form",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "How does the recapitulation usually differ from the exposition?",
+			"ua": "Чим реприза зазвичай відрізняється від експозиції?"
+		},
+		"solution": {
+			"en": "Bringing the second theme into the tonic removes the tension between the keys. So the recapitulation is not an exact copy.",
+			"ua": "Перехід побічної теми в тоніку знімає напругу між тональностями. Тому реприза не є точною копією."
+		},
+		"options": [
+			{
+				"en": "The second theme now sounds in the main key",
+				"ua": "Побічна тема тепер звучить у головній тональності"
+			},
+			{
+				"en": "The main theme now sounds in the dominant",
+				"ua": "Головна тема тепер звучить у домінанті"
+			},
+			{
+				"en": "Both themes are left out",
+				"ua": "Обидві теми пропускають"
+			},
+			{
+				"en": "It is an exact copy of the exposition",
+				"ua": "Це точна копія експозиції"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q113-1",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is the highest of the female voice types?",
+			"ua": "Який тип жіночого голосу найвищий?"
+		},
+		"solution": {
+			"en": "Soprano is the highest, mezzo-soprano is in the middle and contralto is the lowest. Baritone is a male voice.",
+			"ua": "Сопрано найвищий, мецо-сопрано середній, а контральто найнижчий. Баритон є чоловічим голосом."
+		},
+		"options": [
+			{
+				"en": "Soprano",
+				"ua": "Сопрано"
+			},
+			{
+				"en": "Mezzo-soprano",
+				"ua": "Мецо-сопрано"
+			},
+			{
+				"en": "Contralto",
+				"ua": "Контральто"
+			},
+			{
+				"en": "Baritone",
+				"ua": "Баритон"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q113-2",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Baritone is the lowest of the male voices.",
+			"ua": "Баритон є найнижчим із чоловічих голосів."
+		},
+		"solution": {
+			"en": "The lowest male voice is bass. Baritone lies between tenor and bass.",
+			"ua": "Найнижчий чоловічий голос: бас. Баритон лежить між тенором і басом."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q113-3",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A choir in which women and men sing together is called a ___ choir.",
+			"ua": "Хор, у якому разом співають жінки й чоловіки, називають ___ хором."
+		},
+		"solution": {
+			"en": "A mixed choir usually has sopranos, altos, tenors and basses.",
+			"ua": "Мішаний хор зазвичай має сопрано, альти, тенори й баси."
+		},
+		"accepted": {
+			"en": [
+				"mixed"
+			],
+			"ua": [
+				"мішаним",
+				"мішаний",
+				"змішаним",
+				"змішаний"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q113-4",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the voice types in order from the highest to the lowest.",
+			"ua": "Розташуйте типи голосів від найвищого до найнижчого."
+		},
+		"solution": {
+			"en": "Soprano and contralto are female voices, soprano being higher. Among the male voices tenor is higher than bass.",
+			"ua": "Сопрано й контральто є жіночими голосами, сопрано вище. Серед чоловічих тенор вищий за бас."
+		},
+		"options": [
+			{
+				"en": "Soprano",
+				"ua": "Сопрано"
+			},
+			{
+				"en": "Contralto",
+				"ua": "Контральто"
+			},
+			{
+				"en": "Tenor",
+				"ua": "Тенор"
+			},
+			{
+				"en": "Bass",
+				"ua": "Бас"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q113-5",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each description with the name.",
+			"ua": "Установіть відповідність між описом і назвою."
+		},
+		"solution": {
+			"en": "Range and timbre describe a voice, a cappella describes the way of singing, and the conductor leads.",
+			"ua": "Діапазон і тембр описують голос, а капела описує спосіб співу, а диригент керує."
+		},
+		"options": [
+			{
+				"en": "singing without instruments",
+				"ua": "спів без інструментів"
+			},
+			{
+				"en": "span from the lowest to the highest note",
+				"ua": "проміжок від найнижчого до найвищого звука"
+			},
+			{
+				"en": "leader of the choir",
+				"ua": "керівник хору під час співу"
+			},
+			{
+				"en": "color of a voice",
+				"ua": "забарвлення голосу"
+			}
+		],
+		"targets": [
+			{
+				"en": "a cappella",
+				"ua": "а капела"
+			},
+			{
+				"en": "range",
+				"ua": "діапазон"
+			},
+			{
+				"en": "conductor",
+				"ua": "диригент"
+			},
+			{
+				"en": "timbre",
+				"ua": "тембр"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q113-6",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A choir of thirty women sings without any instruments. How is it best described?",
+			"ua": "Хор із тридцяти жінок співає без жодних інструментів. Як найточніше його описати?"
+		},
+		"solution": {
+			"en": "Only women sing, so it is a women’s choir, and without instruments it sings a cappella.",
+			"ua": "Співають лише жінки, отже хор жіночий, а без інструментів він співає а капела."
+		},
+		"options": [
+			{
+				"en": "A women’s choir singing a cappella",
+				"ua": "Жіночий хор, що співає а капела"
+			},
+			{
+				"en": "A mixed choir singing a cappella",
+				"ua": "Мішаний хор, що співає а капела"
+			},
+			{
+				"en": "A women’s choir singing with accompaniment",
+				"ua": "Жіночий хор, що співає із супроводом"
+			},
+			{
+				"en": "A mixed choir singing with accompaniment",
+				"ua": "Мішаний хор, що співає із супроводом"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q113-7",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 3,
+		"kind": "number",
+		"text": {
+			"en": "A singer’s range is from C3 to C5. How many semitones are there from its lowest note to its highest?",
+			"ua": "Діапазон співака: від до малої до до другої октави. Скільки півтонів від його найнижчого звука до найвищого?"
+		},
+		"solution": {
+			"en": "The range is two octaves, and each octave has 12 semitones: 2 times 12 = 24.",
+			"ua": "Діапазон становить дві октави, а в кожній 12 півтонів: 2 помножити на 12 дорівнює 24."
+		},
+		"answer": 24
+	},
+	{
+		"id": "q113-8",
+		"theory": 113,
+		"group": "voices-and-instruments",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which statement about singing is a common mistake?",
+			"ua": "Яке твердження про спів є типовою помилкою?"
+		},
+		"solution": {
+			"en": "A cappella means singing without instruments, by one singer or by a whole choir.",
+			"ua": "Спів а капела означає спів без інструментів, одним співаком або цілим хором."
+		},
+		"options": [
+			{
+				"en": "A cappella means that only one person sings",
+				"ua": "А капела означає, що співає лише одна людина"
+			},
+			{
+				"en": "A voice type is judged by range and color",
+				"ua": "Тип голосу визначають за діапазоном і забарвленням"
+			},
+			{
+				"en": "A mixed choir usually has tenor and bass parts",
+				"ua": "Мішаний хор зазвичай має партії тенорів і басів"
+			},
+			{
+				"en": "Boys’ voices change in the teenage years",
+				"ua": "Голоси хлопців змінюються в підлітковому віці"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q117-1",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which group is the largest in a symphony orchestra?",
+			"ua": "Яка група в симфонічному оркестрі найбільша?"
+		},
+		"solution": {
+			"en": "Violins, violas, cellos and double basses together make up most of the players.",
+			"ua": "Скрипки, альти, віолончелі та контрабаси разом складають більшість музикантів."
+		},
+		"options": [
+			{
+				"en": "Strings",
+				"ua": "Струнні"
+			},
+			{
+				"en": "Woodwinds",
+				"ua": "Дерев’яні духові"
+			},
+			{
+				"en": "Brass",
+				"ua": "Мідні духові"
+			},
+			{
+				"en": "Percussion",
+				"ua": "Ударні"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q117-2",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The flute is a brass instrument because it is usually made of metal.",
+			"ua": "Флейта є мідним духовим інструментом, бо її зазвичай роблять із металу."
+		},
+		"solution": {
+			"en": "The flute is a woodwind. The group depends on how the sound is made, not on the material.",
+			"ua": "Флейта належить до дерев’яних духових. Групу визначає спосіб творення звуку, а не матеріал."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q117-3",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The music of all the parts of the orchestra written one under another is called a ___.",
+			"ua": "Ноти всіх партій оркестру, записані одна під одною, називають ___."
+		},
+		"solution": {
+			"en": "The conductor follows the score and sees every part at once.",
+			"ua": "Диригент стежить за партитурою й бачить усі партії одразу."
+		},
+		"accepted": {
+			"en": [
+				"score",
+				"full score"
+			],
+			"ua": [
+				"партитурою",
+				"партитура"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q117-4",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these instruments are brass?",
+			"ua": "Які з цих інструментів належать до мідних духових?"
+		},
+		"solution": {
+			"en": "On the trumpet and the French horn players buzz their lips into a mouthpiece. The clarinet, bassoon and oboe are woodwinds.",
+			"ua": "На трубі й валторні музикант коливає губи в мундштуку. Кларнет, фагот і гобой є дерев’яними духовими."
+		},
+		"options": [
+			{
+				"en": "Trumpet",
+				"ua": "Труба"
+			},
+			{
+				"en": "French horn",
+				"ua": "Валторна"
+			},
+			{
+				"en": "Clarinet",
+				"ua": "Кларнет"
+			},
+			{
+				"en": "Bassoon",
+				"ua": "Фагот"
+			},
+			{
+				"en": "Oboe",
+				"ua": "Гобой"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q117-5",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each instrument with its group.",
+			"ua": "Установіть відповідність між інструментом і його групою."
+		},
+		"solution": {
+			"en": "The group depends on the way each instrument makes its sound.",
+			"ua": "Групу визначає спосіб, яким інструмент створює звук."
+		},
+		"options": [
+			{
+				"en": "Cello",
+				"ua": "Віолончель"
+			},
+			{
+				"en": "Oboe",
+				"ua": "Гобой"
+			},
+			{
+				"en": "Trombone",
+				"ua": "Тромбон"
+			},
+			{
+				"en": "Timpani",
+				"ua": "Литаври"
+			}
+		],
+		"targets": [
+			{
+				"en": "strings",
+				"ua": "струнні"
+			},
+			{
+				"en": "woodwinds",
+				"ua": "дерев’яні духові"
+			},
+			{
+				"en": "brass",
+				"ua": "мідні духові"
+			},
+			{
+				"en": "percussion",
+				"ua": "ударні"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q117-6",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Which instrument usually gives the note A when the orchestra tunes?",
+			"ua": "Який інструмент зазвичай дає ноту ля, коли оркестр налаштовується?"
+		},
+		"solution": {
+			"en": "The orchestra usually tunes to the A played by the oboe.",
+			"ua": "Оркестр зазвичай налаштовується за нотою ля, яку грає гобой."
+		},
+		"options": [
+			{
+				"en": "Oboe",
+				"ua": "Гобой"
+			},
+			{
+				"en": "Timpani",
+				"ua": "Литаври"
+			},
+			{
+				"en": "Trombone",
+				"ua": "Тромбон"
+			},
+			{
+				"en": "Double bass",
+				"ua": "Контрабас"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q117-7",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 3,
+		"kind": "order",
+		"text": {
+			"en": "In the usual seating, put these groups in order from the front of the stage to the back (orchestra).",
+			"ua": "Розташуйте групи оркестру за звичайною розсадкою: від переднього краю сцени вглиб."
+		},
+		"solution": {
+			"en": "The strings sit at the front, the woodwinds behind them, and the brass farther back.",
+			"ua": "Струнні сидять попереду, за ними дерев’яні духові, а мідні далі."
+		},
+		"options": [
+			{
+				"en": "Strings",
+				"ua": "Струнні"
+			},
+			{
+				"en": "Woodwinds",
+				"ua": "Дерев’яні духові"
+			},
+			{
+				"en": "Brass",
+				"ua": "Мідні духові"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q117-8",
+		"theory": 117,
+		"group": "voices-and-instruments",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A composer wants a sound made by buzzing lips, then strokes of sticks. Which pair fits?",
+			"ua": "Композиторові потрібен звук від коливання губ у мундштуку, а потім удари паличками. Яка пара інструментів підходить?"
+		},
+		"solution": {
+			"en": "The tuba is a brass instrument played with buzzing lips, and the timpani are struck with sticks.",
+			"ua": "Туба є мідним духовим інструментом із коливанням губ, а по литаврах б’ють паличками."
+		},
+		"options": [
+			{
+				"en": "Tuba and timpani",
+				"ua": "Туба й литаври"
+			},
+			{
+				"en": "Bassoon and timpani",
+				"ua": "Фагот і литаври"
+			},
+			{
+				"en": "Tuba and harp",
+				"ua": "Туба й арфа"
+			},
+			{
+				"en": "Clarinet and cymbals",
+				"ua": "Кларнет і тарілки"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q122-1",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "On which instrument does a turning wheel rub the strings?",
+			"ua": "На якому інструменті об струни треться колесо, яке крутять?"
+		},
+		"solution": {
+			"en": "In the wheel lyre a crank turns the wheel. The bandura and kobza are plucked.",
+			"ua": "У колісній лірі ручка крутить колесо. На бандурі та кобзі струни щипають."
+		},
+		"options": [
+			{
+				"en": "Lira",
+				"ua": "Ліра"
+			},
+			{
+				"en": "Kobza",
+				"ua": "Кобза"
+			},
+			{
+				"en": "Tsymbaly",
+				"ua": "Цимбали"
+			},
+			{
+				"en": "Bandura",
+				"ua": "Бандура"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q122-2",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The trembita is a wind instrument of the Hutsuls.",
+			"ua": "Трембіта є духовим інструментом гуцулів."
+		},
+		"solution": {
+			"en": "It is a long wooden horn whose sound carries far in the Carpathians.",
+			"ua": "Це довгий дерев’яний духовий інструмент, звук якого чути далеко в Карпатах."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q122-3",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The strings of the ___ are struck with small hammers.",
+			"ua": "По струнах ___ б’ють невеликими паличками-молоточками."
+		},
+		"solution": {
+			"en": "The tsymbaly are a box with strings that are struck.",
+			"ua": "Цимбали це корпус зі струнами, по яких б’ють."
+		},
+		"accepted": {
+			"en": [
+				"tsymbaly",
+				"cimbalom"
+			],
+			"ua": [
+				"цимбалів",
+				"цимбали"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q122-4",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each instrument with the way its sound is made.",
+			"ua": "Установіть відповідність між інструментом і способом, яким виникає звук."
+		},
+		"solution": {
+			"en": "The way of making sound sets these instruments apart.",
+			"ua": "Ці інструменти різняться способом творення звуку."
+		},
+		"options": [
+			{
+				"en": "Bandura",
+				"ua": "Бандура"
+			},
+			{
+				"en": "Tsymbaly",
+				"ua": "Цимбали"
+			},
+			{
+				"en": "Lira",
+				"ua": "Ліра"
+			},
+			{
+				"en": "Sopilka",
+				"ua": "Сопілка"
+			}
+		],
+		"targets": [
+			{
+				"en": "plucked strings",
+				"ua": "струни щипають"
+			},
+			{
+				"en": "struck strings",
+				"ua": "по струнах б’ють"
+			},
+			{
+				"en": "strings rubbed by a wheel",
+				"ua": "об струни треться колесо"
+			},
+			{
+				"en": "blown air",
+				"ua": "вдування повітря"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q122-5",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these are string instruments?",
+			"ua": "Які з цих інструментів є струнними?"
+		},
+		"solution": {
+			"en": "The kobza and the bandura have strings. The sopilka and the trembita are wind instruments.",
+			"ua": "Кобза й бандура мають струни. Сопілка й трембіта духові."
+		},
+		"options": [
+			{
+				"en": "Kobza",
+				"ua": "Кобза"
+			},
+			{
+				"en": "Bandura",
+				"ua": "Бандура"
+			},
+			{
+				"en": "Sopilka",
+				"ua": "Сопілка"
+			},
+			{
+				"en": "Trembita",
+				"ua": "Трембіта"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q122-6",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Who are troisti muzyky?",
+			"ua": "Хто такі троїсті музики?"
+		},
+		"solution": {
+			"en": "Troisti muzyky are a small ensemble that often played dances at weddings.",
+			"ua": "Троїсті музики це невеликий ансамбль, який часто грав танці на весіллях."
+		},
+		"options": [
+			{
+				"en": "A group of three folk musicians",
+				"ua": "Гурт із трьох народних музикантів"
+			},
+			{
+				"en": "One instrument with three strings",
+				"ua": "Один інструмент із трьома струнами"
+			},
+			{
+				"en": "Three singers who perform dumas",
+				"ua": "Три співаки, які виконують думи"
+			},
+			{
+				"en": "A choir of three parts",
+				"ua": "Хор із трьох партій"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q122-7",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A shepherd in the Carpathians gives a signal with a long wooden horn that has no finger holes. What is it?",
+			"ua": "Пастух у Карпатах подає сигнал довгим дерев’яним духовим інструментом без отворів для пальців. Що це?"
+		},
+		"solution": {
+			"en": "The sopilka is short and has finger holes, while the trembita is very long and has none.",
+			"ua": "Сопілка коротка й має отвори для пальців, а трембіта дуже довга й без них."
+		},
+		"options": [
+			{
+				"en": "Trembita",
+				"ua": "Трембіта"
+			},
+			{
+				"en": "Sopilka",
+				"ua": "Сопілка"
+			},
+			{
+				"en": "Lira",
+				"ua": "Ліра"
+			},
+			{
+				"en": "Kobza",
+				"ua": "Кобза"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q122-8",
+		"theory": 122,
+		"group": "voices-and-instruments",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which statement about the bandura and the kobza is correct?",
+			"ua": "Яке твердження про бандуру та кобзу правильне?"
+		},
+		"solution": {
+			"en": "Both are plucked string instruments, but the kobza has fewer strings.",
+			"ua": "Обидва є струнними щипковими інструментами, але кобза має менше струн."
+		},
+		"options": [
+			{
+				"en": "They are related plucked instruments, and the bandura has more strings",
+				"ua": "Це споріднені щипкові інструменти, і бандура має більше струн"
+			},
+			{
+				"en": "They are two names of the wheel lyre",
+				"ua": "Це дві назви колісної ліри"
+			},
+			{
+				"en": "They are wind instruments of different length",
+				"ua": "Це духові інструменти різної довжини"
+			},
+			{
+				"en": "They are struck with small hammers, like the tsymbaly",
+				"ua": "По них б’ють паличками, як по цимбалах"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q134-1",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is the text of an opera or the plan of a ballet called?",
+			"ua": "Як називають текст опери або сценарій балету?"
+		},
+		"solution": {
+			"en": "The libretto holds the story and the words. The score is the music notation.",
+			"ua": "Лібрето містить сюжет і слова. Партитура це нотний запис."
+		},
+		"options": [
+			{
+				"en": "Libretto",
+				"ua": "Лібрето"
+			},
+			{
+				"en": "Score",
+				"ua": "Партитура"
+			},
+			{
+				"en": "Overture",
+				"ua": "Увертюра"
+			},
+			{
+				"en": "Aria",
+				"ua": "Арія"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q134-2",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In a ballet the story is told by dance and music.",
+			"ua": "У балеті історію розповідають танець і музика."
+		},
+		"solution": {
+			"en": "Ballet dancers do not sing or speak their parts: they express them by movement.",
+			"ua": "Танцівники балету не співають і не говорять: вони виражають усе рухами."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q134-3",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The orchestral introduction before the action of an opera is called the ___.",
+			"ua": "Оркестровий вступ перед дією опери називають ___."
+		},
+		"solution": {
+			"en": "The overture sounds before the curtain rises and prepares the listener.",
+			"ua": "Увертюра звучить перед підняттям завіси й готує слухача."
+		},
+		"accepted": {
+			"en": [
+				"overture"
+			],
+			"ua": [
+				"увертюрою",
+				"увертюра"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q134-4",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each number of an opera with its description.",
+			"ua": "Установіть відповідність між номером опери та його описом."
+		},
+		"solution": {
+			"en": "Each number has its own role in the story.",
+			"ua": "Кожен номер має свою роль у розповіді."
+		},
+		"options": [
+			{
+				"en": "Aria",
+				"ua": "Арія"
+			},
+			{
+				"en": "Recitative",
+				"ua": "Речитатив"
+			},
+			{
+				"en": "Ensemble",
+				"ua": "Ансамбль"
+			},
+			{
+				"en": "Chorus",
+				"ua": "Хор"
+			}
+		],
+		"targets": [
+			{
+				"en": "a solo song about feelings",
+				"ua": "сольний спів про почуття"
+			},
+			{
+				"en": "singing close to speech",
+				"ua": "спів, близький до мовлення"
+			},
+			{
+				"en": "several soloists sing together",
+				"ua": "кілька солістів співають разом"
+			},
+			{
+				"en": "many singers show the people",
+				"ua": "багато співаків зображують народ"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q134-5",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Who wrote the opera \"Zaporozhets za Dunaiem\"?",
+			"ua": "Хто написав оперу «Запорожець за Дунаєм»?"
+		},
+		"solution": {
+			"en": "Hulak-Artemovsky wrote it, and it was first staged in 1863.",
+			"ua": "Її написав Гулак-Артемовський, а вперше поставили 1863 року."
+		},
+		"options": [
+			{
+				"en": "Semen Hulak-Artemovsky",
+				"ua": "Семен Гулак-Артемовський"
+			},
+			{
+				"en": "Mykola Lysenko",
+				"ua": "Микола Лисенко"
+			},
+			{
+				"en": "Mykhailo Skorulsky",
+				"ua": "Михайло Скорульський"
+			},
+			{
+				"en": "Mykola Leontovych",
+				"ua": "Микола Леонтович"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q134-6",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these works are ballets?",
+			"ua": "Які з цих творів є балетами?"
+		},
+		"solution": {
+			"en": "\"Giselle\" and Skorulsky's \"The Forest Song\" are ballets. The other two are operas.",
+			"ua": "«Жізель» і «Лісова пісня» Скорульського є балетами. Інші два твори це опери."
+		},
+		"options": [
+			{
+				"en": "Giselle",
+				"ua": "«Жізель»"
+			},
+			{
+				"en": "The Forest Song by Skorulsky",
+				"ua": "«Лісова пісня» Скорульського"
+			},
+			{
+				"en": "La Traviata",
+				"ua": "«Травіата»"
+			},
+			{
+				"en": "Taras Bulba by Lysenko",
+				"ua": "«Тарас Бульба» Лисенка"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q134-7",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A character quickly tells the news in singing that sounds almost like talking. What is this?",
+			"ua": "Герой швидко повідомляє новину співом, який звучить майже як розмова. Що це?"
+		},
+		"solution": {
+			"en": "A recitative follows speech and moves the action on, while an aria stops to show feelings.",
+			"ua": "Речитатив наслідує мовлення й рухає дію, а арія зупиняється, щоб показати почуття."
+		},
+		"options": [
+			{
+				"en": "Recitative",
+				"ua": "Речитатив"
+			},
+			{
+				"en": "Aria",
+				"ua": "Арія"
+			},
+			{
+				"en": "Overture",
+				"ua": "Увертюра"
+			},
+			{
+				"en": "Chorus",
+				"ua": "Хор"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q134-8",
+		"theory": 134,
+		"group": "genres-and-folk-music",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which sentence about opera and ballet is a mistake?",
+			"ua": "Яке твердження про оперу та балет є помилковим?"
+		},
+		"solution": {
+			"en": "The overture is played by the orchestra, not sung.",
+			"ua": "Увертюру грає оркестр, її не співають."
+		},
+		"options": [
+			{
+				"en": "The overture is sung by the chorus",
+				"ua": "Увертюру співає хор"
+			},
+			{
+				"en": "A libretto contains the story",
+				"ua": "Лібрето містить сюжет"
+			},
+			{
+				"en": "A choreographer composes the dances",
+				"ua": "Танці створює балетмейстер"
+			},
+			{
+				"en": "A duet is a kind of ensemble",
+				"ua": "Дует є різновидом ансамблю"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q138-1",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which songs are sung in spring?",
+			"ua": "Які пісні співають навесні?"
+		},
+		"solution": {
+			"en": "Vesnianky, also called haivky, welcome spring.",
+			"ua": "Веснянки, їх називають також гаївками, зустрічають весну."
+		},
+		"options": [
+			{
+				"en": "Vesnianky",
+				"ua": "Веснянки"
+			},
+			{
+				"en": "Koliadky",
+				"ua": "Колядки"
+			},
+			{
+				"en": "Shchedrivky",
+				"ua": "Щедрівки"
+			},
+			{
+				"en": "Harvest songs",
+				"ua": "Жниварські пісні"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q138-2",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The author of a folk song is usually unknown.",
+			"ua": "Автор народної пісні зазвичай невідомий."
+		},
+		"solution": {
+			"en": "Folk songs pass from mouth to mouth and change on the way.",
+			"ua": "Народні пісні передаються з уст в уста й змінюються дорогою."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q138-3",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A song that a mother sings to put her baby to sleep is called a ___.",
+			"ua": "Пісню, яку мати співає, щоб заколисати дитину, називають ___."
+		},
+		"solution": {
+			"en": "Lullabies are quiet, calm songs for a baby.",
+			"ua": "Колискові це тихі спокійні пісні для дитини."
+		},
+		"accepted": {
+			"en": [
+				"lullaby"
+			],
+			"ua": [
+				"колисковою",
+				"колискова"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q138-4",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each genre with its description.",
+			"ua": "Установіть відповідність між жанром та його описом."
+		},
+		"solution": {
+			"en": "Each genre has its own occasion and character of text.",
+			"ua": "Кожен жанр має свою нагоду та зміст тексту."
+		},
+		"options": [
+			{
+				"en": "Koliadka",
+				"ua": "Колядка"
+			},
+			{
+				"en": "Duma",
+				"ua": "Дума"
+			},
+			{
+				"en": "Lament",
+				"ua": "Голосіння"
+			},
+			{
+				"en": "Humorous song",
+				"ua": "Жартівлива пісня"
+			}
+		],
+		"targets": [
+			{
+				"en": "a Christmas song",
+				"ua": "різдвяна пісня"
+			},
+			{
+				"en": "a long epic work in free recitative",
+				"ua": "великий епічний твір вільним речитативом"
+			},
+			{
+				"en": "mourning for the dead",
+				"ua": "оплакування померлих"
+			},
+			{
+				"en": "makes fun of faults",
+				"ua": "висміює вади"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q138-5",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these are calendar ritual songs?",
+			"ua": "Які з цих пісень є календарно-обрядовими?"
+		},
+		"solution": {
+			"en": "Shchedrivky and Kupala songs follow the year. Wedding songs and laments belong to family rituals.",
+			"ua": "Щедрівки й купальські пісні йдуть за роком. Весільні пісні та голосіння належать до родинних обрядів."
+		},
+		"options": [
+			{
+				"en": "Shchedrivky",
+				"ua": "Щедрівки"
+			},
+			{
+				"en": "Kupala songs",
+				"ua": "Купальські пісні"
+			},
+			{
+				"en": "Wedding songs",
+				"ua": "Весільні пісні"
+			},
+			{
+				"en": "Laments",
+				"ua": "Голосіння"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q138-6",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "Who performed dumas, accompanying themselves on an instrument?",
+			"ua": "Хто виконував думи, акомпануючи собі на інструменті?"
+		},
+		"solution": {
+			"en": "Dumas were performed by traveling singers with a kobza, bandura or lira.",
+			"ua": "Думи виконували мандрівні співці з кобзою, бандурою чи лірою."
+		},
+		"options": [
+			{
+				"en": "Kobzars and lirnyks",
+				"ua": "Кобзарі та лірники"
+			},
+			{
+				"en": "Church choirs",
+				"ua": "Церковні хори"
+			},
+			{
+				"en": "Wedding groups of girls",
+				"ua": "Весільні гурти дівчат"
+			},
+			{
+				"en": "Children during carol singing",
+				"ua": "Діти під час колядування"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q138-7",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A long work about captivity and courage is sung freely, without equal verses, with a kobza. What genre is it?",
+			"ua": "Великий твір про неволю й мужність співають вільно, без рівних куплетів, під кобзу. Який це жанр?"
+		},
+		"solution": {
+			"en": "Free recitative, uneven lines and an instrument are typical of a duma.",
+			"ua": "Вільний речитатив, нерівні рядки та інструмент характерні для думи."
+		},
+		"options": [
+			{
+				"en": "Duma",
+				"ua": "Дума"
+			},
+			{
+				"en": "Koliadka",
+				"ua": "Колядка"
+			},
+			{
+				"en": "Vesnianka",
+				"ua": "Веснянка"
+			},
+			{
+				"en": "Humorous song",
+				"ua": "Жартівлива пісня"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q138-8",
+		"theory": 138,
+		"group": "genres-and-folk-music",
+		"level": 3,
+		"kind": "order",
+		"text": {
+			"en": "Put these calendar songs in order through the year, starting from spring.",
+			"ua": "Розташуйте календарні пісні за порядком упродовж року, починаючи з весни."
+		},
+		"solution": {
+			"en": "Vesnianky sound in spring, Kupala songs in summer and koliadky at Christmas in winter.",
+			"ua": "Веснянки звучать навесні, купальські пісні влітку, а колядки на Різдво взимку."
+		},
+		"options": [
+			{
+				"en": "Vesnianky",
+				"ua": "Веснянки"
+			},
+			{
+				"en": "Kupala songs",
+				"ua": "Купальські пісні"
+			},
+			{
+				"en": "Koliadky",
+				"ua": "Колядки"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q155-1",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which years roughly cover the Baroque period in music?",
+			"ua": "Які роки приблизно охоплює доба бароко в музиці?"
+		},
+		"solution": {
+			"en": "The Baroque lasted from about 1600 to 1750.",
+			"ua": "Бароко тривало приблизно з 1600 по 1750 рік."
+		},
+		"options": [
+			{
+				"en": "1600–1750",
+				"ua": "1600–1750"
+			},
+			{
+				"en": "1750–1820",
+				"ua": "1750–1820"
+			},
+			{
+				"en": "1820–1900",
+				"ua": "1820–1900"
+			},
+			{
+				"en": "1450–1550",
+				"ua": "1450–1550"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q155-2",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Johann Sebastian Bach was an Italian composer.",
+			"ua": "Йоганн Себастьян Бах був італійським композитором."
+		},
+		"solution": {
+			"en": "Bach was a German composer. Vivaldi is a famous Italian composer of the Baroque.",
+			"ua": "Бах був німецьким композитором. Знаменитий італійський композитор бароко це Вівальді."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q155-3",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The bass line that sounds all the time, with chords added to it, is called basso ___.",
+			"ua": "Безперервну басову лінію, до якої додають акорди, називають генерал-___."
+		},
+		"solution": {
+			"en": "Basso continuo, or thorough bass, is the foundation of Baroque music.",
+			"ua": "Генерал-бас є основою музики бароко."
+		},
+		"accepted": {
+			"en": [
+				"continuo"
+			],
+			"ua": [
+				"басом",
+				"бас"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q155-4",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each composer with a work.",
+			"ua": "Установіть відповідність між композитором і твором."
+		},
+		"solution": {
+			"en": "These are famous works of three great Baroque composers.",
+			"ua": "Це відомі твори трьох великих композиторів бароко."
+		},
+		"options": [
+			{
+				"en": "Antonio Vivaldi",
+				"ua": "Антоніо Вівальді"
+			},
+			{
+				"en": "George Frideric Handel",
+				"ua": "Георг Фрідріх Гендель"
+			},
+			{
+				"en": "Johann Sebastian Bach",
+				"ua": "Йоганн Себастьян Бах"
+			}
+		],
+		"targets": [
+			{
+				"en": "The Four Seasons",
+				"ua": "«Пори року»"
+			},
+			{
+				"en": "Messiah",
+				"ua": "«Месія»"
+			},
+			{
+				"en": "Brandenburg Concertos",
+				"ua": "«Бранденбурзькі концерти»"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q155-5",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A theme enters in one voice after another in a polyphonic piece. What is it called?",
+			"ua": "Тема вступає по черзі в різних голосах поліфонічного твору. Як він називається?"
+		},
+		"solution": {
+			"en": "In a fugue the theme passes from voice to voice.",
+			"ua": "У фузі тема переходить із голосу в голос."
+		},
+		"options": [
+			{
+				"en": "Fugue",
+				"ua": "Фуга"
+			},
+			{
+				"en": "Oratorio",
+				"ua": "Ораторія"
+			},
+			{
+				"en": "Overture",
+				"ua": "Увертюра"
+			},
+			{
+				"en": "Waltz",
+				"ua": "Вальс"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q155-6",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which features are typical of Baroque music?",
+			"ua": "Які ознаки характерні для музики бароко?"
+		},
+		"solution": {
+			"en": "Continuo and contrast are Baroque features. The others appeared in the 20th century.",
+			"ua": "Генерал-бас і контраст це ознаки бароко. Інші явища виникли в XX столітті."
+		},
+		"options": [
+			{
+				"en": "Basso continuo",
+				"ua": "Генерал-бас"
+			},
+			{
+				"en": "Contrast between soloists and a large group",
+				"ua": "Контраст між солістами та великим гуртом"
+			},
+			{
+				"en": "Electric guitars in the band",
+				"ua": "Електрогітари в гурті"
+			},
+			{
+				"en": "Swing rhythm and improvisation of jazz bands",
+				"ua": "Свінг та імпровізація джазових гуртів"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q155-7",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A large work for soloists, choir and orchestra is performed without stage action. What is it?",
+			"ua": "Великий твір для солістів, хору й оркестру виконують без сценічної дії. Що це?"
+		},
+		"solution": {
+			"en": "An oratorio is not staged, unlike an opera.",
+			"ua": "Ораторію, на відміну від опери, не ставлять на сцені."
+		},
+		"options": [
+			{
+				"en": "Oratorio",
+				"ua": "Ораторія"
+			},
+			{
+				"en": "Opera",
+				"ua": "Опера"
+			},
+			{
+				"en": "Ballet",
+				"ua": "Балет"
+			},
+			{
+				"en": "Fugue",
+				"ua": "Фуга"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q155-8",
+		"theory": 155,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "order",
+		"text": {
+			"en": "Put these composers in order of birth, from the earliest.",
+			"ua": "Розташуйте композиторів за роком народження, починаючи з найдавнішого."
+		},
+		"solution": {
+			"en": "Vivaldi was born in 1678, Bach in 1685 and Beethoven in 1770.",
+			"ua": "Вівальді народився 1678 року, Бах 1685, а Бетховен 1770."
+		},
+		"options": [
+			{
+				"en": "Antonio Vivaldi",
+				"ua": "Антоніо Вівальді"
+			},
+			{
+				"en": "Johann Sebastian Bach",
+				"ua": "Йоганн Себастьян Бах"
+			},
+			{
+				"en": "Ludwig van Beethoven",
+				"ua": "Людвіг ван Бетховен"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q160-1",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Which three composers are called the Viennese classics?",
+			"ua": "Яких трьох композиторів називають віденськими класиками?"
+		},
+		"solution": {
+			"en": "Haydn, Mozart and Beethoven worked in Vienna and define the classical style. Bach, Handel and Vivaldi belong to the Baroque.",
+			"ua": "Гайдн, Моцарт і Бетховен працювали у Відні й визначили класичний стиль. Бах, Гендель і Вівальді належать до бароко."
+		},
+		"options": [
+			{
+				"en": "Haydn, Mozart and Beethoven",
+				"ua": "Гайдн, Моцарт і Бетховен"
+			},
+			{
+				"en": "Bach, Handel and Vivaldi",
+				"ua": "Бах, Гендель і Вівальді"
+			},
+			{
+				"en": "Schubert, Chopin and Liszt",
+				"ua": "Шуберт, Шопен і Ліст"
+			},
+			{
+				"en": "Haydn, Mozart and Bach",
+				"ua": "Гайдн, Моцарт і Бах"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q160-2",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The finale of Beethoven’s Ninth Symphony includes a choir and solo singers.",
+			"ua": "У фіналі Дев’ятої симфонії Бетховена звучать хор і співаки-солісти."
+		},
+		"solution": {
+			"en": "Beethoven added voices to the orchestra in the last movement of the Ninth Symphony.",
+			"ua": "В останній частині Дев’ятої симфонії Бетховен додав до оркестру голоси."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q160-3",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A musical work for two violins, a viola and a cello is called a string ___.",
+			"ua": "Музичний твір для двох скрипок, альта й віолончелі називають струнним ___."
+		},
+		"solution": {
+			"en": "A quartet is an ensemble of four performers and also the music written for it.",
+			"ua": "Квартет: ансамбль із чотирьох виконавців, а також музика для нього."
+		},
+		"accepted": {
+			"en": [
+				"quartet",
+				"quartette"
+			],
+			"ua": [
+				"квартетом",
+				"квартет"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q160-4",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each Viennese classic with a fact about him.",
+			"ua": "Установіть відповідність між віденськими класиками та фактами про них."
+		},
+		"solution": {
+			"en": "These are three landmarks that help to tell the composers apart.",
+			"ua": "Це три орієнтири, які допомагають розрізняти композиторів."
+		},
+		"options": [
+			{
+				"en": "Joseph Haydn",
+				"ua": "Йозеф Гайдн"
+			},
+			{
+				"en": "Wolfgang Amadeus Mozart",
+				"ua": "Вольфганг Амадей Моцарт"
+			},
+			{
+				"en": "Ludwig van Beethoven",
+				"ua": "Людвіг ван Бетховен"
+			}
+		],
+		"targets": [
+			{
+				"en": "served the Esterházy family",
+				"ua": "служив родині Естергазі"
+			},
+			{
+				"en": "wrote the opera The Magic Flute",
+				"ua": "написав оперу «Чарівна флейта»"
+			},
+			{
+				"en": "was born in Bonn",
+				"ua": "народився в Бонні"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q160-5",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which features are typical of the music of Viennese Classicism?",
+			"ua": "Які ознаки характерні для музики віденського класицизму?"
+		},
+		"solution": {
+			"en": "The classics preferred clarity and homophony. Dense polyphony and basso continuo are typical of the Baroque.",
+			"ua": "Класики віддавали перевагу ясності та гомофонії. Густа поліфонія та генерал-бас типові для бароко."
+		},
+		"options": [
+			{
+				"en": "Clear balanced phrases",
+				"ua": "Ясні врівноважені фрази"
+			},
+			{
+				"en": "A melody supported by chords",
+				"ua": "Мелодія з акордовим супроводом"
+			},
+			{
+				"en": "Dense polyphony as the main way of writing",
+				"ua": "Густа поліфонія як головний спосіб письма"
+			},
+			{
+				"en": "Constant basso continuo as in the Baroque",
+				"ua": "Постійний генерал-бас, як у бароко"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q160-6",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put the Viennese classics in order of birth, starting with the oldest.",
+			"ua": "Розташуйте віденських класиків за датою народження, починаючи з найстаршого."
+		},
+		"solution": {
+			"en": "Haydn was born in 1732, Mozart in 1756 and Beethoven in 1770.",
+			"ua": "Гайдн народився 1732 року, Моцарт 1756 року, а Бетховен 1770 року."
+		},
+		"options": [
+			{
+				"en": "Joseph Haydn",
+				"ua": "Йозеф Гайдн"
+			},
+			{
+				"en": "Wolfgang Amadeus Mozart",
+				"ua": "Вольфганг Амадей Моцарт"
+			},
+			{
+				"en": "Ludwig van Beethoven",
+				"ua": "Людвіг ван Бетховен"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q160-7",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A composer of the late 18th century writes a melody of four bars that sounds like a question and four bars that answer it, with chords below. Which texture and period does this show?",
+			"ua": "Композитор кінця XVIII століття пише чотири такти мелодії, що звучать як запитання, і чотири такти відповіді з акордами внизу. Яку фактуру та період це показує?"
+		},
+		"solution": {
+			"en": "One leading melody with chords is homophony, and balanced phrases are a mark of the classical style.",
+			"ua": "Одна провідна мелодія з акордами є гомофонією, а врівноважені фрази є ознакою класичного стилю."
+		},
+		"options": [
+			{
+				"en": "Homophony, Viennese Classicism",
+				"ua": "Гомофонія, віденський класицизм"
+			},
+			{
+				"en": "Polyphony, Baroque",
+				"ua": "Поліфонія, бароко"
+			},
+			{
+				"en": "Monody, Middle Ages",
+				"ua": "Монодія, Середньовіччя"
+			},
+			{
+				"en": "Polyphony, Viennese Classicism",
+				"ua": "Поліфонія, віденський класицизм"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q160-8",
+		"theory": 160,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which statement about the birthplaces of Haydn, Mozart and Beethoven is correct?",
+			"ua": "Яке твердження про місця народження Гайдна, Моцарта й Бетховена правильне?"
+		},
+		"solution": {
+			"en": "They are called Viennese because they worked in Vienna. Mozart was born in Salzburg and Beethoven in Bonn.",
+			"ua": "Віденськими їх називають тому, що вони працювали у Відні. Моцарт народився в Зальцбурзі, а Бетховен у Бонні."
+		},
+		"options": [
+			{
+				"en": "None of the three was born in Vienna",
+				"ua": "Жоден із трьох не народився у Відні"
+			},
+			{
+				"en": "All three were born in Vienna",
+				"ua": "Усі троє народилися у Відні"
+			},
+			{
+				"en": "Only Mozart was born in Vienna",
+				"ua": "У Відні народився лише Моцарт"
+			},
+			{
+				"en": "Only Beethoven was born in Vienna",
+				"ua": "У Відні народився лише Бетховен"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q165-1",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "In which century did Romanticism in music flourish?",
+			"ua": "У якому столітті розквітнув музичний романтизм?"
+		},
+		"solution": {
+			"en": "Romanticism is the leading style of the 19th century. The first half of the 18th century belongs to the Baroque.",
+			"ua": "Романтизм є провідним стилем XIX століття. Перша половина XVIII століття належить до бароко."
+		},
+		"options": [
+			{
+				"en": "The 19th century",
+				"ua": "У XIX столітті"
+			},
+			{
+				"en": "The 17th century",
+				"ua": "У XVII столітті"
+			},
+			{
+				"en": "The first half of the 18th century",
+				"ua": "У першій половині XVIII століття"
+			},
+			{
+				"en": "The 16th century",
+				"ua": "У XVI столітті"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q165-2",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Program music can only be performed with singing.",
+			"ua": "Програмну музику можна виконувати лише зі співом."
+		},
+		"solution": {
+			"en": "Program music has a title, a text or a story as a guide, and it can be played by instruments alone.",
+			"ua": "Програмна музика має назву, текст чи сюжет як орієнтир, і її можуть грати самі інструменти."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q165-3",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "A short piece that shows one image or mood is called a ___.",
+			"ua": "Коротку п’єсу, що передає один образ чи настрій, називають ___."
+		},
+		"solution": {
+			"en": "The miniature was one of the favorite kinds of Romantic music.",
+			"ua": "Мініатюра була одним з улюблених видів романтичної музики."
+		},
+		"accepted": {
+			"en": [
+				"miniature",
+				"miniatures"
+			],
+			"ua": [
+				"мініатюрою",
+				"мініатюра"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q165-4",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each Romantic composer with what he is especially known for.",
+			"ua": "Установіть відповідність між композиторами-романтиками та тим, чим вони особливо відомі."
+		},
+		"solution": {
+			"en": "Each composer has a field that is closely linked with his name.",
+			"ua": "У кожного композитора є сфера, тісно пов’язана з його іменем."
+		},
+		"options": [
+			{
+				"en": "Franz Schubert",
+				"ua": "Франц Шуберт"
+			},
+			{
+				"en": "Frédéric Chopin",
+				"ua": "Фридерик Шопен"
+			},
+			{
+				"en": "Robert Schumann",
+				"ua": "Роберт Шуман"
+			},
+			{
+				"en": "Franz Liszt",
+				"ua": "Ференц Ліст"
+			}
+		],
+		"targets": [
+			{
+				"en": "songs, among them The Erl King",
+				"ua": "пісні, зокрема «Лісовий цар»"
+			},
+			{
+				"en": "mazurkas, polonaises and nocturnes",
+				"ua": "мазурки, полонези та ноктюрни"
+			},
+			{
+				"en": "the piano cycle Carnival",
+				"ua": "фортепіанний цикл «Карнавал»"
+			},
+			{
+				"en": "the symphonic poem",
+				"ua": "симфонічна поема"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q165-5",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "A composer uses the dances and history of his own people in concert music. Which Romantic idea is this?",
+			"ua": "Композитор використовує в концертній музиці танці та історію свого народу. Яка це ідея романтизму?"
+		},
+		"solution": {
+			"en": "National schools turned to the melodies, dances and past of their nations.",
+			"ua": "Національні школи зверталися до мелодій, танців і минулого своїх народів."
+		},
+		"options": [
+			{
+				"en": "A national school",
+				"ua": "Національна школа"
+			},
+			{
+				"en": "Sonata form",
+				"ua": "Сонатна форма"
+			},
+			{
+				"en": "Basso continuo",
+				"ua": "Генерал-бас"
+			},
+			{
+				"en": "Improvisation",
+				"ua": "Імпровізація"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q165-6",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these composers belong to Romanticism?",
+			"ua": "Які з цих композиторів належать до романтизму?"
+		},
+		"solution": {
+			"en": "Chopin and Liszt are Romantics. Bach belongs to the Baroque and Haydn to Viennese Classicism.",
+			"ua": "Шопен і Ліст є романтиками. Бах належить до бароко, а Гайдн до віденського класицизму."
+		},
+		"options": [
+			{
+				"en": "Frédéric Chopin",
+				"ua": "Фридерик Шопен"
+			},
+			{
+				"en": "Franz Liszt",
+				"ua": "Ференц Ліст"
+			},
+			{
+				"en": "Johann Sebastian Bach",
+				"ua": "Йоганн Себастьян Бах"
+			},
+			{
+				"en": "Joseph Haydn",
+				"ua": "Йозеф Гайдн"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q165-7",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "order",
+		"text": {
+			"en": "Put these Romantic composers in order of birth, starting with the oldest.",
+			"ua": "Розташуйте композиторів-романтиків за датою народження, починаючи з найстаршого."
+		},
+		"solution": {
+			"en": "Schubert was born in 1797, Chopin in 1810 and Liszt in 1811.",
+			"ua": "Шуберт народився 1797 року, Шопен 1810 року, а Ліст 1811 року."
+		},
+		"options": [
+			{
+				"en": "Franz Schubert",
+				"ua": "Франц Шуберт"
+			},
+			{
+				"en": "Frédéric Chopin",
+				"ua": "Фридерик Шопен"
+			},
+			{
+				"en": "Franz Liszt",
+				"ua": "Ференц Ліст"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q165-8",
+		"theory": 165,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A one movement work for orchestra follows a literary story. Which genre and which composer who created it fit this description?",
+			"ua": "Одночастинний твір для оркестру спирається на літературний сюжет. Який жанр і який композитор, що його створив, відповідають опису?"
+		},
+		"solution": {
+			"en": "The symphonic poem is a one movement program work for orchestra, and Liszt created the genre.",
+			"ua": "Симфонічна поема є одночастинним програмним твором для оркестру, а жанр створив Ліст."
+		},
+		"options": [
+			{
+				"en": "A symphonic poem, Liszt",
+				"ua": "Симфонічна поема, Ліст"
+			},
+			{
+				"en": "A song cycle, Schubert",
+				"ua": "Вокальний цикл, Шуберт"
+			},
+			{
+				"en": "A nocturne, Chopin",
+				"ua": "Ноктюрн, Шопен"
+			},
+			{
+				"en": "A string quartet, Haydn",
+				"ua": "Струнний квартет, Гайдн"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q172-1",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "What is it called when a jazz musician makes up a melody while playing?",
+			"ua": "Як називають те, що джазовий музикант складає мелодію під час гри?"
+		},
+		"solution": {
+			"en": "Improvisation is composing while performing. An arrangement is usually prepared in advance.",
+			"ua": "Імпровізація є створенням музики під час виконання. Аранжування зазвичай готують заздалегідь."
+		},
+		"options": [
+			{
+				"en": "Improvisation",
+				"ua": "Імпровізація"
+			},
+			{
+				"en": "Arrangement",
+				"ua": "Аранжування"
+			},
+			{
+				"en": "Transposition",
+				"ua": "Транспонування"
+			},
+			{
+				"en": "Rehearsal",
+				"ua": "Репетиція"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q172-2",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The blues is one of the roots of jazz.",
+			"ua": "Блюз є одним із коренів джазу."
+		},
+		"solution": {
+			"en": "The blues of African Americans was one of the sources from which jazz grew.",
+			"ua": "Блюз афроамериканців був одним із джерел, з яких виріс джаз."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q172-3",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "In a pop song, the part with the same words that repeats after the verses is called the ___.",
+			"ua": "У попсовій пісні частину з тими самими словами, що повторюється після куплетів, називають ___."
+		},
+		"solution": {
+			"en": "The verses bring new words, and the chorus returns.",
+			"ua": "Куплети приносять нові слова, а приспів повертається."
+		},
+		"accepted": {
+			"en": [
+				"chorus",
+				"refrain"
+			],
+			"ua": [
+				"приспівом",
+				"приспів",
+				"рефреном",
+				"рефрен"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q172-4",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each jazz or rock name with its description.",
+			"ua": "Установіть відповідність між іменами з джазу й року та їхніми описами."
+		},
+		"solution": {
+			"en": "These are well known figures of jazz and rock.",
+			"ua": "Це відомі постаті джазу й року."
+		},
+		"options": [
+			{
+				"en": "Louis Armstrong",
+				"ua": "Луї Армстронг"
+			},
+			{
+				"en": "Duke Ellington",
+				"ua": "Дюк Еллінгтон"
+			},
+			{
+				"en": "The Beatles",
+				"ua": "The Beatles"
+			},
+			{
+				"en": "Elvis Presley",
+				"ua": "Елвіс Преслі"
+			}
+		],
+		"targets": [
+			{
+				"en": "jazz trumpeter and singer",
+				"ua": "джазовий трубач і співак"
+			},
+			{
+				"en": "jazz pianist and bandleader",
+				"ua": "джазовий піаніст і керівник оркестру"
+			},
+			{
+				"en": "British group from Liverpool",
+				"ua": "британський гурт із Ліверпуля"
+			},
+			{
+				"en": "early star of rock and roll",
+				"ua": "рання зірка рок-н-ролу"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q172-5",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which instruments are usually part of a typical rock band?",
+			"ua": "Які інструменти зазвичай входять до типового рок-гурту?"
+		},
+		"solution": {
+			"en": "A rock band is usually built on electric guitars, bass and drums. Harp and bassoon are typical of an orchestra.",
+			"ua": "Основа рок-гурту зазвичай електрогітари, бас і ударні. Арфа й фагот типові для оркестру."
+		},
+		"options": [
+			{
+				"en": "Electric guitar",
+				"ua": "Електрогітара"
+			},
+			{
+				"en": "Bass guitar",
+				"ua": "Бас-гітара"
+			},
+			{
+				"en": "Drum kit",
+				"ua": "Ударна установка"
+			},
+			{
+				"en": "Harp",
+				"ua": "Арфа"
+			},
+			{
+				"en": "Bassoon",
+				"ua": "Фагот"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q172-6",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these styles in order of their appearance, from the earliest.",
+			"ua": "Розташуйте стилі за часом появи, починаючи з найдавнішого."
+		},
+		"solution": {
+			"en": "The blues took shape in the late 19th century, jazz at the beginning of the 20th and rock and roll in the 1950s.",
+			"ua": "Блюз склався наприкінці XIX століття, джаз на початку XX, а рок-н-рол у 1950-х роках."
+		},
+		"options": [
+			{
+				"en": "Blues",
+				"ua": "Блюз"
+			},
+			{
+				"en": "Jazz",
+				"ua": "Джаз"
+			},
+			{
+				"en": "Rock and roll",
+				"ua": "Рок-н-рол"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q172-7",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which chords in F major are the usual base of a simple twelve bar blues?",
+			"ua": "Які акорди у фа мажорі є звичайною основою простого дванадцятитактового блюзу?"
+		},
+		"solution": {
+			"en": "The degrees I, IV and V of F major are F, B flat and C.",
+			"ua": "Ступені I, IV і V фа мажору це фа, сі-бемоль і до."
+		},
+		"options": [
+			{
+				"en": "F, B flat and C",
+				"ua": "Від фа, сі-бемоль і до"
+			},
+			{
+				"en": "F, G and A",
+				"ua": "Від фа, соль і ля"
+			},
+			{
+				"en": "F, A and C",
+				"ua": "Від фа, ля і до"
+			},
+			{
+				"en": "F, C and D",
+				"ua": "Від фа, до і ре"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q172-8",
+		"theory": 172,
+		"group": "world-music-history",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A rhythm in four-four time accents the second and fourth beats. What is this called?",
+			"ua": "Ритм у розмірі чотири чверті акцентує другу й четверту долі. Як це називають?"
+		},
+		"solution": {
+			"en": "Accents on beats two and four form the backbeat, which is typical of rock and pop.",
+			"ua": "Акценти на другій і четвертій долях утворюють бекбіт, типовий для року й поп-музики."
+		},
+		"options": [
+			{
+				"en": "Backbeat",
+				"ua": "Бекбіт"
+			},
+			{
+				"en": "Triplet",
+				"ua": "Тріоль"
+			},
+			{
+				"en": "Downbeat accent on the first beat only",
+				"ua": "Акцент лише на першій долі"
+			},
+			{
+				"en": "Pickup bar",
+				"ua": "Затакт"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q181-1",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Who performs a Ukrainian sacred choral concerto of the 18th century?",
+			"ua": "Хто виконує український духовний хоровий концерт XVIII століття?"
+		},
+		"solution": {
+			"en": "The sacred choral concerto is sung a capella, because Orthodox church singing has no instruments.",
+			"ua": "Духовний хоровий концерт співають а капела, бо в православному церковному співі немає інструментів."
+		},
+		"options": [
+			{
+				"en": "A choir without instruments",
+				"ua": "Хор без інструментів"
+			},
+			{
+				"en": "A choir with a symphony orchestra",
+				"ua": "Хор із симфонічним оркестром"
+			},
+			{
+				"en": "A soloist with an orchestra",
+				"ua": "Соліст з оркестром"
+			},
+			{
+				"en": "A choir with organ",
+				"ua": "Хор з органом"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q181-2",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Artemiy Vedel was born in Hlukhiv.",
+			"ua": "Артемій Ведель народився в Глухові."
+		},
+		"solution": {
+			"en": "Vedel was born in Kyiv. Berezovsky and Bortniansky were born in Hlukhiv.",
+			"ua": "Ведель народився в Києві. У Глухові народилися Березовський і Бортнянський."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q181-3",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "Singing in several written parts that spread in Ukraine in the 17th century is called ___ singing.",
+			"ua": "Багатоголосий нотний спів, що поширився в Україні у XVII столітті, називають ___ співом."
+		},
+		"solution": {
+			"en": "The name comes from the Latin word for a part.",
+			"ua": "Назва походить від латинського слова, що означає партію."
+		},
+		"accepted": {
+			"en": [
+				"partes"
+			],
+			"ua": [
+				"партесним",
+				"партесний"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q181-4",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each composer of the choral concerto with a fact about him.",
+			"ua": "Установіть відповідність між композиторами хорового концерту та фактами про них."
+		},
+		"solution": {
+			"en": "These clues help to tell the three masters apart.",
+			"ua": "Ці підказки допомагають розрізняти трьох майстрів."
+		},
+		"options": [
+			{
+				"en": "Maksym Berezovsky",
+				"ua": "Максим Березовський"
+			},
+			{
+				"en": "Dmytro Bortniansky",
+				"ua": "Дмитро Бортнянський"
+			},
+			{
+				"en": "Artemiy Vedel",
+				"ua": "Артемій Ведель"
+			}
+		],
+		"targets": [
+			{
+				"en": "became a member of the Bologna Academy",
+				"ua": "став членом Болонської академії"
+			},
+			{
+				"en": "headed the Court Chapel",
+				"ua": "очолив Придворну співацьку капелу"
+			},
+			{
+				"en": "was born in Kyiv",
+				"ua": "народився в Києві"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q181-5",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which signs are typical of a choral concerto?",
+			"ua": "Які ознаки типові для хорового концерту?"
+		},
+		"solution": {
+			"en": "Contrast of sections and of soloists with the choir is the heart of the genre, and its texts are sacred.",
+			"ua": "Контраст розділів і солістів із хором є основою жанру, а його тексти духовні."
+		},
+		"options": [
+			{
+				"en": "Contrasting sections",
+				"ua": "Контрастні розділи"
+			},
+			{
+				"en": "Soloists alternating with the whole choir",
+				"ua": "Чергування солістів і всього хору"
+			},
+			{
+				"en": "A solo instrument with orchestra",
+				"ua": "Сольний інструмент з оркестром"
+			},
+			{
+				"en": "A secular comic text",
+				"ua": "Світський жартівливий текст"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q181-6",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 2,
+		"kind": "order",
+		"text": {
+			"en": "Put these composers of choral music in order of birth, starting with the oldest.",
+			"ua": "Розташуйте композиторів хорової музики за датою народження, починаючи з найстаршого."
+		},
+		"solution": {
+			"en": "Berezovsky was born about 1745, Bortniansky in 1751 and Vedel in 1767.",
+			"ua": "Березовський народився близько 1745 року, Бортнянський 1751 року, а Ведель 1767 року."
+		},
+		"options": [
+			{
+				"en": "Maksym Berezovsky",
+				"ua": "Максим Березовський"
+			},
+			{
+				"en": "Dmytro Bortniansky",
+				"ua": "Дмитро Бортнянський"
+			},
+			{
+				"en": "Artemiy Vedel",
+				"ua": "Артемій Ведель"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2
+		]
+	},
+	{
+		"id": "q181-7",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "Which composer wrote the concerto Do not cast me off in old age?",
+			"ua": "Хто написав концерт «Не отвержи мене во время старости»?"
+		},
+		"solution": {
+			"en": "It is the best known concerto of Berezovsky.",
+			"ua": "Це найвідоміший концерт Березовського."
+		},
+		"options": [
+			{
+				"en": "Maksym Berezovsky",
+				"ua": "Максим Березовський"
+			},
+			{
+				"en": "Artemiy Vedel",
+				"ua": "Артемій Ведель"
+			},
+			{
+				"en": "Dmytro Bortniansky",
+				"ua": "Дмитро Бортнянський"
+			},
+			{
+				"en": "Mykola Dyletsky",
+				"ua": "Микола Дилецький"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q181-8",
+		"theory": 181,
+		"group": "ukrainian-music",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A student says that a choral concerto is a work for a soloist and an orchestra. What is wrong?",
+			"ua": "Учень каже, що хоровий концерт є твором для соліста з оркестром. У чому помилка?"
+		},
+		"solution": {
+			"en": "The student mixed it up with the instrumental concerto. The choral concerto is a work for a choir a capella.",
+			"ua": "Учень сплутав його з інструментальним концертом. Хоровий концерт є твором для хору а капела."
+		},
+		"options": [
+			{
+				"en": "A choral concerto is sung by a choir without instruments",
+				"ua": "Хоровий концерт співає хор без інструментів"
+			},
+			{
+				"en": "A choral concerto is played only by string instruments",
+				"ua": "Хоровий концерт грають лише струнні інструменти"
+			},
+			{
+				"en": "A choral concerto is a single song with one melody",
+				"ua": "Хоровий концерт є однією піснею з однією мелодією"
+			},
+			{
+				"en": "A choral concerto is always performed by two soloists with organ",
+				"ua": "Хоровий концерт завжди виконують два солісти з органом"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q185-1",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "Who is considered the founder of the Ukrainian national school of composition?",
+			"ua": "Кого вважають основоположником української національної композиторської школи?"
+		},
+		"solution": {
+			"en": "Lysenko built operas, choirs and piano works on Ukrainian song and literature.",
+			"ua": "Лисенко будував опери, хори та фортепіанні твори на українській пісні та літературі."
+		},
+		"options": [
+			{
+				"en": "Mykola Lysenko",
+				"ua": "Миколу Лисенка"
+			},
+			{
+				"en": "Mykola Leontovych",
+				"ua": "Миколу Леонтовича"
+			},
+			{
+				"en": "Dmytro Bortniansky",
+				"ua": "Дмитра Бортнянського"
+			},
+			{
+				"en": "Maksym Berezovsky",
+				"ua": "Максима Березовського"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q185-2",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 1,
+		"kind": "choice",
+		"text": {
+			"en": "The melody of Shchedryk was invented entirely by Leontovych, without any folk source.",
+			"ua": "Мелодію «Щедрика» цілком вигадав Леонтович, без жодного народного джерела."
+		},
+		"solution": {
+			"en": "Shchedryk is a choral arrangement of a folk New Year song.",
+			"ua": "«Щедрик» є хоровою обробкою народної новорічної пісні."
+		},
+		"options": [
+			{
+				"en": "True",
+				"ua": "Правда"
+			},
+			{
+				"en": "False",
+				"ua": "Неправда"
+			}
+		],
+		"answer": 1
+	},
+	{
+		"id": "q185-3",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 1,
+		"kind": "gap",
+		"text": {
+			"en": "The world knows Shchedryk in English as Carol of the ___.",
+			"ua": "Світ знає «Щедрика» англійською під назвою Carol of the ___."
+		},
+		"solution": {
+			"en": "The English text about bells was written in the 1930s by Peter Wilhousky.",
+			"ua": "Англійський текст про дзвони написав у 1930-х роках Петро Вільговський."
+		},
+		"accepted": {
+			"en": [
+				"Bells",
+				"bell"
+			],
+			"ua": [
+				"Bells"
+			]
+		},
+		"answer": []
+	},
+	{
+		"id": "q185-4",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 2,
+		"kind": "match",
+		"text": {
+			"en": "Match each Ukrainian work with its description.",
+			"ua": "Установіть відповідність між українськими творами та їхніми описами."
+		},
+		"solution": {
+			"en": "Lysenko wrote operas and the hymn, and Leontovych is famous for choral arrangements.",
+			"ua": "Лисенко писав опери та гімн, а Леонтович прославився хоровими обробками."
+		},
+		"options": [
+			{
+				"en": "Natalka Poltavka",
+				"ua": "«Наталка Полтавка»"
+			},
+			{
+				"en": "Shchedryk",
+				"ua": "«Щедрик»"
+			},
+			{
+				"en": "Koza Dereza",
+				"ua": "«Коза-дереза»"
+			},
+			{
+				"en": "A Prayer for Ukraine",
+				"ua": "«Молитва за Україну»"
+			}
+		],
+		"targets": [
+			{
+				"en": "opera by Lysenko after a play by Kotliarevsky",
+				"ua": "опера Лисенка за п’єсою Котляревського"
+			},
+			{
+				"en": "choral arrangement by Leontovych",
+				"ua": "хорова обробка Леонтовича"
+			},
+			{
+				"en": "children’s opera by Lysenko",
+				"ua": "дитяча опера Лисенка"
+			},
+			{
+				"en": "spiritual hymn by Lysenko",
+				"ua": "духовний гімн Лисенка"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q185-5",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 2,
+		"kind": "multi",
+		"text": {
+			"en": "Which of these operas did Mykola Lysenko write?",
+			"ua": "Які з цих опер написав Микола Лисенко?"
+		},
+		"solution": {
+			"en": "Taras Bulba and Christmas Eve are by Lysenko. The other two are operas by Mozart.",
+			"ua": "«Тарас Бульба» і «Різдвяна ніч» належать Лисенкові. Інші дві є операми Моцарта."
+		},
+		"options": [
+			{
+				"en": "Taras Bulba",
+				"ua": "«Тарас Бульба»"
+			},
+			{
+				"en": "Christmas Eve",
+				"ua": "«Різдвяна ніч»"
+			},
+			{
+				"en": "The Magic Flute",
+				"ua": "«Чарівна флейта»"
+			},
+			{
+				"en": "The Marriage of Figaro",
+				"ua": "«Весілля Фігаро»"
+			}
+		],
+		"answer": [
+			0,
+			1
+		]
+	},
+	{
+		"id": "q185-6",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 2,
+		"kind": "choice",
+		"text": {
+			"en": "In a choral arrangement of a folk song, what usually stays recognizable?",
+			"ua": "Що в хоровій обробці народної пісні зазвичай лишається впізнаваним?"
+		},
+		"solution": {
+			"en": "The composer keeps the melody and adds voices and harmony.",
+			"ua": "Композитор зберігає мелодію та додає голоси й гармонію."
+		},
+		"options": [
+			{
+				"en": "The folk melody",
+				"ua": "Народна мелодія"
+			},
+			{
+				"en": "The number of verses of another song",
+				"ua": "Кількість куплетів іншої пісні"
+			},
+			{
+				"en": "The accompaniment of an orchestra",
+				"ua": "Супровід оркестру"
+			},
+			{
+				"en": "The words of a foreign translation",
+				"ua": "Слова іноземного перекладу"
+			}
+		],
+		"answer": 0
+	},
+	{
+		"id": "q185-7",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 3,
+		"kind": "order",
+		"text": {
+			"en": "Put these events of Ukrainian music in order of time, starting with the earliest.",
+			"ua": "Розташуйте події української музики в часі, починаючи з найдавнішої."
+		},
+		"solution": {
+			"en": "The years are 1842, 1877, 1904 and 1916.",
+			"ua": "Це 1842, 1877, 1904 та 1916 роки."
+		},
+		"options": [
+			{
+				"en": "Birth of Lysenko",
+				"ua": "Народження Лисенка"
+			},
+			{
+				"en": "Birth of Leontovych",
+				"ua": "Народження Леонтовича"
+			},
+			{
+				"en": "Lysenko opens a music and drama school in Kyiv",
+				"ua": "Лисенко відкриває музично-драматичну школу в Києві"
+			},
+			{
+				"en": "First performance of Shchedryk in Kyiv",
+				"ua": "Перше виконання «Щедрика» в Києві"
+			}
+		],
+		"answer": [
+			0,
+			1,
+			2,
+			3
+		]
+	},
+	{
+		"id": "q185-8",
+		"theory": 185,
+		"group": "ukrainian-music",
+		"level": 3,
+		"kind": "choice",
+		"text": {
+			"en": "A short motif repeats many times in a choir while the other voices change, and it is based on a folk New Year wish. Which work is it?",
+			"ua": "У хорі багато разів повторюється короткий мотив, інші голоси змінюються, а основою є народне новорічне побажання. Що це за твір?"
+		},
+		"solution": {
+			"en": "Shchedryk is built on a short folk motif of a New Year song and is Leontovych’s best known arrangement.",
+			"ua": "«Щедрик» побудований на короткому народному мотиві новорічної пісні та є найвідомішою обробкою Леонтовича."
+		},
+		"options": [
+			{
+				"en": "Shchedryk by Leontovych",
+				"ua": "«Щедрик» Леонтовича"
+			},
+			{
+				"en": "A Prayer for Ukraine by Lysenko",
+				"ua": "«Молитва за Україну» Лисенка"
+			},
+			{
+				"en": "Do not cast me off in old age by Berezovsky",
+				"ua": "«Не отвержи мене во время старости» Березовського"
+			},
+			{
+				"en": "Natalka Poltavka by Lysenko",
+				"ua": "«Наталка Полтавка» Лисенка"
+			}
+		],
+		"answer": 0
+	}
+]

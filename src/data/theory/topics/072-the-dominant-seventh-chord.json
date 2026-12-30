@@ -1,0 +1,52 @@
+{
+	"n": 72,
+	"slug": "072-the-dominant-seventh-chord",
+	"title": {
+		"en": "The dominant seventh chord",
+		"ua": "Домінантсептакорд"
+	},
+	"short": {
+		"en": "The dominant seventh chord (D7) is a chord of four sounds on the fifth degree of a key: a major triad with a minor seventh from the root. It sounds tense and strongly pulls to the tonic. In C major its notes are G, B, D, F. After it the chord of C sounds like an answer to a question. That is why it often prepares an ending.",
+		"ua": "Домінантсептакорд (D7) це акорд із чотирьох звуків на V ступені ладу: мажорний тризвук із малою септимою від основного тону. Він звучить напружено й сильно тяжіє до тоніки. У до мажорі це ноти соль, сі, ре, фа. Після нього акорд до мажору звучить як відповідь на запитання. Тому ним часто готують закінчення."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A chord of four sounds that can be arranged in thirds is called a seventh chord, because its outer notes form a seventh. The one on the dominant became the most common of them. It grew out of the dominant triad with an added passing note, the seventh, and from the Baroque period on it has been a usual way to lead music to the tonic. It answers the question of how to make the ending of a phrase clear. It is heard in classical pieces, dances and folk song accompaniments, often just before the last chord.",
+			"rules": "Add one more third on top of the dominant triad. The new note is the fourth degree of the key. Now the chord holds two dissonances: a minor seventh between its outer notes and a tritone between the seventh degree and the fourth. Dissonances ask to be resolved, so the sounds move by step into the tonic: the seventh degree goes up to the first, the fourth goes down to the third, the second goes to the first. This pull is what we hear as expectation. The fifth degree, the root of the chord, can stay in place or jump to the first degree in the bass. The key does not matter: the rule is the same, only the note names change.",
+			"method": "From the bottom D7 has a major third and two minor thirds: 4, 3 and 3 semitones, 10 in all. Its sounds are the root, third, fifth and seventh, on degrees V, VII, II and IV. The inversions are named after the intervals from the lowest note: the five-six chord (6/5) with the third at the bottom, the three-four chord (4/3) with the fifth, the second chord (2) with the seventh. In a minor key D7 is taken from the harmonic form, with the raised seventh degree: in A minor E, G sharp, B, D. The dominant seventh chord contains the whole dominant triad, so both have the same function and the same letter D. The small 7 shows the added seventh.",
+			"example": "To build D7, find degree V, build a major triad on it and add a minor seventh from the root. To resolve the full chord in root position, move the third up to the tonic note, the fifth and the seventh down by step, and jump from the root to the tonic note. The result is an incomplete tonic: three tonic notes and one third. The inversions resolve like this: 6/5 and 4/3 into the tonic triad, 2 into the tonic sixth chord. In the inversions the dominant degree, the fifth, stays where it is, the leading seventh degree goes up and the other two sounds go down by step. In the second chord the bass is one of these two, so it goes down to the third of the tonic.",
+			"mistakes": "Task: build D7 in F major and resolve it. Degree V of F major is C. The major triad is C, E, G, and a minor seventh from C is B flat. So D7 is C, E, G, B flat. E rises to F, G falls to F, B flat falls to A, and C in the bass moves to F. The tonic has three notes F and one A. Try it: name the notes of D7 in G major. (Answer: D, F sharp, A, C.) Check the semitones of the chord: C to E 4, E to G 3, G to B flat 3, together 10.",
+			"practice": "The resolution described here is the school rule for a chord with all four sounds. In songs and arrangements voices may move more freely, and the fifth is sometimes left out. Common mistakes: taking a major seventh instead of a minor one; forgetting the raised seventh degree in minor; moving the seventh of the chord up instead of down; mixing up the names of the inversions. Other seventh chords exist too, on other degrees, and they are built and resolved differently.",
+			"related": "Inversion, consonance and dissonance (#53); Triads and their inversions (#63); The main triads of a key (#68)"
+		},
+		"ua": {
+			"idea": "Акорд із чотирьох звуків, які можна розташувати по терціях, називають септакордом, бо між його крайніми звуками утворюється септима. Септакорд домінанти став найуживанішим з них. Він виріс із домінантового тризвуку з доданим прохідним звуком, септимою, і з доби бароко є звичним способом привести музику до тоніки. Він відповідає на запитання, як зробити закінчення фрази виразним. Його чути в класичних творах, танцях і супроводі народних пісень, часто перед самим останнім акордом.",
+			"rules": "До домінантового тризвуку згори додають ще одну терцію. Нова нота є IV ступенем ладу. Тепер в акорді два дисонанси: мала септима між крайніми звуками та тритон між VII і IV ступенями. Дисонанси вимагають розв’язання, тому звуки плавно переходять у тоніку: VII ступінь іде вгору в перший, IV спускається в третій, II переходить у перший. Це тяжіння ми чуємо як очікування. V ступінь, основний тон акорду, у верхніх голосах лишається на місці, а в басу стрибає в перший ступінь. У кожній тональності правило однакове, змінюються лише назви нот.",
+			"method": "Знизу вгору D7 складається з великої та двох малих терцій: 4, 3 і 3 півтони, разом 10. Його звуки називають примою, терцією, квінтою й септимою, це V, VII, II та IV ступені. Обернення називають за інтервалами від нижнього звука: квінтсекстакорд (6/5) із терцією внизу, терцквартакорд (4/3) із квінтою, секундакорд (2) із септимою. У мінорі D7 беруть із гармонічного виду, з підвищеним VII ступенем: у ля мінорі мі, соль-дієз, сі, ре. Домінантсептакорд містить увесь домінантовий тризвук, тому вони мають ту саму функцію й ту саму букву D. Маленька цифра 7 показує додану септиму.",
+			"example": "Щоб побудувати D7, знайдіть V ступінь, побудуйте на ньому мажорний тризвук і додайте малу септиму від основного тону. Щоб розв’язати повний акорд в основному виді, поведіть терцію вгору в тонічний звук, квінту й септиму вниз на ступінь, а з основного тону перейдіть стрибком у тонічний звук. Виходить неповна тоніка: три основні тони й одна терція. Обернення розв’язуються так: 6/5 та 4/3 у тонічний тризвук, 2 у тонічний секстакорд. В оберненнях звук V ступеня залишається на місці, VII ступінь іде вгору, а два інші звуки спускаються на ступінь. У секундакорді одним із цих двох є бас, тому він спускається в терцію тоніки.",
+			"mistakes": "Задача: побудуйте D7 у фа мажорі й розв’яжіть його. V ступенем фа мажору є до. Мажорний тризвук: до, мі, соль, а мала септима від до це сі-бемоль. Отже D7: до, мі, соль, сі-бемоль. Мі піднімається у фа, соль спускається у фа, сі-бемоль спускається в ля, а до в басу переходить у фа. У тоніці три звуки фа та один ля. Спробуйте самі: назвіть ноти D7 у соль мажорі. (Відповідь: ре, фа-дієз, ля, до.) Перевірте півтони акорду: від до до мі 4, від мі до соль 3, від соль до сі-бемоль 3, разом 10.",
+			"practice": "Описане тут розв’язання є шкільним правилом для акорду з усіма чотирма звуками. У піснях та аранжуваннях голоси можуть рухатися вільніше, а квінту інколи пропускають. Типові помилки: брати велику септиму замість малої; забувати про підвищений VII ступінь у мінорі; вести септиму акорду вгору замість униз; плутати назви обернень. Є й інші септакорди, на інших ступенях, і їх будують та розв’язують інакше.",
+			"related": "Обернення інтервалів, консонанси й дисонанси (#53); Тризвуки та їхні обернення (#63); Головні тризвуки ладу (#68)"
+		}
+	}
+}
