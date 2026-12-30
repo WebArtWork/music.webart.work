@@ -31,6 +31,8 @@ export class SoundPlayerComponent {
 	protected readonly failed = signal(false);
 	private _output?: GainNode;
 	private _timer?: ReturnType<typeof setTimeout>;
+	/** Goes up with every start and stop, so that an older start knows it is over. */
+	private _attempt = 0;
 
 	constructor() {
 		// another problem: its sound has not been heard yet
@@ -45,17 +47,20 @@ export class SoundPlayerComponent {
 	protected async play() {
 		const text = this.sound();
 		this.stop();
+		const attempt = this._attempt;
 		this.playing.set(true);
 		try {
 			context ??= new AudioContext();
 			await context.resume();
 		} catch {
+			if (attempt !== this._attempt) return;
 			this.playing.set(false);
 			this.failed.set(true);
 			return;
 		}
 		// stopped, or another problem, while the browser was starting the sound
-		if (!this.playing() || this.sound() !== text) return;
+		if (attempt !== this._attempt) return;
+		this.failed.set(false);
 		const output = context.createGain();
 		output.gain.value = 0.5;
 		output.connect(context.destination);
@@ -72,6 +77,7 @@ export class SoundPlayerComponent {
 	}
 
 	protected stop() {
+		this._attempt++;
 		clearTimeout(this._timer);
 		this._output?.disconnect();
 		this._output = undefined;

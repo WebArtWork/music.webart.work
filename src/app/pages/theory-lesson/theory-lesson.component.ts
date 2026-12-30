@@ -1,4 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, computed, DestroyRef, inject, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { AskLinkComponent } from '../../components/ask-link/ask-link.component';
 import { I18nService } from '../../feature/i18n/i18n.service';
@@ -39,6 +39,12 @@ export class TheoryLessonComponent {
 		relatedParts(this.theory.full[this.lang()].related),
 	);
 
+	private _printTimer?: ReturnType<typeof setTimeout>;
+
+	constructor() {
+		inject(DestroyRef).onDestroy(() => clearTimeout(this._printTimer));
+	}
+
 	protected toggleStudied() {
 		this._progress.toggle(this._slug);
 	}
@@ -51,6 +57,7 @@ export class TheoryLessonComponent {
 		};
 		window.addEventListener('afterprint', done);
 		// let the page render the chosen version first
-		setTimeout(() => window.print(), 50);
+		clearTimeout(this._printTimer);
+		this._printTimer = setTimeout(() => window.print(), 50);
 	}
 }

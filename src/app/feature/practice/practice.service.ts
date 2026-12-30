@@ -7,6 +7,19 @@ import { RANKS } from './practice.const';
 
 const STORAGE_KEY = 'music_progress';
 
+/** Saved progress over the defaults. A field of another shape (a damaged save) keeps its default. */
+function restore(saved: unknown): Progress {
+	const defaults = emptyProgress();
+	if (!saved || typeof saved !== 'object') return defaults;
+	const shape = (value: unknown) => (Array.isArray(value) ? 'array' : value === null ? 'null' : typeof value);
+	const kept = Object.entries(saved).filter(([key, value]) => {
+		const fallback = (defaults as unknown as Record<string, unknown>)[key];
+		// a default of null or a missing one says nothing about the shape
+		return fallback === null || fallback === undefined || shape(value) === shape(fallback);
+	});
+	return { ...defaults, ...Object.fromEntries(kept) };
+}
+
 /** The learner's rating, xp, streak and missed problems, kept in the browser. */
 @Service()
 export class PracticeService {
@@ -67,7 +80,7 @@ export class PracticeService {
 	private _load(): Progress {
 		try {
 			const raw = localStorage.getItem(STORAGE_KEY);
-			return raw ? { ...emptyProgress(), ...(JSON.parse(raw) as Partial<Progress>) } : emptyProgress();
+			return raw ? restore(JSON.parse(raw)) : emptyProgress();
 		} catch {
 			return emptyProgress();
 		}

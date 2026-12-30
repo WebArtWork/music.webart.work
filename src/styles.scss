@@ -84,6 +84,16 @@ dialog:focus-visible {
 		display: none !important;
 	}
 
+	/* the dark theme prints on white paper too */
+	.ds {
+		--background: #fff;
+		--foreground: #000;
+		--card: #fff;
+		--card-foreground: #000;
+		--muted: #fff;
+		--muted-foreground: #333;
+	}
+
 	.ds,
 	main {
 		display: block !important;

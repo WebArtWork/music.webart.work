@@ -29,15 +29,6 @@
 	"references": [
 		{
 			"path": "./tsconfig.app.json"
-		},
-		{
-			"path": "./tsconfig.spec.json"
-		},
-		{
-			"path": "./projects/ngx-default/tsconfig.lib.json"
-		},
-		{
-			"path": "./projects/ngx-default/tsconfig.spec.json"
 		}
 	]
 }

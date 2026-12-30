@@ -42,7 +42,7 @@
 		<div class="pointer-events-none absolute inset-x-0 bottom-0 flex flex-col items-center gap-2 p-3 sm:p-5">
 			@if (mode() === 'paused' && !open()) {
 				<div class="pointer-events-auto flex max-w-md flex-col items-center gap-2 rounded-xl bg-(--world-panel)/85 p-4 text-center text-(--world-text) shadow-lg backdrop-blur-sm">
-					<button type="button" class="ds-btn ds-btn-primary" (click)="enter()">{{ 'Start walking' | t }}</button>
+					<button #enterButton type="button" class="ds-btn ds-btn-primary" (click)="enter()">{{ 'Start walking' | t }}</button>
 					<p class="m-0 text-xs text-(--world-text-soft)">
 						{{ touch() ? ('Use the arrows to walk and drag to look around.' | t) : ('W A S D to walk, mouse to look, E to use, Esc to pause.' | t) }}
 					</p>
@@ -53,7 +53,7 @@
 						<p class="m-0 text-sm">
 							{{ nearTheory()?.title?.[lang()] }}
 						</p>
-						<button type="button" class="ds-btn ds-btn-primary" (click)="use()">
+						<button #useButton type="button" class="ds-btn ds-btn-primary" (click)="use()">
 							{{ station.kind === 'table' ? ('Answer a question' | t) : ('Read the theory' | t) }}
 							@if (!touch()) {
 								<kbd class="ml-1 rounded border border-white/60 px-1 text-xs">E</kbd>
@@ -81,11 +81,15 @@
 		<div class="absolute inset-0 z-20 grid place-items-center overflow-y-auto bg-(--world-panel)/60 p-3 sm:p-4" (click)="close(false)">
 			<section
 				class="ds-card flex max-h-full w-full max-w-lg flex-col gap-4 overflow-y-auto p-5"
+				#dialog
+				tabindex="-1"
 				role="dialog"
 				aria-modal="true"
 				aria-labelledby="world-dialog-title"
 				(click)="$event.stopPropagation()"
 				(keydown.escape)="close(false)"
+				(keydown.tab)="trapTab($event)"
+				(keydown.shift.tab)="trapTab($event)"
 			>
 				@if (openTheory(); as theory) {
 					<header class="flex flex-col gap-1">

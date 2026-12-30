@@ -1,5 +1,5 @@
 import { isPlatformBrowser } from '@angular/common';
-import { afterNextRender, Component, computed, DestroyRef, effect, ElementRef, inject, linkedSignal, PLATFORM_ID, signal, untracked, viewChild } from '@angular/core';
+import { afterNextRender, Component, computed, DestroyRef, effect, ElementRef, inject, Injector, linkedSignal, PLATFORM_ID, signal, untracked, viewChild } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { answerText, check, Problem, Verdict } from '@wawjs/edu-practice';
 import { AnswerInputComponent } from '../../components/answer-input/answer-input.component';
@@ -35,6 +35,10 @@ export class WorldComponent {
 	private readonly _studied = inject(TheoryProgressService).studied;
 	private readonly _isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 	private readonly _host = viewChild.required<ElementRef<HTMLElement>>('host');
+	private readonly _dialog = viewChild<ElementRef<HTMLElement>>('dialog');
+	private readonly _enterButton = viewChild<ElementRef<HTMLElement>>('enterButton');
+	private readonly _useButton = viewChild<ElementRef<HTMLElement>>('useButton');
+	private readonly _injector = inject(Injector);
 	private _scene: WorldScene | null = null;
 	/** The pad buttons held right now, by name. */
 	private readonly _pad = new Set<string>();
@@ -124,6 +128,11 @@ export class WorldComponent {
 				this._scene?.setState(worldState(studied, progress));
 			});
 		});
+		// an opened station takes the focus, unless a field in it already has it
+		effect(() => {
+			const dialog = this._dialog()?.nativeElement;
+			if (dialog && !dialog.contains(document.activeElement)) dialog.focus();
+		});
 		destroyRef.onDestroy(() => {
 			this._scene?.dispose();
 			this._scene = null;
@@ -139,7 +148,13 @@ export class WorldComponent {
 				board: this.board(),
 				theme: MUSIC_WORLD,
 				reduceMotion: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-				onMode: (mode) => this.mode.set(mode),
+				onMode: (mode) => {
+					this.mode.set(mode);
+					if (mode === 'drag') return;
+					// the arrows are gone, so the button that was held never reports its release
+					this._pad.clear();
+					this._scene?.setPad(0, 0);
+				},
 				onRoom: (id) => this.roomId.set(id),
 				onNear: (station) => this.near.set(station),
 				onUse: (station) => this._openStation(station),
@@ -184,6 +199,22 @@ export class WorldComponent {
 		this.open.set(null);
 		this.problem.set(null);
 		if (resume) this._scene?.enter();
+		else afterNextRender(() => (this._enterButton() ?? this._useButton())?.nativeElement.focus(), { injector: this._injector });
+	}
+
+	/** Keeps Tab inside the opened station. */
+	protected trapTab(event: Event) {
+		const { shiftKey } = event as KeyboardEvent;
+		const dialog = this._dialog()?.nativeElement;
+		if (!dialog) return;
+		const items = [...dialog.querySelectorAll<HTMLElement>('a[href], button, input, select, textarea, [tabindex="0"]')].filter(
+			(item) => !(item as HTMLButtonElement).disabled && item.offsetParent !== null,
+		);
+		const active = document.activeElement;
+		const edge = shiftKey ? items[0] : items.at(-1);
+		if (items.length && active !== edge && !(shiftKey && active === dialog)) return;
+		event.preventDefault();
+		(shiftKey ? items.at(-1) : items[0])?.focus();
 	}
 
 	protected padPress(name: 'forward' | 'back' | 'left' | 'right', down: boolean) {
@@ -220,6 +251,7 @@ export class WorldComponent {
 		const theory = this.openTheory();
 		const previous = this.problem()?.template;
 		this.verdict.set(null);
+		this.unreadable.set(false);
 		this.problem.set(theory ? BANK.forTheory(theory.n, previous) : null);
 	}
 }

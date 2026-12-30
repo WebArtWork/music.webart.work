@@ -1,5 +1,5 @@
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
-import { afterNextRender, Component, effect, ElementRef, inject, PLATFORM_ID, viewChild } from '@angular/core';
+import { afterNextRender, Component, effect, ElementRef, inject, Injector, PLATFORM_ID, viewChild } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Meta } from '@angular/platform-browser';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
@@ -45,6 +45,7 @@ export class App {
 		// og:url follows the canonical URL; the SEO package sets the canonical link but not og:url
 		const meta = inject(Meta);
 		const router = inject(Router);
+		const injector = inject(Injector);
 		const setOgUrl = (url: string) =>
 			meta.updateTag({
 				property: 'og:url',
@@ -61,7 +62,10 @@ export class App {
 			.subscribe((event) => {
 				setOgUrl(event.urlAfterRedirects);
 				// the server's DOM has no scrolling
-				if (this._isBrowser) this._main().nativeElement.scrollTop = 0;
+				if (!this._isBrowser) return;
+				this._main().nativeElement.scrollTop = 0;
+				const fragment = router.parseUrl(event.urlAfterRedirects).fragment;
+				if (fragment) afterNextRender(() => this._document.getElementById(fragment)?.scrollIntoView(), { injector });
 			});
 
 		effect(() => {

@@ -97,6 +97,7 @@ export class PracticeRunComponent {
 		const avoid = this.scope === 'review' ? this._seen : this._seen.slice(-4);
 		const problem = this._practice.next(this.scope, avoid);
 		this.verdict.set(null);
+		this.unreadable.set(false);
 		this.problem.set(problem);
 		if (problem) this._seen.push(problem.id);
 		else {

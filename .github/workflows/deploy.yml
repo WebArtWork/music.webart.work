@@ -5,6 +5,11 @@ on:
         branches:
             - master
 
+# one deploy at a time, so that an older build never replaces a newer one
+concurrency:
+    group: github-pages-deploy
+    cancel-in-progress: false
+
 jobs:
     deploy:
         runs-on: ubuntu-latest
@@ -31,7 +36,7 @@ jobs:
               run: cp CNAME dist/app/browser/
 
             - name: Add SPA fallback for GitHub Pages route reload
-              run: cp dist/app/browser/index.html dist/app/browser/404.html
+              run: cp dist/app/browser/index.csr.html dist/app/browser/404.html
 
             - name: Set up SSH
               env:
@@ -40,11 +45,15 @@ jobs:
                   mkdir -p ~/.ssh
                   echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
                   chmod 600 ~/.ssh/id_rsa
-                  ssh-keyscan github.com >> ~/.ssh/known_hosts
+                  # the host keys GitHub publishes at https://api.github.com/meta
+                  cat >> ~/.ssh/known_hosts <<'KEYS'
+                  github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl
+                  github.com ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEmKSENjQEezOmxkZMy7opKgwFB9nkt5YRrYMjNuG5N87uRgg6CLrbo5wAdT/y6v0mKV0U2w0WZ2YB/++Tpockg=
+                  KEYS
 
             - name: Commit and push to gh-pages using SSH
               env:
-                  GIT_SSH_COMMAND: 'ssh -i ~/.ssh/id_rsa -o StrictHostKeyChecking=no'
+                  GIT_SSH_COMMAND: 'ssh -i ~/.ssh/id_rsa -o StrictHostKeyChecking=yes'
               run: |
                   git config --global user.name "github-actions[bot]"
                   git config --global user.email "github-actions[bot]@users.noreply.github.com"

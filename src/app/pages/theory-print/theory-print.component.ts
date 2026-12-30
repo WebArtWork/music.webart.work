@@ -1,4 +1,4 @@
-import { afterNextRender, Component, computed, inject } from '@angular/core';
+import { afterNextRender, Component, computed, DestroyRef, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { I18nService } from '../../feature/i18n/i18n.service';
 import { TPipe } from '../../feature/i18n/t.pipe';
@@ -22,7 +22,9 @@ export class TheoryPrintComponent {
 
 	constructor() {
 		// opens the print dialog once the page is on screen
-		afterNextRender(() => setTimeout(() => window.print(), 300));
+		let timer: ReturnType<typeof setTimeout> | undefined;
+		afterNextRender(() => (timer = setTimeout(() => window.print(), 300)));
+		inject(DestroyRef).onDestroy(() => clearTimeout(timer));
 	}
 
 	protected print() {

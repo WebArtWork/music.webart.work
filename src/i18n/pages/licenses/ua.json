@@ -13,5 +13,7 @@
 	"Every package in the app, with its license text:": "Усі пакети застосунку з текстами їхніх ліцензій:",
 	"third-party licenses": "ліцензії сторонніх компонентів",
 	"Music is free software, released under this license:": "Музика є вільним програмним забезпеченням, що поширюється за цією ліцензією:",
-	"Interface icons.": "Іконки інтерфейсу."
+	"Interface icons.": "Іконки інтерфейсу.",
+	"Light theme typography, bundled through Fontsource.": "Шрифт світлої теми, додано через Fontsource.",
+	"Vercel and contributors": "Vercel та інші автори"
 }

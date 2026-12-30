@@ -12,6 +12,6 @@ import { CONTACT_EMAIL } from '../../feature/legal/legal.const';
 	templateUrl: './privacy.component.html',
 })
 export class PrivacyComponent {
-	protected readonly updated = '7 November 2026';
+	protected readonly updated = '31 December 2026';
 	protected readonly email = CONTACT_EMAIL;
 }

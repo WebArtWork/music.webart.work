@@ -34,7 +34,9 @@ export class TheoryProgressService {
 	private _load(): Record<string, boolean> {
 		try {
 			const raw = localStorage.getItem(STORAGE_KEY);
-			return raw ? (JSON.parse(raw) as Record<string, boolean>) : {};
+			const saved: unknown = raw ? JSON.parse(raw) : null;
+			if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return {};
+			return Object.fromEntries(Object.entries(saved).filter(([, value]) => value === true));
 		} catch {
 			return {};
 		}

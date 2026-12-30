@@ -1698,8 +1698,8 @@
 		"level": 2,
 		"kind": "choice",
 		"text": {
-			"en": "A curved line joins two neighbouring notes of the same pitch. How do you perform them?",
-			"ua": "Дуга з’єднує дві сусідні ноти однакової висоти. Як їх виконувати?"
+			"en": "A tie, a curved line, joins two neighbouring notes of the same pitch. How do you perform them?",
+			"ua": "Ліга тривалості (дуга) з’єднує дві сусідні ноти однакової висоти. Як їх виконувати?"
 		},
 		"solution": {
 			"en": "This is a tie: it adds the durations. A slur over different pitches asks for legato.",
@@ -2105,8 +2105,8 @@
 		"level": 1,
 		"kind": "gap",
 		"text": {
-			"en": "The form of minor with no raised degrees is called ___ minor.",
-			"ua": "Вид мінору без підвищених ступенів називають ___ мінором."
+			"en": "The form of minor with no raised degrees, going up or down, is called ___ minor.",
+			"ua": "Вид мінору без підвищених ступенів і вгору, і вниз називають ___ мінором."
 		},
 		"solution": {
 			"en": "The other two forms, harmonic and melodic, raise some degrees.",
@@ -2374,8 +2374,8 @@
 			"ua": "Дієзи чи бемолі, записані біля ключа, називають ключовими ___."
 		},
 		"solution": {
-			"en": "The key signature works for the whole line.",
-			"ua": "Ключові знаки діють протягом усього нотного рядка."
+			"en": "The key signature works on every line until it changes. An accidental beside a note can override it within a bar.",
+			"ua": "Ключові знаки діють у всіх рядках, доки їх не змінять. Випадковий знак біля ноти може скасувати їх у межах такту."
 		},
 		"accepted": {
 			"en": [
@@ -4188,11 +4188,11 @@
 		"level": 1,
 		"kind": "choice",
 		"text": {
-			"en": "What is monody?",
+			"en": "What is monophony?",
 			"ua": "Що таке монодія?"
 		},
 		"solution": {
-			"en": "Monody has only one melodic line. A melody with chords is homophony.",
+			"en": "Monophony has only one melodic line. A melody with chords is homophony.",
 			"ua": "У монодії лише одна мелодична лінія. Мелодія з акордами є гомофонією."
 		},
 		"options": [
@@ -4282,7 +4282,7 @@
 			"ua": "Установіть відповідність між ситуацією та видом фактури."
 		},
 		"solution": {
-			"en": "One line gives monody, melody with chords gives homophony, and delayed entries of one melody give a canon.",
+			"en": "One line gives monophony, melody with chords gives homophony, and delayed entries of one melody give a canon.",
 			"ua": "Одна лінія дає монодію, мелодія з акордами дає гомофонію, а запізнені вступи однієї мелодії дають канон."
 		},
 		"options": [
@@ -4295,13 +4295,13 @@
 				"ua": "Співак виконує пісню під акорди гітари"
 			},
 			{
-				"en": "Groups sing one melody, entering in turn",
-				"ua": "Групи співають одну мелодію, вступаючи по черзі"
+				"en": "Groups sing one melody, each entering while the others still sing",
+				"ua": "Групи співають одну мелодію, і кожна вступає, поки інші ще співають"
 			}
 		],
 		"targets": [
 			{
-				"en": "monody",
+				"en": "monophony",
 				"ua": "монодія"
 			},
 			{
@@ -4330,8 +4330,8 @@
 			"ua": "Три голоси по черзі вступають із короткою темою, часто на різній висоті, а далі вільно ведуть власні лінії. На що це найбільше схоже?"
 		},
 		"solution": {
-			"en": "In a fugue only the theme returns in each voice and the continuation is free. A canon repeats the whole melody.",
-			"ua": "У фузі в кожному голосі повертається лише тема, а продовження вільне. Канон повторює всю мелодію."
+			"en": "In a fugue each voice enters with the theme and then goes on with its own line. A canon repeats the whole melody.",
+			"ua": "У фузі кожен голос вступає з темою, а далі веде власну лінію. Канон повторює всю мелодію."
 		},
 		"options": [
 			{
@@ -4347,7 +4347,7 @@
 				"ua": "Акордова фактура"
 			},
 			{
-				"en": "Monody",
+				"en": "Monophony",
 				"ua": "Монодія"
 			}
 		],
@@ -4419,7 +4419,7 @@
 			"ua": "Яке твердження про фактуру є типовою помилкою?"
 		},
 		"solution": {
-			"en": "In homophony several voices may sound, but one leads and the others accompany. A single voice is monody.",
+			"en": "In homophony several voices may sound, but one leads and the others accompany. A single voice is monophony.",
 			"ua": "У гомофонії може звучати кілька голосів, але один веде, а інші супроводжують. Один голос є монодією."
 		},
 		"options": [
@@ -6872,7 +6872,7 @@
 				"ua": "Поліфонія, бароко"
 			},
 			{
-				"en": "Monody, Middle Ages",
+				"en": "Monophony, Middle Ages",
 				"ua": "Монодія, Середньовіччя"
 			},
 			{
@@ -6961,8 +6961,8 @@
 			"ua": "Програмну музику можна виконувати лише зі співом."
 		},
 		"solution": {
-			"en": "Program music has a title, a text or a story as a guide, and it can be played by instruments alone.",
-			"ua": "Програмна музика має назву, текст чи сюжет як орієнтир, і її можуть грати самі інструменти."
+			"en": "Program music is instrumental music that tells of an image, an idea or a story, often named in its title. No singing is needed.",
+			"ua": "Програмна музика є інструментальною: вона передає образ, ідею чи сюжет, про які часто говорить назва. Спів не потрібен."
 		},
 		"options": [
 			{
@@ -6993,11 +6993,14 @@
 		"accepted": {
 			"en": [
 				"miniature",
-				"miniatures"
+				"miniatures",
+				"character piece"
 			],
 			"ua": [
 				"мініатюрою",
-				"мініатюра"
+				"мініатюра",
+				"характерною п’єсою",
+				"характерна п’єса"
 			]
 		},
 		"answer": []

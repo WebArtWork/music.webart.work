@@ -38,7 +38,8 @@ export class AuthService {
 		const { GoogleAuthProvider, signInWithPopup } = await import('firebase/auth');
 		const { user } = await signInWithPopup(auth, new GoogleAuthProvider());
 		this.user.set(user);
-		await this._account.saveIdentity(user);
+		// not awaited: offline, the write waits for the connection, and sign-in is already done
+		void this._account.saveIdentity(user);
 		return user;
 	}
 
@@ -51,7 +52,8 @@ export class AuthService {
 			? await signInWithCredential(auth, await this._nativeAppleCredential())
 			: await signInWithPopup(auth, await this._appleProvider());
 		this.user.set(user);
-		await this._account.saveIdentity(user);
+		// not awaited: offline, the write waits for the connection, and sign-in is already done
+		void this._account.saveIdentity(user);
 		return user;
 	}
 
@@ -99,7 +101,11 @@ export class AuthService {
 			await this._account.deleteData(user.uid);
 		}
 		await deleteUser(user);
-		for (const key of LOCAL_PROGRESS_KEYS) localStorage.removeItem(key);
+		try {
+			for (const key of LOCAL_PROGRESS_KEYS) localStorage.removeItem(key);
+		} catch {
+			// storage is blocked, so nothing was kept there. The account itself is already deleted
+		}
 		this.user.set(null);
 	}
 
